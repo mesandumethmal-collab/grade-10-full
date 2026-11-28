@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>10 වසර මුළු පොතම එක දවසින්</title>
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAk2klEQVR42l27a6ws2XXf91tr76rqx+k+p8/rnvu+dx53hjNDcjjikB7GigxKViKBRmzBjuEPIiIlHBmGBEj+kC+BYQP+5iSWARtKLAIOYiWA7diG4MCwHUCwJZOWObI5EoePmeE879zXeffpd1XtvVc+VJ1zL9VAofrgdFfvvfbaa/3Xf/23bF3ewwwABAEcIu1fwsVLRNpLEQTDAGvuBiIiIA4IImAimIoXkee9yYsCnzN4xcxGKaU7hg1TSs1jQFJKE0vpXURORfg28KaIfE+QtxMWcA4VQVS8QTQzSylhydCUMIMoBu04EUAMTJr7Ey9B23eGbO5dvvgD0+bf2j6knfjF11SfMIRgZpglQUQVie1sHMgXcPJnTeRnzOyOR4rGuGApkVIiWTNos8aQKVn7HkTOf1dKEXnXRP4VXn9bVd9QkSgIJrgUY0rJjBib7wvtosD5HMXA2t/+0VtjJBntXm1X2i4mCdYMwGgtCiIOFUAVVW2eL+KbFReAS2b2VYOfNyeflsdmBSMhmBhiKWFmgpmYGSkmrDGG2bkFwAQRc6I4QWl+06m+Jaq/5dT9Q3GyH1MixuhTjCHGiJkhCAlrF11+ZOUvDJRSYwIVZPPS1XZFf9TdzXjCC0CknXhzKWAiYk51V1T/SnT8ZRG5RAJSMoPYuFSzIRpvMUyF1A7AAOqIhXixADxhuCSYODUVSYI4dU6cc/jM76u6/92w34gxHoRQSwhR7PzBFw9vH5nApN20rceZWWOA7b3rf2yPyBNufz6oZls4p6iox7sgTvDqftGp/5vi5IoBqhrA1KJpTInGYYRkRkxGjAnDcKIkjBADoYoAeJVmGGLnkaUZZGN9FEVUkvc++cx75xyi+iCl9Nfquv4HIQQsJY9IeHLtzRyYYBZIFkjnTmbNr7je2rD9tFys8vkePL/OY4JT59W5IE7veO//b+ezv+q8Gzh1wamKCO5JX3LOUdVNYBoWyrVBznpREJPDUs0o9zy92aUgsKxrIkqITZwwEbz3zSpZMzbOh4OYqEZVXXeq/42IvKaibzinh+qcd86lC2+VDFBUDdUn90Pr2TuXrzf7XAVtx56S/UgAFBFRVXHOJefdfyve/YY6t9VO3DUpoFm1GBPRjBACW13Hi9e2cbHi6mhIzwVc1uF0VtF1RqFCVjh21wd8cnzKxycrFsuK6TLyaDznk8mMmmYX5ZlvfFFA1ZFlGc47c85Hw3xK6dhS+itm9k+SmZ77uqUmWCeLzZWMFGOzDQU80ga+J/a76kWcpI2tAiQR+XUR+VVRRVQigr9wN2uToiV8qBll8OlLPV67s0VZKSenM04nC9Qt6BY5XaeclIn5tOJgumSyCoz6a7x8fRcpCqbzBQ9OTjDxfP+TA+4erphGw2cZ0EyqcVrxikQR2TKRf5zMXiPGXzNQEQHFmogkkBTUmtSpkMyQ3as3cU4RUR4H4YsoIiBqZlGE3/Q++5r3PpI5FRVxLSZoUxZlqBm4xGd31ri906e0xB98fMzVrR2udBKT+ZjJquZwsiK4NcZ02BqtsZkL47Mz9qdLupmn3+2gFrgyUK4PcrLC8/C05s27Ew7KhHiPiOEzT+Yz1DksJYsppRSjiyl9PaX0unPOqUiKKVlqs0QyI6VEqAPJ4rkB3I/k9iZGNCsvIsnMftPMvuacq51zGU4vYoM6TzBwKXB71OPFS2vc3l1HBD45nnIyX3E2n6GS8fYnR4xrw3fW2Nu7hjhlsZhSdAryVHH46BGmDs0Lqrom1Uu61AxyYdDrEpKwkIJp8ASBzHt85hFpMos1abFOZhnwdVV5XUQ1pWQN6GoyQAiJGAN1XSOXrt3GOXfh9k2KaCChiAQR+c2U0tdSSkFEfIP3fOsbQjTY6nl+7Oomt7b6iNXsj+e8e/+QrOiwWKy4d7akv36J/sYIU0en1yPLMiZnY46PDgHodLpU8wnzyRnd/pAqRgwjI2L1kogRqxLvlbXRJSiGJMCpINKsamy/Y0bQBoV+HZHXSXiwiEjzzxioq5oQanwzcWvz/kXgayfPr4N8TURqEcnON0dKERNBkjHqZFwqoJCS1SLwH976iIOQYd0hq0nFcH2T4U5GlnvEOzpFhxBqHu3fJ8XIZHxKVZao8/TW+tRJYLUipkSR58SYyDs5i8kEFWVe1iwPDhjtdHDdLilFUqq5wBmAiHohqwW+JmJz8fJrgBeRIIA6bWMWeLP2nba1gIhTlQD250XkV4FaGsTXQlnDXHNfL3JctUCsT1YUvH//iGPrUmztMlzfZDwe0+l0UBFm0wlpNiWEmizPWJZLTg6P0GSEugYRqmqFGKxWS6IZqeiSYoX3nQYxSpOhQjUnLk7xnYwGDaYmoAlt6lPMnDesVgu/CnzTOfdPvXNOVKPGeGEAt7Y+ugh72rwS8DTI/wsUgDNr4Im0BZOpkItDY0mWllzf3eQ7P/yYlVvnytPPUwzWWS3LCyQ2nU2pVktmZ2MWkwknJ8dYDIglQlW32ab5bIw1pAQWwCIhVCQLTaZJiV6hjDqw1esQXZcyRiAhInjXpEdVRRAxi2qWTEV+2jv3T32WHXvnVEQb1G3Wpgq7gI7SlhF/Hxg9hoLWVoptASGCemW7r3zhhVsc7B/waFox1y6LYG2t2KA+ccrOpV3WN0d476jrJU4SqVohVpPniqjhHDgiuYPMWfOZtMKsJsZAJ1MKMdYzz+ZazqAQcppUpk7Js4xOp0NRdCg6Bd6DSGrjuo3M7O9jpvZkfQe49Y0tnCqq4hCJIvJVEfmrIhpE8Oc2kCdK4gQMPbz23DXqCAfTQDHcoVjfYFWWLGYznPOYwXw6wVIiVCXL5YQYSlKqWFvr0S0yhp2cfiZkzshyRSWSZ66N6rSB2xj1OqQQ8KoESyzKSPBrJO9bmO7I85y8yMmzAlXXxAczFQjAM8CHZvZmiNFVVWUhBOTmM89jTWUmIjIS0e+qym6bWjTGdFEdCg2WqJNxZz3n8nrGBydzMt9HO+uMVyUxNT60nE2hXlGXS9Y6Bb3MYbEkpkgZAlFgY7DGTr/DsPA4VVblisVqxbSsmC0rTucVk2UFAtvdDurheLaElHj+yi75+mUOgiIKokqnKOh0OuRZhxhguVywKGekFJMAonpgZi/FEE7rurYYo/k8yzFLGlOKwK+oyF4yC5h5awMLdr43hCTgxRj1PAfjGYbDLLCcnbFYrBhs7jAdH1ON99lay7l1Y8QzV3bY7HdxoizKkqPJnIOzKXlRcGt3yJWNNSRGqqpiVVVMZitmVc3+2ZwPD045nJYsVhU1UCel4z2jrnBlJ+N0PxJVUZGmzE3NdnXekWUFWaxYlUtNlgIp7qWYfiWE8DfqunYpWfS+k4slS5LibjL7ZVKyFKIDI57P/LxGkKaw7xcZyYyjyYyN0QYnx8dM5ku6GztorOmXp7z27A6ff+lZPvXMTdb7XUJdUc5XpATLdoUXqwW9wrO51qVeLZhMoayE7Y5jVtasFULHG92DMw7nNffHc9RlFEXO0byiP5nS9QNmRgvntSmjiU1G8A3kVYGYzKWULMb4yzGl30gpHZqZeF/kHqN2MX61jvVWrAlo9GZNGWrYHyMUIMRIisLuoIvLlJQihZMmVZ094udefZY/+fnn2N7ZpjfYIppSlytCZ0EoV6wDkiKxLJmu5g3qyjyVM/JOxqqCMtSIJQZFzu2tAcN+xVlVsgpCtMThbAWPjule3mZR1ajTBtGqkFIEiRjxYntYDBJTCimlrZTSVw3+F0Qy9c7FPMvyosh/Ic9yc96pqsO1D3RNsXeRIkRgVUdWAa5s9Cmco8gyKhQr5/z0p2/w0196iZ2tdbzLENch725Q9DfwnR6+28XlGXUdsARZQ/rgVcmznNw7LAaWZUkIhiWhV3S4tLHGqJeTOSHGxNmqZFpVmEV8luGdxzl3USil2LBN5wG8rQI1xmgppV8ws9zMonrvUp7nL+dZ8YJ33rzzmmUZ6h0uc3jvWqjcFEwNx6acVkrI+iySUaOElHj1zg1+8osvsT7ooyjeF3hfIKqoc40vnvOC2hCniieFREqGc54YElVdU4WqIVbFEIV+5rm1M2KtyMCEmBreopO3C9Wuvqq0iTtxnusfV7aoNWzqC8DLZpZUxCGiP5csEWNsyCwe01/imrt3rk2XTcBBcsaVJ/kBAeH21St89pmbjNY6WEioetR7UqiQFJAYcdIMOobQlLVOsFQ34CpCXdaUq4oUjFAZZd2wRSpG1ykbnZxBpyBzDqee2XwBsWqIk7asN4wYIyFEYlv3t2xVMwfvkzbF38+pKpoCeajjV6qqItS1kgyVJpKqOJw020DVt4yRwzuP+ozou0wXFZnLub6zw+VLOzQ8g+LwiLUEZIyogVeHQ/HaYPGQEglQ0QbOxoSIo4rNIjgnOJWG0ooJsYhXI/fQyz0xCqGOZL5xf4HHkw9NtRdCaIzYosQsy9Q5hzr9itMs96GyZ5DqmTpUGKZ2Af4e80dOtWVcXfOwJrywqmr6nYztfJ1CKqrFlLoSzPWRBGqRlCosapOeRBCE2JajokJRdCEmUh3o9XvkRSBoosSoVzWzeUkdI0U3x4shBLou4fOcs1BRJ8OpEiySohFDJIRAjJG6rhsO0KzZxnmOi1EB6rp6Rsmf8XUsP2dWF8liOueCzAQhXmB5VW2qRW0YHwNCiqRUcm1YkEdls1DWMiMTCFWFikOCA21o7yajKFUIVKtV06+gQZV5UdBzSooFMQaSGotVybQMqCrRIrkXdrqeYeYgJob9DrPFklWANfGYxYb4TIkQmnK3DnUzFwXnPZn3mHOYWTKzQtDP+ZTKl9qVMREF9Y/7JJaaANayiQ08FUKKIEY/h0tdR1pF7uwNub23Sdc7yrKGOuCkwHfWcD5DRIgrwWddkFNSFTGD/saQrCiw5Zz5rKKMiXmdiCjOeZCaiLBYldwYrbG+1uXdhycsgnJYeFDfeGZypFS3WyBQh8b9DUFNOe8baBPQzTWdppe8CT92Tv2Inhc8hrRdIkQu0otIJGKIKikGekS2ix4bwy4/8fln8SizWUkyKAYb5KNdzCmhrEixJlQVKcQGUFjjriKOVNXMzs6YL2fMyhXTqmSF0e12WFdPFRIhVZBKXrg85MWb6/zeW3d5OPbEtiBKKZFiE/ievEAgQXSBqmoCZjI7J0B/zAOb1lZ4jVuGBvyooKIXfJ+Ioh4SCUkQU8Ib5Bp55YUbXN5dZ//hCWJGrzdAen2ic6wWC6rJGeV8gVggLedYXRNDTR0Ck4N9Yqg4m52xDMa4rjlbBZaVYAghKbU4enkHpULKJS/c2uXR8Zg37p6CQowlycqW9U3E1PADDTliJAvUoUmHMT1Oj5Zk0yPybNvza1oS1rJD5xTxRf34uGZuKr0AEnFWMRh2iHXEIfT7Q75/sOTjj9+hDsbJ0T7z5ZLCO3YHHS6vd+lLxBtkvQ7lasV0NuXe6RkfnC64Pw/snywYT2ZEwDnwTrg8yHnu5R02h55URbbWunSyjJlACCUhVg1CfSL3g5HaucTQbDmNsfH2Zlmf9XmWDZGWBDUBS0/0lRojmDSBL6XYGsaRrAEqo2GXbgZq0OkO+P2PK944Kvij7/4RDx9+zGw+pwwJ55Ru5njp2iVevbHH7SuXmJ7MuHvvIdPllEfzyEHo8b0PHzKZzkEUFRBrOkwf7ldIqvmVn3yOXi8nRUMoqJNjNplffDaGcDH6iybQ+Yxi05ht+xyohKG79tRTf11VxZL9SDtNVM8bRhd8v5lQ1UYKJVXZBJxP7XR5+so628MNvne/5HfuR95/dJ8P3/8uvvAklMWi+fyirPnw4JiT6ZJu0aVczjg6m/DGBw84tQ7v3T9gPJ2RZ3mDAWggslPFF44H4ymTMkc14633Dvhg1afbG/DMVg8rV5yWdctst5nnj72k7XBdUPmC+cxnxBiIqkhKDTHa9paTGRbjhVHKmLi+rvyPf+Fnmc9W/OP/79/zrXfucXNvkx8cD/lnv/sG7x0ecXQ2ZrYM+DxjsSiJdbxoSqr3PJhMCMsxf+Zn/kvee/89Hs0WvH1mjM/O8G3GCCGAGUWWNWiyhn634M2PD9nI4Np6n+zRmFe2lc9dFmSvy//5duTDacKrND3BxrXbPqCg7nFG06bVhkoT/nGtpS8CnwFtz95SatBYqPlLL16HN/4DL+TC3/rLf4nXXn6Rp5++zXw+4cNHDxnPTiirkm7XMxyuNQDcgc8a4iL3jn632b+D3jrDosswg+nkjMJ7XLtnzawZC4bLmhVbVZGOGn/xS7e5PQJmh9z74Xd565t/wP1vvcHnBgYpNJnrHPo28Jcsa648a8rpvMjI81y8wURVh957iyk1/XuM2GIASYAlQowMuzlbVcXhex/S395h3SdeuHmFUc/xyq1NRpkDN+TKVsHx2YTFYk6eOcoyUYUaJ00jpaoCu1vbFEUHNbg1WmfNzzlt426INUhCREmWmv0tDUDDEvPFkrVexqjjuL45ZFCXLB6ekq/GrHXWWdSGbyjiizimIqhz50Y517RMvFP9IcaPiWGiIkmUmCLqzhspDtQTUqKfZxRqbN18iudfeI7Q73H0wV2czym8sTfaZDk5pZNnrHV6zOZjUoqoE3J19Hs9ViGyszbilZdeJFibbi2wt9bj3vEE1WYLJmtgr5mRUlPo1BE21wds9HPoDdhb75HSkpkleqJ4EQp1rCShrtE0iOQXJX2rLSDz3hARRX7oReWE1NLdljhPhdK6nzjFkqAaWNYlMfOMdrZRn6EEJscP0ZcuU9SRl+/c5KM3jskzZb3fwbltzhYrFmWJSOtZlfCnX36Rq1d2Wc5nCFBVNVf6ju21nKP5Cu+kMcQFBhFSMoZ5zrPbaxSayDp9lmdzQjenk2d0fI7kA8LUk2eGc9JWrsVF2997R54X+Myh6rBoJ5pi+s8hBuoYLMRAihGe6LJAwiSReeNsueKDKjK6fYVoke9/65s8/OF3KbpKHUr+1Oc/w0vXb6FJ8E5JqaauF1isWCyXlKXx8vXr/NSrnyaIx/kOFpXRYI2NrnB7s0c/hzKeMzwedZ7YFjyfuX2ZrTyRKWQCWpWcnS0p60TV6fIgeFZJ8FlT+eV50TDFeU5RNFeWOTLvzXuHy/Q/a1mW362qirqhjC4ws7XNRiMBAXWG0y5vPqqQ0QZ1vWJ+esbly1eQzCEaGa51+O/+3Fd4/urTlAs4OVtyOp0zXpQUxZBnd3f58ecuc/3KNvgORXeIiKPfKSgyx2YufPHmLrc218isRs1wltjsFXzpmWtc7UVyqxn0CzQTup2sacdjyHCd+9ETRZpyXM+Jkib4akvKiCokJIVEDPG7vqqqN0W1BAoed4YvegDngCIlo9sp+M69MW9+fMgrV5su0HQxJ9Y1g401xicztjf3+O//4ld47lvf5lt/+EfcO97HiaOrwna/4Gd/4os4Ubr9NeJ80fCBLqdf9Lm+6ZmXcz7z2WeZL5cczaqmAeogs4jWS67ubTBc77M/XnKyqMAXKJF5d8iDKfiWE4hOsBAulCB2ntG8Yeq0yerxTR9ieM+Lf09EX2xaKRcCs7YMtgvpmbjIXCO/98Ehn7mxxebV68ze+5DFIjIcDXHHx4TZGOtEXn3xNne2ezx8eI9P7n3C/tEJX/zi57iys8X+o310ekZYrJhNpzw4WbA/nnFpc42ynlItF3zh2Vsowtl8yeFkyv5kTkeM566NcGqcTGZIb41RUdDrOI6yEbNqSaah4RKJjaymXUznHFnKMcsTvqsi8p6l+j23tXclisgNVf2TCLEJjrR4QFt90Hl/wFD1HJ3OeO2ZS2z2e0jmKas5uzeusDyZUi9KUkhUiyWr5ZzT4wNOj4946vZTPHvrJv/u3/47/tm//B0cibiY8M7du/zHDz7i7fsHjOdz6hiYryr6Wc5aN8c7oQ41p4uSS2vCZ24NGQzXePOd+zxcZAyI7O3t8O2J43RVgzVkSLJETA0z1IizWmyhGlW8CvJ/GOnfaFsC//MWNKulhMXHgsVzIOGzrLGidxyvat66e8hovU9ZLji494D6bAHAbHLK4mSfanbC+GSfDz/+gMFgyJ07d1jfvMS1p1/kxlOfIuga/+n9T/jdt9/h0WJFZzAkaU6QHFXP2XTGvYMDHh0dMZ5OmC/mDAohWmQ8WXB4VnLv6JSAUa/vcG+6xKtdlMGhZYZCgFALoYIUlZRUDUOUfy4K3jmnqvqHwPeBT1kimZmKpAvJqdOGb7P2vvCBT86WqDo2dnY5OrrH+OEhZ5MFZV1Th5JVVfHJJx9x7cZ1rly9yWC0ieWe3WuXuT1b8tHde7zz6Ijo15hOpsS0wA37DIseUY2jkMhR6uWS8aoiU2PQ6zBZBabLMctVYj137Kz3uT+PJPW4ppXTijNTow+0VuCJIOKSUy+q+n1U/lBM1F26etM7p7WI9ICftmTRMH0skTvHz4/lM+Jy6sWK1566xM7GgB+8833KusbISA2pwHK1oOh2WNDhOx/e59HhIYvljEjibDpBLNHNM/6rL73G1tqQ2XxGFSOzsuTeeM57R2esorFWZCyrSJF5uoXjcHzGYllxeDRl1O2ycfUWbxxHlqHpCbUKEVJq+ARtY5n3SpZpzLLMZT7/W5n3/9459e7S1adNxATsPcx+0bB+I0pW0dYAglwoMFAl9znH84q3PrjHO+++z+nJPiqJyjpkeUHmhH63Q6+3xj/6t9/mOx/vc2Nnm2euXoEQkaqmJxl769vMTk+ppjP6WcZ6t8NwrcvJfMW9owlHiwWDnrK3sc6qMj5+dMz6Wk5H4TtHyrS3xw8WnoPKcCKt/rjVIEf/WN0qivdiPlP1mZ5kvni9yItF5vPkU4oG0SHpwJC/p+r+Ok072Z+7k7X6mXODKIrPCt7cn/ONj1b86RsdPtvtcjCecHi25ObOGtf3tjidrKjKQFwtef+HH3D37fc5O1uSvDIcbbCqamazKcuyZLasCElZWcUiBPYGHXyREZOyLCuOZjOWq0Dhc4IWnA63OE4FYoFO7qio8OZb/BLBndN5rWIEYrLkU7K/J3DgvHPe+ehTKkEkqaiKyN/F7JcMdptq2NTMMJGmkGnTYmpJk343Qzs5d8sFST1WLTgqHYlAv5dT5AO2B11efeEZPv+p28xnkbX+JZwrmJ2c8WD/AVVZ0RWoVyvuLya8+fAuIa24cWmTh6dniAmnsxnzsiT3jkWZ2C8TK1Nyr2AZMSacE3wyzKdWDhtb9kpQTaklgx7FZH83JdRaRbPburTXKr5URWSuIkcCf05Eoqjqj5TILTOckrSYSVAxQqjJlxPWcyFoThlhOp8xWdbUdeBnv/wlblzZZTTo0ckLLu9d5vL6iEu9Ls9f3aNIkYPZMQ9nJ1RpxeVRjxs76xjC8WRJFSrqesG10RpVWfPBzLMsthohgjV9jGTn+ldrGe3HimkRidbI+H/Zqfv9Iuuo91kSAW8pgVOk0VI6Uf0tRX4e7CcRic0JCi4IkpQSZtWFYsjhWKWCt86Mjc6SPFeW0uHhsmS1OuHG3h79bsaiqpmvFhw8OOSb3/wGi2UiIsQY+PD+PT48OSRmxs5Gn163w6qqibFuiNS4Yq2TkTvHWS1M801Sy0w/PuyRWlV+q2RpNcYND5o88Dsm/FaIwYUUYowRUcG3QA9pZCam6hLwS5j9gYisq6qpSCt3TxdqLREDHGaKuoyjCB+djrnSHaNrm+xsbXJ8fIw6YTGbkPsMp8Jw2CFJyZsffcAnZ3PGizmj4ZDdrXU2hznrvQLvMmbLBZPlin7hGfimqDmcrLDuCOmttecMeCyPa6FusieU8tJIHyylU9BfMkvJadSqrslD3WiFWz0ooopzPjlVZ/C+mb0O/D+iWlsjp2uKJYuQzg9SNIIop1Ca45PQZ9vmDFo9rrhGp1PXJZlzeO/pD4f8iS+9xo3nXuCHn9xnMj5he61LL4PVakFU4fCsIVLraMS6JvpGIN3LIi88t8c3HpVU0mlJqydOoLRGaDhNMUMCUTKQ1430viVciCHWdUVZLkEMN7p0CeebwTnncc6bU/Ui+l0VNkTkvxAhpJRcTC23l1pL27kBhJiEa9tdvvzZq7z51vepRVjWicpyRut9hmsFLsuQYsBo+zIbm5uNAKLTYb3j6XSyto2e8eBkzHgZODibkkgElOnZjD/zhadYlCVv/uAel6/scVpWqFgj3LT4I2IOQQKQqerfEZFfN2vqpEYOSMs3GB5rKqWU2v2tCdAomDf4NUupD3wtphhSSj7F1AQZaUgTp433dCXw9M46n3/+KT55/x5vfvyImA8Y3z2jrBI/8ZlbXNlVfK9LFWq+94Mf8Lv/6TuU0RgUyqDjMDPmy5L9acWD0wVH86b0nU0XvHJ5neubHe6eTfnBRx9x7eoWO/ku+6sa7xyx5TFVhRQlRJVMonzdLP1aK/SMTfe50SeE0PQdvdGktRQjsc31zmHJLJqZphRft2TEFL+WUqqBzDhvnyviPbFe8Lmb26yWS6pVzU998XMcLb/NH7z/gP1V4uA7C0yU56/PyfJ9qjLx3t0HvHMwZlYFcg+aIl3nqKqKo9mU2bKiisbqZMbze312N9c4mawQlFkU3vnwAz77fMEqX+MsNM0Ti4JBrU4zS3xdkNfNRLEYTcRQafsbDccpIeA2dndb7qw9mqIN6gsxtoLi4GKK/yLFdDWZvSrNkTUREfFZRl0t+fE7e+yN1vnGH73LT3zqGh0VhuubnE2XPDg6YbxYcXAy5f605J2Hh9w9OuFgUXNvvOLe8Skn8wXjVclkueLR8RnmfFP0nE3Z7hfcubxBVdU4n/HOwwl/+MkphjLQkpeu7XBWKfNg5hrezZvZ10XkdTCXolmM0R6fZ+CJrWK40c6lRgL3hHzyXHkdYmja1cnU4F9gsmGJL6mIiHNxuVrpq7c2+fKnn+KbP7jHw5MzXr25xSDvYMm4tLnJIM+ZnJ0wX8x5OJny3sGY/fGMk2XNyWTFbLVkVVXE2iirxHgxp04RS5HLgw7PXBoSo7Goao7mJR+dzHkwXpLnBRjcXFdujrrxZIVOq6ii+neAXwa0mXywEAIxxRYqWysLFlSzxgCqF4eSSC0FlC5oMWvbZaIk969F9AcGX45h1f/C07vhZ195Wr77wT15/6TiaH+fH3/uMlvrA+oQ8CrsbY/Y2d6kLJfN/j4ZU0WYL1fMZgtSgpQCdRUoywqzwFYv49aox7XRGg4oq5oqRpa1MS0jjyZLnHOYqGW5xo2O+Z0iHfc7vV84XaW/HU0US5bayZ8fkWlIaLlQlHnt4DZ2LjUdE+cazuwJ/G8Xp9AEETXvvA/J3hpk/PZXXnn2zpef37szPj2Ttx7Owsm0lOOjh/JTn77F3mhI5jKMRBkDw26P7cGAzfV1nCQsBqqqpKoqernQz6Ejkc2u5+p6wfWNDhvdrKntU9sfEIgJTuYVh7PSsjyL6juuKoPujAb/5uhg/8/vdez3tvpdPy6J07K6aJQ254PksfLNebz3ZFkH76RAW/q77T5cfOlcJSxtpC/rGLY63v/MK8+8e2vT/9er5fwXH83j35yZu1KuaqyuA8k0JlOXZfSkIKTArJqzPcjpFZvsDHt8cO8Rh5Mp02XJfFUhllACmROKLMPMqEKgGVLbo0yRMkialSGZiI8W/bIqH5yE9Nemi/k/yIoeb99/5HdHVfjS5avMGfLm3TH7ISJZRqGubbAoqjnONV0it713rZHE+Saqn0Pehv5ScNoIkWLkznaPV569mVKqlLRi2O+/+fHx/P86nIfFeDz91PjwwfBPffq2XNnasLoO0fnmvC8piHMOxMhUGHRyRl1HbhFJNRLr5ljbE8FYzHCuQVoWiVUSOVvWOl5UOq/Tvqj8r87l/4OQvrHR87Iz6OhZFeKkSoxPT7i12ePO9hpXtzrk6qmDBxohdZbnF/I/rz61JaNrO8HN4UXNPHUVcSnw/O4arz57g1G/z3sHJ0xWdbo06HG2rP3pMhyYyd8o69X/FrGvHs1nP5+cfDrWyaeqwjlHr99PrFYWYi0pE2LHSVWqdHLHZr/Au8h8VVuIyXJtzmmFhMSEgkmwpIsqMCvrt1bBfktw/1DF74ckmCv8eBnCbjRLSTiczKlMuD95j2ujNa5sb/HZzT5yZcC9SeLuNDKPDnWCV8H7rBVAtvIYbQuqEALPbA/54tM7DHqeo3HF9ycVi5jIEaZlZFIRVtFJHWoNIe5j8j8/Ohr/7SqGL2SZ/7Mppp+JMd5BtSiKDiE2HV/vcuqqYLHWRVwiOajTQrIUxVJzpkfVYVDWkXfnIfyrZR1/e1WnN0KS2HiJd865BBJOl4kPDqZEHFVSlqEmyzvcOytZhinvPjjFZ8ad65f4E9eGHC8cH89gmRJe1V0cnZe2vBwUGS8/e5299TUOj0743v0Fnc46qg0EjpaYlLFRbxtW1yGqIoa5yaQMy/nq932/9/uG/U+m8nysw4tgn8uy/JUYwmgxX91JoRx6ovlGhyB55iah5t0q1afO+2+rc29Wwb5Xxvh2GSWsaqOKCVXxqhpNtRECA/MKsBrvIoaQuYxVGahMOJ2d8MKN5kjzN95+yCB/yK2dEc9u7jDTHv8/dMnLeorKLAgAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@600;700;800&family=Yaldevi:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&display=swap">
+<style>*{box-sizing:border-box}body{margin:0}</style>
+<style>
+/* Layout: sticky slim bar, hero with chapter index, one chapter panel at a time. Answers stay hidden until tapped, like the red ink on the paper original. */
+:root{
+  --bg:#f3f5fc; --surface:#ffffff; --surface-2:#eaeefa; --ink:#161b3a; --muted:#565d86; --line:#d9deef;
+  --brand:#3846c8; --on-brand:#ffffff; --sun:#ffb703; --sun-soft:#fff1c9; --on-sun:#3a2600;
+  --ans:#c0262d; --ans-bg:#fdeaea;
+  --tip:#0c7f5f; --tip-bg:#ddf4ea;
+  --exp:#8f5400; --exp-bg:#fff0cf;
+  --ok:#0c7f5f; --ok-bg:#ddf4ea; --bad:#c0262d; --bad-bg:#fdeaea;
+  --f-head:'Gemunu Libre','Noto Sans Sinhala','Iskoola Pota',sans-serif;
+  --f-body:'Yaldevi','Noto Sans Sinhala','Iskoola Pota','Nirmala UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1124; --surface:#171b37; --surface-2:#21264a; --ink:#e8eafb; --muted:#a2a8d2; --line:#2c3262;
+    --brand:#8f9aff; --on-brand:#0e1124; --sun:#ffc533; --sun-soft:#3b2f10; --on-sun:#ffe9a8;
+    --ans:#ff8e88; --ans-bg:#3a1c29;
+    --tip:#5ddab4; --tip-bg:#11362e;
+    --exp:#ffc861; --exp-bg:#3a2e10;
+    --ok:#5ddab4; --ok-bg:#11362e; --bad:#ff8e88; --bad-bg:#3a1c29;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1124; --surface:#171b37; --surface-2:#21264a; --ink:#e8eafb; --muted:#a2a8d2; --line:#2c3262;
+  --brand:#8f9aff; --on-brand:#0e1124; --sun:#ffc533; --sun-soft:#3b2f10; --on-sun:#ffe9a8;
+  --ans:#ff8e88; --ans-bg:#3a1c29;
+  --tip:#5ddab4; --tip-bg:#11362e;
+  --exp:#ffc861; --exp-bg:#3a2e10;
+  --ok:#5ddab4; --ok-bg:#11362e; --bad:#ff8e88; --bad-bg:#3a1c29;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{
+  background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 48px;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--surface)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{max-width:980px;margin:0 auto}
+
+/* top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line);
+  margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px))) ;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.bar .wrap{display:flex;align-items:center;gap:12px;min-height:56px;flex-wrap:wrap;padding-block:6px}
+.brand{font-family:var(--f-head);font-weight:800;font-size:1.25rem;display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
+.brand b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--on-sun);font-family:var(--f-body);font-size:.95rem;flex:none}
+.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:5px 14px;font-size:.88rem;line-height:1.6}
+.btn:hover{border-color:var(--brand)}
+.btn[aria-pressed="true"]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+
+
+/* credit + watermark */
+.bn{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.bn small{font-size:.66rem;font-weight:600;color:var(--muted);letter-spacing:.05em}
+.ctag{margin-left:10px;font-size:.78rem;color:var(--muted);font-weight:600;letter-spacing:.03em}
+.by strong{color:var(--brand)}
+.credit{margin-top:56px;padding:22px;border-radius:16px;background:var(--surface);border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
+.credit b{font-size:1.15rem;font-family:var(--f-head);font-weight:800}
+.credit span{color:var(--muted);font-size:.9rem}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;padding-block:44px 28px;align-items:start}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:600;letter-spacing:.06em;color:var(--brand);margin-bottom:6px}
+h1{font-family:var(--f-head);font-weight:800;font-size:clamp(2.4rem,6.6vw,3.9rem);line-height:1.45;margin:0 0 14px;text-wrap:balance}
+h1 mark{display:inline-block;background:linear-gradient(135deg,var(--brand),#8a63ff);color:var(--on-brand);border-radius:.32em;padding:0 .28em;line-height:1.35;margin-right:.08em}
+.by{color:var(--muted);margin:0 0 22px}
+.by strong{color:var(--ink);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.86rem;color:var(--muted)}
+.how{margin:0 0 14px;max-width:46ch;color:var(--muted)}
+.idx{display:grid;gap:10px}
+.idx a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.idx a:hover{border-color:var(--brand)}
+.idx .g{grid-row:span 2;font-family:var(--f-head);font-weight:800;font-size:2rem;line-height:1;color:var(--brand);min-width:2ch;text-align:center}
+.idx .t{font-weight:600;line-height:1.5}
+.idx .c{font-size:.84rem;color:var(--muted)}
+.idx .soon{opacity:.8}
+
+/* tabs */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-block:8px 0;border-bottom:2px solid var(--line)}
+.tab{border:0;background:none;padding:10px 16px;font-weight:600;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-2px;border-radius:8px 8px 0 0}
+.tab[aria-selected="true"]{color:var(--brand);border-bottom-color:var(--brand)}
+.chead{padding-block:28px 6px}
+.grade{display:inline-block;background:var(--brand);color:var(--on-brand);font-weight:700;font-size:.82rem;letter-spacing:.08em;padding:2px 12px;border-radius:6px;margin-bottom:8px}
+h2{font-family:var(--f-head);font-weight:800;font-size:clamp(1.7rem,4.6vw,2.5rem);line-height:1.3;margin:0 0 6px;text-wrap:balance}
+.chips-nav{display:flex;gap:8px;overflow-x:auto;padding-block:10px 14px;scrollbar-width:thin}
+.chips-nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 14px;font-size:.9rem}
+.chips-nav a:hover{border-color:var(--brand);color:var(--brand)}
+
+/* sections */
+.sec{padding-top:26px}
+.sec>h3{font-family:var(--f-head);font-weight:800;font-size:1.55rem;margin:0 0 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;text-wrap:balance}
+.sec>h3 .score{font-family:var(--f-body);font-size:.84rem;font-weight:600;background:var(--sun-soft);color:var(--exp);padding:1px 12px;border-radius:999px}
+.stack{display:grid;gap:12px}
+
+.phase{background:var(--brand);color:var(--on-brand);border-radius:14px;padding:18px 22px;margin-block:10px 4px}
+.phase h4{font-family:var(--f-head);font-size:1.45rem;margin:0;line-height:1.4}
+.phase p{margin:2px 0 0;opacity:.92;font-size:.92rem}
+.sub{font-family:var(--f-head);font-weight:800;font-size:1.2rem;margin:18px 0 0;display:flex;align-items:center;gap:10px}
+.sub::before{content:"";width:26px;height:10px;background:var(--sun);clip-path:polygon(0 0,70% 0,100% 50%,70% 100%,0 100%);flex:none}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.qa .q{display:flex;gap:12px;align-items:flex-start}
+.qa .no{flex:none;min-width:2.2em;height:2.2em;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);color:var(--brand);font-weight:700;font-size:.82rem;padding-inline:4px;line-height:1}
+.qa h4{margin:0;font-weight:500;font-size:1rem;min-width:0;line-height:1.7;overflow-wrap:anywhere}
+.rev{margin:12px 0 0 calc(2.2em + 12px);border:0;color:var(--on-brand);background:var(--brand);border-radius:999px;padding:3px 18px;font-size:.86rem;font-weight:600;box-shadow:0 2px 0 color-mix(in srgb,var(--brand) 60%,#000);transition:filter .15s,transform .1s}
+.rev:hover{filter:brightness(1.1)}
+.rev:active{transform:translateY(1px);box-shadow:none}
+.ans{display:none;margin:12px 0 0 calc(2.2em + 12px)}
+.qa.open .ans,body.all .qa .ans{display:block}
+.qa.open .rev,body.all .qa .rev{display:none}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li,.lines li{display:flex;align-items:center;gap:10px;background:var(--ans-bg);color:var(--ans);font-weight:600;border-radius:999px;padding:3px 16px 3px 12px;overflow-wrap:anywhere;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ans) 28%,transparent);animation:rise .35s both}
+.chips li::before,.lines li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ans);flex:none}
+.chips li:nth-child(2),.lines li:nth-child(2){animation-delay:.06s}
+.chips li:nth-child(3),.lines li:nth-child(3){animation-delay:.12s}
+.chips li:nth-child(n+4),.lines li:nth-child(n+4){animation-delay:.18s}
+.lines{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.lines li{border-radius:14px;padding:6px 16px 6px 12px}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+.tip{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.tag{background:var(--tip-bg);color:var(--tip);font-size:.78rem;font-weight:700;letter-spacing:.04em;border-radius:6px;padding:0 10px}
+.exp{background:var(--exp-bg);color:var(--exp);font-weight:600;border-radius:10px;padding:2px 12px;overflow-wrap:anywhere}
+.note{color:var(--tip);font-size:.88rem;font-weight:600;margin-top:8px}
+
+.tblwrap{overflow-x:auto;margin-top:12px}
+table{border-collapse:separate;border-spacing:0 8px;width:100%}
+th{padding:2px 16px 0;text-align:left;font-size:.78rem;font-weight:700;letter-spacing:.06em;color:var(--brand);background:none}
+td{padding:11px 16px;background:var(--surface-2);vertical-align:middle;line-height:1.6;transition:background .15s}
+td:first-child{border-radius:14px 0 0 14px;font-weight:600}
+td:last-child{border-radius:0 14px 14px 0}
+tr:hover td{background:color-mix(in srgb,var(--brand) 10%,var(--surface-2))}
+@media (max-width:640px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tbody tr{background:var(--surface-2);border-radius:14px;padding:6px 0;margin-bottom:10px}
+  td,td:first-child,td:last-child{background:none!important;border-radius:0;padding:6px 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  td[data-label]:not([data-label=""])::before{content:attr(data-label);flex:0 0 6.5em;font-size:.78rem;font-weight:700;color:var(--brand)}
+}
+.cellbtn{border:0;background:var(--ans-bg);color:var(--ans);font-weight:600;border-radius:999px;padding:1px 14px;text-align:left;transition:filter .2s;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ans) 28%,transparent)}
+.cellbtn:not(.on){filter:blur(6px)}
+body.all .cellbtn,.card.open .cellbtn{filter:none}
+.multi{display:flex;flex-wrap:wrap;gap:6px}
+.essay .sl{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:4px}
+.essay .sl li b{font-size:.95rem}
+.essay .ft{display:block;color:var(--muted);font-style:normal;font-size:.9rem;margin-top:4px}
+.cellnote{display:block;color:var(--tip);font-size:.82rem;font-weight:600}
+.tools-row{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.tools-row .qt{margin:0;font-weight:500;min-width:0;flex:1 1 240px}
+.mini{border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:0 12px;font-size:.82rem}
+
+.info{border-left:4px solid var(--sun);background:var(--surface);border-radius:0 14px 14px 0;padding:14px 18px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.info h4{margin:0 0 6px;font-weight:700}
+.info ul{margin:0;padding-left:1.2em}
+.info li{margin-block:2px}
+.info p{margin:0}
+
+
+/* data bars */
+.bars{display:grid;gap:10px;margin-top:12px}
+.bar-row{display:grid;grid-template-columns:minmax(96px,150px) minmax(0,1fr) auto;gap:12px;align-items:center}
+.bar-row .n{font-weight:500}
+.track{background:var(--surface-2);border-radius:999px;height:16px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--brand),var(--sun));border-radius:999px;min-width:6px}
+.bar-row .v{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ans);min-width:9ch;text-align:right}
+.cap{font-size:.84rem;color:var(--muted);margin:8px 0 0}
+.tl{list-style:none;margin:12px 0 0;padding:0 0 0 22px;border-left:3px solid var(--line);display:grid;gap:14px}
+.tl li{position:relative;display:flex;gap:12px;flex-wrap:wrap;align-items:baseline}
+.tl li::before{content:"";position:absolute;left:-30px;top:.65em;width:13px;height:13px;border-radius:50%;background:var(--sun);border:3px solid var(--bg)}
+.tl .y{font-weight:700;color:var(--ans);font-variant-numeric:tabular-nums;min-width:8.5ch}
+
+/* mcq */
+.mcq .opts{display:grid;gap:8px;margin:12px 0 0 calc(2.2em + 12px);grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.opt{display:flex;gap:12px;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;line-height:1.55;align-items:center;min-width:0;transition:transform .15s,border-color .15s,box-shadow .15s,opacity .2s}
+.opt i{font-style:normal;font-weight:700;color:var(--brand);flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);font-size:.85rem;line-height:1}
+.opt span{min-width:0;overflow-wrap:anywhere}
+.mcq.done .opt{cursor:default}
+.opt.right{background:var(--ok-bg);border-color:var(--ok)!important;color:var(--ok);font-weight:600}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)!important;color:var(--bad)}
+.opt.right i{background:var(--ok);color:var(--surface);font-size:0}
+.opt.right i::after{content:"✓";font-size:.95rem}
+.opt.wrong i{background:var(--bad);color:var(--surface);font-size:0}
+.opt.wrong i::after{content:"✕";font-size:.85rem}
+.verdict{font-weight:700}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--bad)}
+.meter{flex:1 1 120px;max-width:220px;height:8px;background:var(--surface-2);border-radius:999px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--ok);border-radius:999px;transition:width .35s}
+.mcq .extra{margin:10px 0 0 calc(2.2em + 12px);display:grid;grid-template-columns:1fr 1fr;gap:4px 24px;font-size:.95rem;color:var(--muted)}
+.mcq .extra div{min-width:0;overflow-wrap:anywhere}
+.fb{margin:10px 0 0 calc(2.2em + 12px);font-size:.9rem;display:none}
+.mcq.done .fb{display:block}
+.fb .tip{margin-top:6px}
+
+.essay ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.essay li{display:flex;gap:12px;min-width:0}
+.essay li b{flex:none;min-width:2.4ch;color:var(--brand);font-family:var(--f-head);font-size:1.1rem}
+.essay li span{min-width:0;overflow-wrap:anywhere}
+.soon-card{border:2px dashed var(--line);border-radius:14px;padding:22px;color:var(--muted);text-align:center;margin-top:28px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:22px;padding-top:28px}
+  .rev,.ans,.mcq .opts,.mcq .extra,.fb{margin-left:0}
+  .bar-row{grid-template-columns:minmax(0,1fr) auto}
+  .bar-row .track{grid-column:1/-1;order:3}
+  .brand span{font-size:1.02rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cellbtn,.opt,.meter i,.rev{transition:none}.chips li,.lines li{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <div class="brand"><b>10</b><span class="bn">10 වසර මුළු පොතම<small>Created by Mesandu Methmal</small></span></div>
+  <div class="tools">
+    <button class="btn" id="allBtn" aria-pressed="false" type="button">සියලු පිළිතුරු පෙන්වන්න</button>
+    <button class="btn" id="themeBtn" type="button" aria-label="Light හෝ dark මාරු කරන්න">අඳුරු / ආලෝක</button>
+  </div>
+</div></div>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="eyebrow">ශ්‍රේණිය 10 · ඉතිහාසය</span>
+      <h1><mark>10 වසර</mark> මුළු පොතම එක දවසින්</h1>
+      <p class="by">Resources by <strong>Shehan Bandara</strong> · ශෙහාන් බණ්ඩාර<br>Created by <strong>Mesandu Methmal</strong></p>
+      <p class="how">ප්‍රශ්නය කියවලා, පිළිතුර ඔබ හිතට ගෙන, ඊට පස්සේ පිළිතුර බලන්න. බහුවරණ ප්‍රශ්න ඔබම උත්සාහ කරන්න.</p>
+      <div class="legend">
+        <span class="chips"><li style="background:var(--ans-bg);color:var(--ans);font-weight:600;border-radius:10px;padding:0 12px;list-style:none">පිළිතුර</li></span>
+        <span class="tag">කෙටි ක්‍රමය</span>
+        <span class="exp" style="padding:0 12px">මතක තබාගන්න</span>
+      </div>
+    </div>
+    <nav class="idx" id="idx" aria-label="පරිච්ඡේද"></nav>
+  </section>
+
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panel" role="tabpanel"></div>
+
+  <footer class="credit"><div><b>Created by Mesandu Methmal</b><br><span>Resources &amp; tutes: Shehan Bandara · ශෙහාන් බණ්ඩාර</span></div><span>© 2026 Mesandu Methmal &amp; Shehan Bandara. All rights reserved.</span></footer>
+</main>
+
+<script>
+/* ---------- DATA ---------- */
+const BOOK=[
+{id:'ch1',grade:'GRADE – 10 – 01',title:'ඉතිහාසය හැදැරීමේ මූලාශ්‍රය',sections:[
+ {id:'lit',title:'සාහිත්‍ය මූලාශ්‍ර',items:[
+  {t:'qa',n:1,q:'මූලාශ්‍ර වර්ගීකරණය කරන ප්‍රධාන කොටස් දෙක ලියන්න',a:['සාහිත්‍ය මූලාශ්‍ර','පුරාවිද්‍යා මූලාශ්‍ර']},
+  {t:'qa',n:2,q:'සාහිත්‍ය මූලාශ්‍ර වර්ගීකරණය කරන ප්‍රධාන කොටස් දෙක ලියන්න',a:['දේශීය සාහිත්‍යය මූලාශ්‍ර','විදේශීය සාහිත්‍ය මූලාශ්‍ර']},
+  {t:'qa',n:3,q:'පුරාවිද්‍යාත්මක මූලාශ්‍ර වර්ගීකරණය කරන ප්‍රධාන කොටස් තුනක් ලියන්න',a:['අභිලේඛන','කාසි','නටඹුන්','පුරාවස්තු','චිත්‍ර, මූර්ති හා කැටයම්'],tip:'ආ කා නා පු චිත්‍ර'},
+  {t:'qa',n:4,q:'ක්‍රි.ව. 4 වන සියවසේ රචනා කළ, තොරතුරු කෙටියෙන් දක්වා තිබීම, මෙරට පැරණිම වංශකථාව කුමක්ද?',a:['දීපවංශය']},
+  {t:'qa',n:5,q:'මහානාම හිමියන් විසින් රචනා කළ බුදුන්ගේ ලංකා ගමනයේ සිට මහසෙන් රජු දක්වා තොරතුරු ඇතුලත් වී ඇති, ක්‍රි .ව. 5 හෝ 6 වන සියවස්වල රචනා කළ වංශකථාව කුමක්ද?',a:['මහාවංශය']},
+  {t:'qa',n:6,q:'මහාවංශය රචනා කිරීමේ දී ආභාශය ලබාගත් වෙනත් කෘති තුනක් නම් කරන්න',a:['උත්තර විහාරට්ඨ කථාව','විනයට්ඨ කථාව','සීහලට්ඨ කථාව'],tip:'උංග විනය සිංහලයී'},
+  {t:'qa',n:7,q:'මහාවංශයට ලියන ලද ටීකාව නම් කරන්න',a:['වංසත්ථප්පකාසනිය']},
+  {t:'qa',n:8,q:'රජරට ඉතිහාසය හැදෑරිය හැකි ග්‍රන්ථ තුනක් ලියන්න',a:['බෝධිවංශය','ථූපවංශය','ධාතුවංශය']},
+  {t:'qa',n:9,q:'ගම්පොල සිට කෝට්ටේ දක්වා ඉතිහාසය හැදෑරීමට ඇති ග්‍රන්ථ දෙකක් ලියන්න',a:['නිකාය සංග්‍රහය','රාජාවලිය'],tip:'අ පෝ ද යා කුඩේ ගනින්කො මහ'},
+  {t:'qa',n:10,q:'මෙරට ආගමික ඉතිහාසය හා දේශපාලන ඉතිහාසය හැදැරිය හැකි ග්‍රන්ථ දෙක පිළිවෙළින් ලියන්න',a:['ආගමික - නිකාය සංග්‍රහය','දේශපාලන - රාජාවලිය']},
+  {t:'qa',n:11,q:'සන්දේශ කාව්‍ය තුනක් නම් කරන්න',a:['මයූර සන්දේශය','තිසර සන්දේශය','සැළලිහිණි සන්දේශය']},
+  {t:'qa',n:12,q:'ප්‍රශස්ති කාව්‍යක් හා හටන් කාව්‍ය තුනක් ලියන්න',a:['ප්‍රශස්ති - පැරකුම්බා සිරිත','හටන් - කොන්ස්තන්තීනුද හටන / සීතාවක හටන / ඉංග්‍රීසි හටන']},
+  {t:'qa',n:13,q:'ඉතිහාසය අධ්‍යනය කිරීමේ දී සාහිත්‍ය මූලාශ්‍ර යොදා ගැනීමේ දී සැලකිලිමත් විය යුතු කරුණු තුනක් ලියන්න',a:['රචනා වූ කාලය','කතුවරයාගේ අරමුණ','කතුවරයා']},
+  {t:'qa',n:14,q:'ලංකාව පිළිබඳ සඳහන් වන ඉන්දියානු මූලාශ්‍ර තුනක් ලියන්න',a:['සීලප්පදිකාරම්','මණි මේකලෛයි','පදිරුප්පත්තු']}
+ ]},
+ {id:'foreign',title:'විදේශීය කතුවරුන් හා ග්‍රන්ථ',items:[
+  {t:'tbl',n:15,q:'පහත වගුවේ දැක්වෙන හිස්තැන් පුරවන්න. (ලංකාවට පැමිණි)',head:['ජාතිය','කතුවරයා','ග්‍රන්ථය'],
+   rows:[['චීන','~පාහියන්','දේශාටන වාර්ථා|බෞද්ධ රාජධානි පිළිබඳ විස්තර'],['~අරාබි','ඉබන් බතූතා','දේශාටන වාර්ථා'],['පෘතුගීසි','රිබෙයිරෝ','~ලංකා ඉතිහාසය'],['~ඔලන්දය','~බැල්දියෙස්','ලංකා පුරාවෘත්තය'],['~ඉංග්‍රීසි (බ්‍රිතාන්‍ය)','රොබට් නොක්ස්','~එදා හෙලදිව']]},
+  {t:'tbl',n:16,q:'පහත වගුවේ දැක්වෙන හිස්තැන් පුරවන්න. (ලංකාවට නොපැමිණි)',head:['ජාතිය','කතුවරයා','ග්‍රන්ථය'],
+   rows:[['ග්‍රීක','~ඇරිස්ටෝටල්','ඩීමුණ්ඩෝ'],['~ග්‍රීක','මෙගස්තීන්','~ඉන්ඩිකා'],['රෝම','~ප්ලිනි','නැචුරොලියා හිස්ටෝරියා'],['~රෝම','ටොලමි','~භූගෝල ශාස්ත්‍ර ප්‍රවේශ'],['චීන','~හියුං සියං','දේශාටන වාර්ථා'],['~පෘතුගීසි','~ක්වෙරෝස්','ලංකාධිපත්‍ය']]}
+ ]},
+ {id:'arch',title:'පුරාවිද්‍යා මූලාශ්‍ර',items:[
+  {t:'qa',n:17,q:'සාහිත්‍ය මූලාශ්‍රවල ප්‍රයෝජන තුනක් ලියන්න',a:['ඓතිහාසික කාල අනුපිළිවෙල සකස් කර ගැනීම','එක් එක් කාල වල දේශපාලන, ආර්ථික, සමාජ තොරතුරු ලබා ගැනීම','රටක විදේශ සම්බන්ධතා දැන ගැනීම']},
+  {t:'qa',n:18,q:'අභිලේඛන ලියා ඇති මාධ්‍ය අනුව වර්ග කළ හැකි ආකාර 5 ක් ලියන්න',a:['ශිලා ලිපි','දැව','බිත්ති','තඹ තහඩු','රන් තහඩු']},
+  {t:'qa',n:19,q:'සෙල්ලිපි ලියා ඇති ගල්වල ස්වරූපය අනුව බෙදෙන කොටස් 05 ක් ලියන්න',a:['ලෙන් ලිපි','ගිරි ලිපි','ටැම් ලිපි','පුවරු ලිපි','ආසන ලිපි']},
+  {t:'qa',n:20,q:'මෙරට පැරණිම ශිලා ලිපි හඳුන්වන නම ලියන්න',a:['බ්‍රාහ්මී ලිපි']},
+  {t:'qa',n:21,q:'සෙල්ලිපි ලිවීම ආරම්භ වූ සියවස ලියන්න',a:['ක්‍රි.ව. දෙවන සියවසින් පසු']},
+  {t:'qa',n:22,q:'ක්‍රි.පූ. දෙවන සියවසින් පසු ලියන ලද සෙල්ලිපි වලින් අනාවරණය කරගත හැකි තොරතුරු 4 ක් ලියන්න',a:['විහාරවලට ගම් බිම් පිදීම','රජයේ නීති මහජනතාවට දැනුම් දීම','බදු අය කිරීම','වෙළඳාම']},
+  {t:'qa',n:23,q:'සෙල්ලිපිවල ප්‍රයෝජන තුනක් ලියන්න',a:['වෙළඳාම පිළිබඳ දැනගත හැකි වීම','පුද්ගලයින්ගේ සේවය ඇගයීම පිළිබඳ දැනගත හැකිවීම','සාහිත්‍ය මූලාශ්‍රවල තොරතුරු තහවුරු කර ගැනීම']},
+  {t:'qa',n:24,q:'දේශීය කාසි අතර පැරණිම කාසිය හා පොළොන්නරුවේ භාවිතා වූ කාසිය ලියන්න',a:['පැරණිම - කහාපණ','පොළොන්නරුව - තඹ මස්ස']},
+  {t:'qa',n:25,q:'මෙරටින් හමු වූ විදේශීය කාසි තුනක් නම් කරන්න',a:['රෝම කාසි','චීන කාසි','ඉන්දියානු කාසි']},
+  {t:'qa',n:26,q:'කාසිවල වැදගත්කම පිළිබඳ කරුණු තුනක් ලියන්න',a:['රටේ ආර්ථිකත්වය දැන ගැනීම','වෙළඳාම දැන ගැනීම','ලෝහ භාවිතය දැන ගැනීම']},
+  {t:'qa',n:27,q:'නටඹුන්වල වැදගත්කම් තුනක් ලියන්න',a:['පැරණි තාක්ෂණය දැන ගැනීම','පරිසර සංරක්ෂණය දැන ගැනීම','ජල පාලනය දැන ගැනීම']},
+  {t:'qa',n:28,q:'චිත්‍ර හා මූර්තිවල වැදගත්කම් තුනක් ලියන්න',a:['අතීත ජනතාවගේ ඇඳුම් පැලඳුම්','කලා කුසලතාවය','ආභරණ භාවිතය දැන ගැනීම']},
+  {t:'qa',n:29,q:'පුරාවස්තුවල වැදගත්කම් තුනක් ලියන්න',a:['පැරණි සංස්කෘතිය දැන ගැනීම','පැරණි තාක්ෂණය දැන ගැනීම','ජීවන ක්‍රමය දැන ගැනීම']},
+  {t:'qa',n:30,q:'පුරාවිද්‍යා මූලාශ්‍ර විනාශ වීමට හේතු තුනක් ලියන්න',a:['නාගරීකරණය','කෘෂිකාර්මික කටයුතු','රූප ඇදීම']},
+  {t:'qa',n:31,q:'පුරාවිද්‍යා මූලාශ්‍ර ආරක්ෂාකර ගැනීමට ගතහැකි ක්‍රියාමාර්ග දෙකක් ලියන්න',a:['නීති පැනවීම','පුරාවස්තු මත අකුරු ලිවීමෙන් වැලකී සිටීම']},
+  {t:'qa',n:32,q:'ඉතිහාසය ඉගෙන ගැනීමේ වැදගත්කම් තුනක් ලියන්න',a:['අතීතය තුළින් වර්තමානය තේරුම් ගෙන අනාගතය ගොඩනගා ගැනීම','සමාජය හා ලෝකය පිළිබඳ අවබෝධයක් ලබා ගැනීම','ජාතික සමගිය ගොඩ නැගීම']}
+ ]},
+ {id:'mcq1',title:'බහුවරණ ප්‍රශ්න',mcq:true,items:[
+  {t:'mcq',n:1,q:'මහාවංශයේ පළමු කොටස ලියා ඇත්තේ කුමන රාජ්‍ය සමයේ අවසානය දක්වාදැයි තෝරන්න',o:['දේවානම්පියතිස්ස රජු','දුටුගැමුණු රජු','මහා පරාක්‍රමබාහු රජු','මහසෙන් රජු'],c:3},
+  {t:'mcq',n:2,q:'මහානාම හිමියන් විසින් ලියන ලද මහාවංශයට ලියන ලද ටීකාව ලෙස සැලකෙන්නේ කුමක් ද',o:['ජාතකට්ඨ කතාව','වංසත්ථප්පකාශිනී','උත්තර විහාරට්ඨකථා','විනයට්ඨකථා'],c:1},
+  {t:'mcq',n:3,q:'ශ්‍රී ලංකාවේ දේශීය සාහිත්‍ය මූලාශ්‍ර අතර වඩාත් පැරණිම කෘතිය වන්නේ කුමක් ද',o:['පූජාවලිය','දළදා සිරිත','මහාවංශය','දීපවංශය'],c:3,tip:'දීපවංශය 4 වන සියවස. මහාවංශය 5/6 සියවස්.'},
+  {t:'mcq',n:4,q:'මෙරට පැමිණ මෙහි ඇති තතු දැක බලා ඒ පිළිබඳව වාර්ථා තැබූ විදේශීය කතුවරයෙක් වන්නේ',o:['ඉබන් බතූතා','මෙගස්තීන්','ප්ලිනි','හියුං සැන්'],c:0,tip:'ඉබන් බතූතා - අරාබි · මෙගස්තීන් - ග්‍රීක, ඉන්ඩිකා · ප්ලිනි - රෝම, නැචුරාලිස් · හියුං සැන් - චීන'},
+  {t:'mcq',n:5,q:'ශ්‍රී ලංකාව පිළිබඳ තොරතුරු අඩංගු දකුණු ඉන්දීය දෙමළ ග්‍රන්ථයක් නොවන්නේ',o:['මණිමේඛලෛයි','ශේගරාශසේකර මාලෛ','සීලප්පදිකාරම්','පදිරුප්පත්තු'],c:1,tip:'ශේගරාශසේකර මාලෛ යනු යාපනය රාජධානිය පිළිබඳ ග්‍රන්ථයකි.'},
+  {t:'mcq',n:6,q:'කීර්ති ශ්‍රී නිශ්ශංකමල්ල රජතුමා විසින් කරවන ලද ගල්පොත සෙල්ලිපිය පිහිටා තිබෙන්නේ',o:['අනුරාධපුරය','මීහින්තලය','පොළොන්නරුව','තන්තිරිමලේ'],c:2},
+  {t:'mcq',n:7,q:'පැරණි කාසි පිළිබඳ හදාරණ විෂය හඳුන්වන නම වන්නේ',o:['කාසි විද්‍යාව','නාණක විද්‍යාව','භෞතික විද්‍යාව','තාරකා විද්‍යාව'],c:1},
+  {t:'mcq',n:8,q:'පොළොන්නරු රාජ්‍ය සමයේ භාවිතා කළ කාසි වර්ගය වන්නේ',o:['පුරාණ','ධරණ','ස්වස්තික','තඹමස්ස'],c:3}
+ ]}
+]},
+
+{id:'ch2',grade:'GRADE – 10 – 02',title:'ශ්‍රී ලංකාව ජනාවාස වීම',sections:[
+ {id:'intro',title:'ආරම්භය',items:[
+  {t:'qa',lab:'•',q:'ලංකාව ජනාවාස වී ඇත්තේ අදින් වසර කොපමණ කාලයකට පෙර ද',a:['වසර 125 000']},
+  {t:'qa',lab:'•',q:'ලංකාව ජනාවාස කරගත් මානවයා හඳුන්වන නම කුමක් ද',a:['හෝමෝ සාපියන්']},
+  {t:'info',title:'ජනාවාස වීම බෙදෙන අවධි තුන',list:['ප්‍රාග් ඓතිහාසික යුගය','පූර්ව ඓතිහාසික යුගය','මුල් ඓතිහාසික යුගය']}
+ ]},
+ {id:'prag',title:'ප්‍රාග් ඓතිහාසික යුගය',items:[
+  {t:'phase',title:'ප්‍රාග් ඓතිහාසික යුගය'},
+  {t:'qa',lab:'•',q:'ප්‍රාග් මානවයින්ගේ ප්‍රධාන යැපීමේ ක්‍රම දෙකක් ලියන්න',a:['දඩයම් කිරීම','ඇවිද යමින් ආහාර එකතු කිරීම']},
+  {t:'qa',lab:'•',q:'ප්‍රාග් ඓතිහාසික ජනාවාස ව්‍යාප්ත වූ දේශගුණික කලාප 3 ක් ලියන්න',a:['පහතරට වියළි කලාපය','ශුෂ්ක කලාපය','පහතරට තෙත් කලාපය']},
+  {t:'bars',q:'ප්‍රාග් ඓතිහාසික යුගයේ පහත ස්ථානවල කාලවකවානු ලියන්න (අදින් වසර)',rows:[['පතිරාජවෙල',125000],['බුන්දල',80000],['පාහියංගල',38000],['බටදොඹ ලෙන',28000],['බෙලි ලෙන',15000],['බෙල්ලන්බැඳිපැලැස්ස',12000],['අළුලෙන',10350]],max:125000,cap:'තීරුවේ දිග අදාළ වසර ගණනට සමානුපාතිකයි.'},
+  {t:'qa',lab:'•',q:'ප්‍රාග් ඓතිහාසික ජනාවාස ස්වරූප දෙක ලියන්න',a:['එළිමහන් ස්ථාන','ස්වාභාවික ගල්ගුහා']},
+  {t:'sub',title:'එළිමහන් ස්ථාන'},
+  {t:'tbl',q:'එළිමහන් ස්ථාන',head:['ප්‍රශ්නය','පිළිතුර'],rows:[['වෙරළාශ්‍රිත එළිමහන් ස්ථාන තුනක් ලියන්න','~මිනිහාගල්කන්ද · බුන්දල · පතිරාජවෙල'],['පහතරට තෙත් කලාපයේ එළිමහන් ස්ථානයක් ලියන්න','~බෙල්ලන්බැඳි පැලැස්ස'],['කඳුකර එළිමහන් දඩයම් ස්ථාන දෙකක් ලියන්න','~බණ්ඩාරවෙල · හෝර්ටන්තැන්න']]},
+  {t:'sub',title:'ප්‍රාග් ඓතිහාසික ස්වභාවික ගල්ගුහා'},
+  {t:'qa',lab:'•',q:'පහත රට තෙත් කලාපයේ ගල්ලෙන් තුනක් ලියන්න',a:['බෙලිලෙන','බටදොඹලෙන','පාහියංගල'],tip:'බෙන්ගෙ බල්ලා පාරනෙත්කලා'},
+  {t:'qa',lab:'•',q:'පහත රට වියළි කලාපයේ ගල්ලෙන් තුනක් ලියන්න',a:['පොතාන','අලිගල','පිදුරංගල'],tip:'පොන අල්ලා පිස්ස වියළි නිසා'},
+  {t:'sub',title:'ප්‍රාග් මානවයාගේ ජීවන රටාව'},
+  {t:'qa',lab:'•',q:'ප්‍රාග් මානවයාගේ ජීවන රටාව පිළිබඳ කරුණු තුනක් ලියන්න',a:['සංචාරක දඩයම්කරුවෙකු වීම','කුඩා කණ්ඩායම් ලෙස ජීවත් වීම','එළිමහන් කැන්වල හා ගල් ගුහාවල ජීවත් වීම'],tip:'සං කුඩා එළිමලා'},
+  {t:'qa',lab:'A',q:'ප්‍රාග් මානවයා සාමාජිකයින් 5 ට ජීවත් වීමට වර්ග මීටර් කීයක් අවශ්‍ය වන්නේ ද',a:['වර්ග මීටර් 50']},
+  {t:'qa',lab:'B',q:'බණ්ඩාරවෙල වර්ච්චිල් නම් ස්ථානයේ වර්ග මීටර් 150 ක් තිබුණි. එහි ප්‍රාග් මානවයින් කීයක් ජීවත් වී තිබේ ද',a:['25 ක්']},
+  {t:'qa',lab:'C',q:'බෙල්ලන්බැඳි පැලැස්සේ වර්ග මීටර් 120 කි. එහි ප්‍රාග් මානවයින් කීයක් ජීවත් වී තිබේ ද',a:['30 ක්']},
+  {t:'qa',lab:'D',q:'මළසිරුරු ගුහා තුළම වලදැමීම ප්‍රාග් යුගයේ දක්නට ලැබුණි. එසේ වල දම ලද සිරුරු 12, 30, 09 ක් හමුවූ ස්ථාන පිළිවලින් ලියන්න',a:['12 - බෙලිලෙන','30 - බෙල්ලන්බැඳිපැලැස්ස','09 - පාහියංගල']},
+  {t:'sub',title:'ප්‍රාග් මානවයාගේ ආහාර රටාව'},
+  {t:'qa',lab:'1',q:'දඩයමින් සොයාගත් ආහාර 4 ක් ලියන්න',a:['ගවරා','ඉත්නෑවා','වළි කුකුළා','වදුරා'],tip:'දඩයමින් ස්වාභාවිකව පුලුස්සාගන්න බෙල්ලන්'},
+  {t:'qa',lab:'2',q:'ස්වභාවිකව වැඩුණු ආහාර (ශාක) ආහාර තුනක් ලියන්න',a:['වල්දෙල්','කැළු කෙසෙල්','ගෝනල']},
+  {t:'qa',lab:'3',q:'ආහාර පුළුස්සා ගැනීම පිළිබඳ සධක හමුවන ස්ථානය ලියන්න',a:['කිතුල්ගල බෙලිලෙන'],note:'වසර 12 500'},
+  {t:'qa',lab:'4',q:'විවිධ බෙල්ලන්වර්ග ආහාරයට ගැනීම ප්‍රාග් යුගයේ දක්නට ලැබුණි. එවැනි බෙල්ලන් වර්ග දෙකක් ලියන්න',a:['ගස් බෙල්ලන්','කලපු බෙල්ලන්']},
+  {t:'sub',title:'ප්‍රාග් මානවයාගේ අභිචාර ක්‍රමය (අවමංගල්‍ය ක්‍රමය)'},
+  {t:'qa',lab:'•',q:'මළසිරුරු ගුහා තුළම වල දැමීම පිළිබඳ සාදක හමුවන ස්ථානයක් ලියන්න',a:['පාහියංගල']},
+  {t:'qa',lab:'•',q:'ගුරුගල් ආලේප කිරීම දැමීම පිළිබඳ සාදක හමුවන ස්ථානයක් ලියන්න',a:['රාවණා ඇල්ල ගල්ගුහාව']},
+  {t:'qa',lab:'•',q:'නවා වටකුරු කරවල දැමීම පිළිබඳ සාදක හමුවන ස්ථානයක් ලියන්න',a:['බටදොඹලෙන']},
+  {t:'sub',title:'ප්‍රාග් ඓතිහාසික යුගයේ තාක්ෂණය'},
+  {t:'qa',lab:'A',q:'ප්‍රාග් යුගයේ තාක්ෂණය දක්නට ලැබෙන්නේ මොනවායින් ද',a:['ගල් මෙවලම්']},
+  {t:'qa',lab:'B',q:'ප්‍රාග් යුගයේ ගල්මෙවලම් සාදාගැනීමට බාවිතා කළ පාෂාන වර්ග තුනක් ලියන්න',a:['තිරිවානා','කහද','කළුගල්']},
+  {t:'qa',lab:'C',q:'ගල්පතුරු ගලවා ගැනීමේ තාක්ෂණය හඳුන්වන නම කුමක් ද',a:['පීඩන ශල්කණය']},
+  {t:'qa',lab:'D',q:'ඒවායෙන් සිදු කළ කාර්ය තුනක් ලියන්න',a:['සතුන් දඩයම් කිරීම','කැපීම','සීරීම','හැරීම']},
+  {t:'sub',title:'ප්‍රාග් මානවයාගේ ශරීර ස්වභාවය'},
+  {t:'tbl',q:'',head:['කරුණ','පිරිමි','ගැහැණු'],rows:[['උස','~සෙන්ටි මීටර් 174','~සෙන්ටි මීටර් 166'],['මොලය','~ඝන සෙන්ටි මීටර් 1600','~ඝන සෙන්ටි මීටර් 900']]},
+  {t:'tbl',q:'',head:['කරුණ','පිළිතුර'],rows:[['ආයු කාලය','~අවුරුදු 35 - 40 අතර'],['දත්','~විශාල දත් හා පලල් නාසයක්']]}
+ ]},
+ {id:'purva',title:'පූර්ව ඓතිහාසික යුගය',items:[
+  {t:'phase',title:'පූර්ව ඓතිහාසික යුගය',sub:'ප්‍රාග් ඓතිහාසික යුගයත් මුල් ඓතිහාසික යුගයත් අතර කාලය'},
+  {t:'info',title:'මතක තබාගන්න',list:['ක්‍රි.පූ. 2 400 අතර කාලය පැරණිම සාධක හමුවේ','හොලෝසීන යුගයේ පූර්ව ඓතිහාසික යුගය බිහිවිය']},
+  {t:'qa',lab:'•',q:'ප්‍රාග් ඓතිහාසික යුගයෙන් පූර්ව ඓතිහාසික යුගය වෙනස්වන සාධක තුනක් ලියන්න',a:['කෘෂිකර්මාන්තය ආරම්භ වීම','පිළිස්සූ මැටි වලං භාවිතය','යකඩ භාවිතය ආරම්භ වීම'],tip:'කෘමි මැටි යකඩ'},
+  {t:'timeline',q:'පූර්ව ඓතිහාසික යුගයේ කාලවකවානු',rows:[['ක්‍රි.පූ. 2400','බෙරගල'],['ක්‍රි.පූ. 1750','හල්දුම්මුල්ල'],['ක්‍රි.පූ. 1350','රංචාමඩම'],['ක්‍රි.පූ. 1129','උඩරංචාමඩම (නිවසක් හමුවූ ස්ථානය)']]},
+  {t:'sub',title:'අවමංගල්‍ය ක්‍රමවේදය'},
+  {t:'qa',lab:'A',q:'ශිලා මංජුසා සොහොන් තුනක් ලියන්න',a:['ඉබ්බන්කටුව','ගල්සොහොන් කනත්ත','යටිගල්පොත්ත'],tip:'ශිලා මැටි බර ඉබ්බ ගන්න යටින්'},
+  {t:'qa',lab:'B',q:'මැටි ඔරු සුසාන තුනක් ලියන්න',a:['බෙරගල','හල්දුම්මුල්ල','රංචාමඩම'],tip:'බෙර හදපු රංචුව'},
+  {t:'qa',lab:'C',q:'විශාල මැටි බඳුනක හශ්මාවශේෂ තැම්පත් කර තිබෙන සුසාන හඳුන්වන නම කුමක් ද',a:['බරනී සුසාන']},
+  {t:'sub',title:'ජනාවාසවල ස්වරූපය'},
+  {t:'qa',lab:'A',q:'පූර්ව ඓතිහාසික යුගයට අයත් නිවසක් හමුවූ ප්‍රදේශය කුමක් ද',a:['උඩරංචාමඩම']},
+  {t:'qa',lab:'B',q:'එම නිවසේ ලක්ෂණ දෙකක් ලියන්න',a:['වරිවිඩ බිත්ති සහිත ඉදිකිරීම','ඉදිරිපස හා පසුපස වෙන් කිරීම']},
+  {t:'sub',title:'ජීවන රටාව'},
+  {t:'qa',lab:'a',q:'පූර්ව ඓතිහාසික ජීවන රටාව සකස් වී තිබූ ආකාරය පිළිබඳ කරුණු තුනක් ලියන්න',a:['මැටි වළං භාවිතය','යකඩ භාවිතයට හුරු වීම','ගොවිතැනට හුරු වීම']},
+  {t:'qa',lab:'b',q:'පින්තාරුකළ මැටි වළං කොටස් හමුවන්නේ කුමන ස්ථානයෙන් ද',a:['උඩරංචාමඩම නිවසෙන්']},
+  {t:'qa',lab:'c',q:'පූර්ව යුගයේ මැටි බඳුන් නිපදවීම සඳහා භාවිතා කළ උපකරණය කුමක් ද',a:['සකපෝරුව']},
+  {t:'sub',title:'පූර්ව ඓතිහාසික තාක්ෂණය'},
+  {t:'qa',lab:'A',q:'පූර්ව ඓතිහාසික තාක්ෂණය පිළිබඳ කරුණු තුනක් ලියන්න',a:['ලෝහ තාක්ෂණය','මැටිබඳුන් නිපදවීමේ තාක්ෂණය','නිවාස ඉදි කිරීමේ තාක්ෂණය'],tip:'ලෝහ මැටි නිවාස'},
+  {t:'qa',lab:'B',q:'උදුනක පුළුස්සා ගත් මැටි බඳුන් හඳුන්වන නම කුමක් ද',a:['කාල රත්ත වර්ණ මැටි බඳුන්']}
+ ]},
+ {id:'mul',title:'මුල් ඓතිහාසික යුගය',items:[
+  {t:'phase',title:'මුල් ඓතිහාසික යුගය',sub:'ක්‍රි.පූ. 450 සිට ක්‍රි.ව. 300 දක්වා'},
+  {t:'info',title:'මතක තබාගන්න',list:['ක්‍රි.පූ. 450 - ක්‍රි.ව. 300 අතර කාලය මුල් ඓතිහාසික යුගයයි','මෙම ජනාවාස ව්‍යාප්තිය පෙන්නුම් කරන්නේ කුඩා ගම්වැව් වල ව්‍යාප්තියයි']},
+  {t:'qa',lab:'•',q:'මුල් ඓතිහාසික යුගයේ ජනාවාස ව්‍යාප්තියට බලපෑ සාධක 4 ක් ලියන්න',a:['වාර්ෂික වර්ෂාපතනය අගය','පසේ ස්වභාවය','ජල වහනය','ස්වාභාවික සම්පත් ව්‍යාප්තිය'],tip:'වාර්ෂික පසේ ජල'},
+  {t:'sub',title:'ජනාවාස ව්‍යුහය හා ස්වරූපය'},
+  {t:'qa',lab:'1',q:'මුල් ඓතිහාසික යුගයේ ජනාවාස ව්‍යුහය හා ස්වරූපය පිළිබඳ කරුණු තුනක් ලියන්න',a:['කුඩා වැවක් කේන්ද්‍ර කරගෙන ජනාවාස පැවතීම','ජනාවාස ගංගා නිම්න වලින් පිට ප්‍රදේශවල ව්‍යාප්ත වීම','විවිධ වෘත්තීන් පදනම් කරගත් ගම්මාන පැවතීම'],tip:'කුඩා ගංගා වෘත්තීන්'},
+  {t:'qa',lab:'2',q:'කුඩා වැවක් කේන්ද්‍ර කරගෙන පැවති ජනාවාස 4 ක් ලියන්න',a:['සුමනවාපි ගාම','විහාරවාපි ගාම','භූන්දරවාපි ගාම','කඩලභවාපි ගාම']},
+  {t:'qa',lab:'3',q:'ඉලනාග රජු කිරිදි ඔය හරස් කර අමුණක් බැද ජලය ගෙනගිය වැව කුමක් ද',a:['තිස්සමහාරාම වැව']},
+  {t:'tbl',lab:'4',q:'විවිධ වෘත්තීන් පදනම් කරගත් ගම් පැවතීම මුල් ඓතිහාසික යුගයේ දක්නට ලැබුණි. පහත ගම් හඳුන්වන නම් ලියන්න',head:['ගමේ වැසියන්','ගමේ නම'],rows:[['ගොවියන් සිටි ගම්','~කෘෂිකාර ගාම'],['මැණික් ගරු අය සිටි ගම්','~මණිකාර ගාම'],['ගොපල්ලන් සිටි ගම්','~ගෝපාල ගාම'],['ධීවරයන් සිටි ගම්','~කේවට්ට ගාම'],['වළං සදන්නන් සිටි ගම්','~කුම්භකාර ගාම'],['වඩුවන් සිටි ගම්','~වඩ්ඪකි ගාම']]},
+  {t:'tbl',lab:'5',q:'විවිධ කාර්යයන් පදනම් කරගත් ගම් පැවතීම මුල් ඓතිහාසික යුගයේ දක්නට ලැබුණි. පහත ගම් හැඳින්වෙන නම් ලියන්න',head:['ගම','නම'],rows:[['වරාය ළග ගම්','~පට්ටන ගාම'],['වෙළඳ ගම්','~නියම්ගම්'],['ජනතාව අතහැර දැමූ වැව් ගම්','~ඔලගම්']]},
+  {t:'qa',lab:'6',q:'දසගම් ඇත්තන් පිළිබඳ දක්නට ලැබෙන සෙල්ලිපිය කුමක් ද',a:['කළුදිය පොකුණ සෙල්ලිපිය']},
+  {t:'qa',lab:'7',q:'වැටකින් ආරක්ෂාකල ගම් හැඳින්වෙන නම කුමක් ද',a:['පරික්ඛිතගම්']},
+  {t:'qa',lab:'8',q:'වැටකින් ආරක්ෂා නොකල ගම් හැඳින්වෙන නම කුමක් ද',a:['පක්ඛිතගම්']},
+  {t:'qa',lab:'9',q:'මුල් ඓතිහාසික ජනාවාස හමුවූ ස්ථාන දෙකක් ලියන්න',a:['අනුරාධපුරයෙන් සොයාගත් නිවාස','තිස්සමහාරාමයේ වල්ගම් පත්තුවෙන් සොයාගත් නිවාස']},
+  {t:'qa',lab:'10',q:'කෙටි මූල පද්ධතියක් ඇති නියගයට හොඳින් ඔරොත්තු දෙන බෝග වර්ග දෙකක් ලියන්න',a:['කුරහන්','මෙනේරි']}
+ ]},
+ {id:'mcq2',title:'බහුවරණ ප්‍රශ්න',mcq:true,items:[
+  {t:'mcq',n:1,q:'කුරුවිට, බටදොඹලෙන, මාතොට, පොතාන ප්‍රාග් ඓතිහාසික ස්ථාන අයත් වන දේශගුණික කලාප පිළිවෙලින් සඳහන් වන පිළිතුර තෝරන්න',o:['පහතරට වියළි කලාපය, තෙත් කලාපය, අර්ධ ශුෂ්ක කලාපය','තෙත් කලාපය, පහතරට වියළි කලාපය, අර්ධ ශුෂ්ක කලාපය','තෙත් කලාපය, අර්ධ ශුෂ්ක කලාපය, පහතරට වියළි කලාපය','පහතරට වියළි කලාපය, අර්ධ ශුෂ්ක කලාපය, තෙත් කලාපය'],c:2},
+  {t:'mcq',n:2,q:'පුරා විද්‍යාඥයින්ගේ පිළිගැනුමට අනුව ශ්‍රී ලංකාව මිනිස් වාසයක් බවට පත් වූයේ වසර',o:['එක්ලක්ෂ විසිපන්දහසකට පෙර','අසූදහසකට පසුව','තිස්අටදහසකට පෙර','විසිඅටදහසකට පෙර'],c:0,tip:'අසූදහසකට පසුව - බුන්දල · විසිඅටදහසකට පෙර - බටදොඹලෙන · තිස්අටදහසකට පෙර - පාහියංගල · ස්ථිර වාසස්ථාන සාදා ගැනීම'},
+  {t:'mcq',n:3,q:'ශ්‍රී ලංකාවේ ලෝහ භාවිතය හා ස්ථිරවාසිතාව පිළිබඳව මුල්වරට පැහැදිලි පුරා විද්‍යාත්මක සාධක හමුවන්නේ',o:['ප්‍රාග් ඓතිහාසික යුගයේදීය','පූර්ව ඓතිහාසික යුගයේ දීය','මුල් ඓතිහාසික යුගයේදීය','ඓතිහාසික යුගයේදීය'],c:1},
+  {t:'mcq',n:4,q:'මුල් ඓතිහාසික යුගයේ මෙරට ජනාවාස ව්‍යාප්තව පැවති ප්‍රදේශ පෙන්නුම් කරන ප්‍රධාන දර්ශකය වනනේ මින් කුමක්ද?',o:['ගල් ගුහාවල ව්‍යාප්තියයි','සුසාන භූමිවල ව්‍යාප්තියයි','කුඩා ගම් වැව් වල ව්‍යාප්තියයි','මහ වැව්වල ව්‍යාප්තියයි'],c:2},
+  {t:'mcq',n:5,q:'පහත සඳහන් I තීරුව II තීරුව සමග නිවැරදිව ගැලපූ විට ලැබෙන පිළිතුර තෝරන්න',extra:['I තීරුව','II තීරුව','1) කේවට්ටිය ගාම','A - වරාය ආශ්‍රිතව තිබූ ගම්','2) පට්ඨාන ගාම','B - ධීවරයන් විසූ ගම්','3) නියම් ගම්','C - ජනතාව විසින් අතහැර දැමූ ගම්','4) ඔළ ගම්','D - ගොපල්ලන් විසූ ගම්','','E - වෙළඳ ගම්'],o:['ABEC','BAEC','BAED','ABED'],c:1,tip:'D - ගොපල්ලන් විසූ ගම් = ගෝපාල ගාම'},
+  {t:'mcq',n:6,q:'පහත සඳහන් බෝග වර්ග අතුරින් කටසර බෝගයට අයත් වන ධාන්‍ය වර්ගය කුමක්ද?',o:['කුරක්කන්ය','වී ය','බඩඉරිඟු','අබ ය'],c:0}
+ ]},
+ {id:'essay2',title:'රචනා ප්‍රශ්න',items:[
+  {t:'essay',n:'01',parts:['ශ්‍රී ලංකාවේ ප්‍රාග් ඓතිහාසික යුගයට අයත් මානවයා ජීවත් වූ පරිසර කලාප තුනක් නම් කරන්න','ප්‍රාග් ඓතිහාසික මානවයා ජීවත් වූයේ යැයි සැලකෙන වෙරළාශ්‍රිත එළිමහන් වාසස්ථාන පැවති ස්ථාන දෙකක් සහ ගල් ගුහා වාසස්ථාන පැවති ස්ථාන දෙකක් නම් කරන්න','ප්‍රාග් ඓතිහාසික යුගයේ විසූ මානවයන්ගේ ආහාර රටාව ඔවුන් ජීවත් වූ විවිධ පරිසරයන්ට අනුව හැඩ ගැසී තිබුණ ආකාරය නිදසුන් දෙකක් දක්වමින් පෙන්වා දෙන්න','පූර්ව ඓතිහාසික යුගයේ ජීවත් වූවෙකු මියගිය විට අනුගමනය කරන්නට ඇතැයි සැලකෙන අවමංගල්‍ය චාරිත්‍ර වීති මොනවා දැයි කරුණු දෙකක් ඇසුරෙන් පැහැදිලි කරන්න']},
+  {t:'essay',n:'02',parts:['ප්‍රාග් ඓතිහාසික මානවයා ජීවත් වූ එළිමහන් වාසස්ථාන තුනක් නම් කරන්න','ප්‍රාග් ඓතිහාසික මානවයා සිය වාසස්ථාන තෝරාගැනීමේ දී අවධානය යොමු කරන ලද කරුණු දෙකක් ලියන්න','පූර්ව ඓතිහාසික යුගයේ මානවයා භාවිතා කළ තාක්ෂණය කරුණු දෙකක් ඇසුරෙන් විස්තර කරන්න','මුල් ඓතිහාසික යුගයේ ජනාවාස ව්‍යාප්තියට බලපෑ සාධක තුනක් පැහැදිලි කරන්න']}
+ ]}
+]},
+
+{id:'ch3',grade:'GRADE – 10 – 03',title:'ශ්‍රී ලංකාවේ දේශපාලන බලය විකාශණය වීම',sections:[
+ {id:'rajya',title:'රාජ්‍යය',items:[
+  {t:'info',title:'රාජ්‍ය යනුවෙන් හඳුන්වන්නේ',list:['වැඩි ජනතා කැමැත්තෙන් පාලන බලය ලබා ගත් රජෙක් විසින් පාලනය කරනු ලබන (මහසම්මත)','නිශ්චිත දේශ සීමාවක් සහිත','නිශ්චිත ජන සංඛ්‍යාවක් සහිත','පාලනයට සම්බන්ධ නිළධාරීන් පිරිසක් සහිත'],foot:'සියළු දෙයි එකතු වන දේශපාලන ඒකකය රාජ්‍යය ලෙස හඳුන්වයි.'}
+ ]},
+ {id:'gaha',title:'ගෘහපතියන්',items:[
+  {t:'qa',lab:'A',q:'අතීතයේ පවුල හැඳින්වෙන නම කුමක් ද',a:['කුල']},
+  {t:'qa',lab:'B',q:'පවුලක ප්‍රධානියා හඳුන්වන නම කුමක් ද',a:['ගෘහපති (ගහපති)']},
+  {t:'qa',lab:'C',q:'සුමනගේ පවුලට අයත් ගෘහපතියෙක් භික්ෂූන්ට ගල් ගුහාවක් පූජා කල බව සඳහන් සෙල්ලිපිය කුමක් ද',a:['පෙරියපුලම්කුලම සෙල්ලිපිය']}
+ ]},
+ {id:'gamika',title:'ගම්කයන්',items:[
+  {t:'qa',lab:'I',q:'එක් එක් ගම් වැසියන් ගම්මාන වෙන් වීම තේරුම් ගත් ආකාර තුනක් ලියන්න',a:['අපේ ගම','අල්ලපු ගම','සිටගම්']},
+  {t:'qa',lab:'II',q:'ගම්කයෙකු තෝරාගනු ලබන්නේ කවුරුන් අතරින් ද',a:['ගෘහපතියන් අතරින්']},
+  {t:'qa',lab:'III',q:'දිලිඳු වැසියෙක් ගම්කයෙක්ගෙන් වී මල්ලක් ණයට ඉල්ලාගත් පුවතක් සඳහන් කෘතිය කුමක් ද',a:['ජාතකට්ඨ කතාව']},
+  {t:'qa',lab:'IV',q:'ගම්කයන්ගේ කාර්යයන් තුනක් ලියන්න',a:['ගමේ පොදු වැඩවල මූලිකත්වය ගැනීම','ගමේ වැව් නඩත්තු කිරීම','ගමේ අරවුල් විසඳීම']}
+ ]},
+ {id:'paruma',title:'පරුමකවරුන්',items:[
+  {t:'qa',lab:'I',q:'පරුමක වරුන්ගේ බිහි වීම සිදුවන්නේ කුමක් නිසා ද',a:['වැව් පද්ධති බිහිවීම']},
+  {t:'qa',lab:'II',q:'කාන්තාවන් ප්‍රාදේශීය පාලකයන් ලෙස පත්වන විට හඳුන්වන නම කුමක් ද',a:['පරුමකලු']},
+  {t:'qa',lab:'III',q:'ඇඹුල් අඹේ සෙල්ලිපියේ පරුමකවරයා හඳුන්වා ඇති නම කුමක් ද',a:['පොවිනි රජ']},
+  {t:'qa',lab:'IV',q:'යටහලෙන සෙල්ලිපියේ පරුමකවරයා හඳුන්වා ඇති නම කුමක් ද',a:['දූහතර රජ']},
+  {t:'qa',lab:'V',q:'පරුමකවරුන්ට ප්‍රදේශීය පාලන බලයක් තිබුන බව සදහන් සෙල්ලිපිය කුමක් ද',a:['කොත්ගල් කන්ද සෙල්ලිපිය']},
+  {t:'qa',lab:'VI',q:'භික්ෂූන්ට ගල් ගුහාවක් පූජා කල පරුමක වරයෙක් එහි හඳුන්වා ඇත්තේ නම කුමක් ද',a:['තොට බෝජක']},
+  {t:'qa',lab:'VII',q:'වැව් ප්‍රපනයක් නිර්මාණය කර ගැනීමේ අරමුණු දෙකක් ලියන්න',a:['පහල ඇති වැව්වල ජලය රදවා තබා ගැනීම','තෙතමනය රදවා තබා ගැනීම']}
+ ]},
+ {id:'vardhana',title:'රාජ්‍යත්වයේ වර්ධනය',items:[
+  {t:'info',title:'රාජ්‍යත්වයේ වර්ධනය යනු',list:['පූර්ව රාජ්‍ය සමයේ පැවති විකේන්ද්‍රගත පාලනයන් එක් පුද්ගලයෙක් අතට පත්වී බලය මධ්‍යගත වීමයි','එහි පාලන ප්‍රධානියා රජු ලෙස හඳුන්වයි']},
+  {t:'tbl',q:'',head:['බලය මධ්‍යගත කිරීමට කටයුතු කල පාලකයන්','ඔවුන් බලය මධ්‍යගත කළ ආකාරය'],rows:[['පණ්ඩුකාභය රජුගේ කාර්යභාරය','~මාමාවරුන් පරාජය කර'],['දේවානම්පියතිස්ස රජුගේ කාර්යභාරය','~වෙළඳාමේ ප්‍රතිලාභ ලබා ගැනීමට'],['දුටුගැමුණු රජුගේ කාර්යභාරය','~පරුමකවරුන්ගේ සහය ලබාගෙන'],['වසභ රජුගේ කාර්යභාරය','~බලය මධ්‍යගත වීම සාර්ථක වීම']]},
+  {t:'qa',n:1,q:'රෝමයට තානාධිපතිවරු යවා වීදුරු පබළු ගෙනවිත් රුවන්වැලිසෑයට පූජාවක් පවත්වා ඇති රජු කවුරුන් ද',a:['හාතිකාභය රජු']},
+  {t:'qa',n:2,q:'පණ්ඩුකාභය රජුගේ වැදගත්කම් තුනක් ලියන්න',a:['ප්‍රාදේශීය පාලකයන් කිහිපදෙනෙකු සමග සටන් කිරීම','පාලන මධ්‍යස්ථානය ලෙස අනුරාධපුරය තෝරා ගැනීම','ග්‍රාම සීමා ලකුණු කිරීම']},
+  {t:'qa',n:3,q:'දේවානම්පියතිස්ස රජු ඉන්දියන් සාගරය අවට රටවල් සමග සුහදතාවය වර්ධනය කරගත් ආකාරය පිළිබඳ කරුණු තුනක් ලියන්න',a:['අරිට්ඨ කුමරු ඇතුළු පිරිස ඉන්දියාවට යැවීම','පංචකපුධ භාණ්ඩ භාවිතකර නැවත් අභිශේක වීම','බුදු දහම වැළඳ ගැනීම']}
+ ]},
+ {id:'sankalpa',title:'රාජ්‍යත්ව සංකල්පය',items:[
+  {t:'qa',lab:'•',q:'රජුගෙන් රට වැසියාට ඉටුවිය යුතු යුතුකම් තුනක් ලියන්න',a:['රට ආර්ථික වශයෙන් දියුණු කිරීම','ජනතාව ආරක්ෂා කිරීම','ජනතාවගේ ආධ්‍යාත්මික සංවර්ධනය ගොඩ නැගීම'],tip:'ආර්ථික ආරක්ෂාව ආධ්‍යාත්මිකයි'},
+  {t:'tbl',q:'ලංකාවේ රජවරු දරණ ලද රාජ්‍යත්ව සංකල්ප',head:['රාජ්‍යත්ව සංකල්පය','සංකල්පය දැරූ රජු'],rows:[['දේවත්ව සංකල්පය','~කුටකණ්ණාභය - නරේශ්වර · මහසෙන් - මින්නේරිය'],['පර්වතරාජ (කුවේර) සංකල්පය','~පළමුවන කාශ්‍යප රජු'],['චක්‍රවර්තී සංකල්පය','~නිශ්ශංකමල්ල රජු'],['බෝධිසත්ව සංකල්පය','~සිරිසඟබෝ රජු'],['වීරත්ව සංකල්පය','~දුටුගැමුණු · පළමුවන විජයබාහු රජු']]}
+ ]},
+ {id:'urumaya',title:'රාජ්‍ය උරුමය',items:[
+  {t:'tbl',q:'රාජ්‍ය උරුමය ලැබුණු ආකාර',head:['රාජ්‍ය උරුමය ලැබුණු ආකාරය','රජවරු'],rows:[['පියාගෙන් පුතාට රජකම ලැබීම','~කාවන්තිස්ස රජු ගෙන් පසු දුටුගැමුණු · වසභ රජුගෙන් පසු වංකනාසිකතිස්ස'],['සහෝදරයාගෙන් සහෝදරයාට රජකම ලැබීම','~දුටුගැමුණු රජුගෙන් පසු සද්ධාතිස්ස · දේවානම්පියතිස්ස රජුගෙන් පසුව උත්තිය, මහාසිව, සූරතිස්ස, අසේල'],['රජුගේ බිසවගේ සහෝදරයාට රජකම ලැබීම','~මහනුවර නායක්කර් පෙළපත'],['රජුගේ සොහොයුරියගේ පුතුට රජකම ලැබීම','~ගම්පොල']],tip:'උ මාර සූරයෙක් අනේ (උත්තිය, මහාසිව, සූරතිස්ස, අසේල)'}
+ ]},
+ {id:'tantra',title:'රාජ්‍යය තන්ත්‍රය',items:[
+  {t:'tbl',q:'නිලධාරීන්',head:['තනතුර','පැරණි නම'],rows:[['මහරජ','~මපුරුමුකා'],['මහ ඇමති','~මහමත'],['ඇමතිවරු','~අමෙත'],['සේනාපතිවරු','~ශෙනපති'],['භාණ්ඩාගාරික','~බඩගරික'],['බෝජනශාලා අධිකාරි','~බතගු'],['සිරිත් විරිත් අධිකාරි','~කෝතුරුගැනා'],['නගර පාලක','~නගරගුත්තික']]},
+  {t:'tbl',q:'කනතුරු',head:['කනතුර','පැරණි නම'],rows:[['නගරයේ වාස්තු ශිල්පියා','~නගර වුඩික'],['අශ්ව අංශයේ ප්‍රධානියා','~අස අදෙක'],['ඇත් අංශයේ ප්‍රධානියා','~හති අදෙක'],['නාට්‍ය අංශයේ ප්‍රධානියා','~නට අදෙක'],['කාසි අංශයේ ප්‍රධානියා','~රූප අදෙක'],['වෙළඳ අංශයේ ප්‍රධානියා','~පන අදෙක'],['රාජ්‍ය ලේඛනාගාර ප්‍රධානියා','~කන පෙඩික']]}
+ ]},
+ {id:'rajavaru',title:'මෙරට පාලනය කල ශ්‍රේෂ්ඨ රජවරු',items:[
+  {t:'tbl',q:'',head:['රජතුමා','වැදගත්කම්'],rows:[['දුටුගැමුණු රජතුමා','~මධ්‍යගත පාලනයක් ඇති කිරීම · බුදු දහම නගා සිටුවීම · ජනතා සුභසිද්ධිය සලසා දීම · රාජ්‍ය තාන්ත්‍රික පාලකයෙකු වීම'],['වසභ රජතුමා','~ඒකීය ලංකාවක් ඇති කිරීම · වැව් ඉදි කිරීම · ආගම දියුණුව'],['පළමුවන විජයබාහු රජු','~චෝලයන් පරාජය කිරීම · ආර්ථික දියුණුව · බුදු දහම නගා සිටුවීම']]},
+  {t:'info',title:'කෙටි ක්‍රම',list:['දුටුගැමුණු: මධ්‍ය බුදු ජනතා රාජ්‍ය','වසභ: ඒකීය වැව් ආගමිකයි','පළමුවන විජයබාහු: චෝල ආර් බුදු']}
+ ]},
+ {id:'mcq3',title:'බහුවරණ ප්‍රශ්න',mcq:true,items:[
+  {t:'mcq',n:1,q:'ගම්කයන් ගෘහපතීන් අතරින් පත්වූ කෙනෙකු බව සදහන් වී ඇති මූලාශ්‍රය මින් කුමක්ද?',o:['සද්ධර්මරත්නාවලිය','රසවාහිනිය','නිකාය සංග්‍රහය','සමන්තපාසාදිකාව'],c:3,tip:'සමන්තපාසාදිකාව - බුද්ධඝෝෂ හිමි'},
+  {t:'mcq',n:2,q:'හාතිකාභය රජතුමාගේ පිළිරුවක් අපට දැකිය හැකි වන්නේ,',o:['පරාක්‍රම සමුද්‍රය අසළදීය','ගල් විහාර භූමියේදීය','රුවන්වැලිසෑය මළුවේදීය','අභයගිරි දාගැබ අසලදීය'],c:2},
+  {t:'mcq',n:3,q:'පරුමකවරු සම්බන්ධ නොගළපෙන ප්‍රකාශය තෝරන්න',o:['පැරණි ගම්වල ජීවත් වූ ගම් ප්‍රධානීන්ය.','ඇතැම් අවස්ථාවල රජ යන පදයෙන් ඔවුන් හඳුන්වා තිබේ.','එකල සමාජයේ බලවත් ප්‍රභූන් පිරිසක් ලෙස සැළකීය.','පුරාණ වැව් නඩත්තු කිරීමේ කටයුතු භාරව සිටි පිරිසකි.'],c:0,tip:'පැරණි ගම්වල ජීවත් වූ ගම් ප්‍රධානීන් යනු ගම්කයන්ය. පරුමකවරු වැව් පද්ධති පාලකයෝය.'},
+  {t:'mcq',n:4,q:'එල්ලංගාව නමින් හඳුන්වා ඇත්තේ,',o:['විශාල වැව් කිහිපයකි','වැව් පද්ධතියකි','වියළි කලාපයේ වැවය','නටබුන් වී ඇති වැවය'],c:1},
+  {t:'mcq',n:5,q:'සිය පාලන මධ්‍යස්ථානය ලෙස අනුරාධගාමය තෝරාගෙන අනුරාධපුරය ලෙස ගොඩනැංවීම සහ තමන්ගේ දසවෙනි රාජ වර්ෂයේ දී දිවයිනේ ග්‍රාම සීමා ලකුණු කිරීම. ඉහත කාර්යයන් හා සම්බන්ධ රජතුමා කවුරුන්ද?',o:['පණ්ඩුකාභය රජතුමා','දේවානම්පියතිස්ස රජතුමා','වසභ රජතුමා','පළමුවන විජයබාහු රජතුමා'],c:0},
+  {t:'mcq',n:6,q:'දුටුගැමුණු රජතුමාගේ සෙන්පතිවරුන් පිළිබඳව තොරතුරු සඳහන් වන සෙල්ලිපියක් හමු වූ ස්ථානයක් වන්නේ,',o:['තොනිගලය','රජගලය','කොත්ගල් කන්දය','සිතුල්පව්වය'],c:3},
+  {t:'mcq',n:7,q:'"නරේශ්වර" හෙවත් නරඉසෙර යන විරුදනාමයෙන් තමාව හඳුන්වාගත් රජතුමා මින් කවරෙක් ද?',o:['වංකනාසිකතිස්ස රජතුමා','ගජබාහු රජතුමා','කුටකන්න අභය රජතුමා','පළමුවන කශ්‍යප රජතුමා'],c:2}
+ ]},
+ {id:'essay3',title:'රචනා ප්‍රශ්න',items:[
+  {t:'essay',n:'01',parts:[{t:'මෙරට ශිලා ලිපිවල සඳහන් තොරතුරුවලට අනුව පහත A B C වලින් දැක්වෙන එක් එක් පුද්ගලයන්ගේ තනතුරු නාම අනුපිළිවෙලින් ලියා දක්වන්න',sub:['පවුලක ප්‍රධානියා','ගමක ප්‍රධානියා','ගම් කිහිපයක හෝ වැව් පද්ධතියක ප්‍රධානියා']},{t:'මධ්‍යම පාලනය සම්බන්ධව පහත සඳහන් කාර්ය භාර වූ තැනැත්තන්ගේ නිල නාම මොනවාදැයි වරහන් තුලින් තෝරා අනුපිළිවෙලින් ලියා දක්වන්න',sub:['ඇමති මණ්ඩලයේ ප්‍රධානියා ලෙස කටයුතු කිරීම','රාජ්‍ය භාණ්ඩාගාරය සම්බන්ධව කටයුතු කිරීම','නගරයේ පාලනය සම්බන්ධව කටයුතු කිරීම','රජුගේ ඇතුන් සම්බන්ධව කටයුතු කිරීම'],foot:'(වෙදනා, මහමත, බඩගරික, ශෙනපති, හති අදෙක, නගරගුත්තික, අස අදෙක, බතගු)'},'රටේ ජනතාව රජුගෙන් අපේක්ෂ කළ සේවා දෙකක් විස්තර කරන්න','වසභ රජු මෙරට බිහි වූ ශ්‍රේෂ්ඨ පාලකයෙකු බව කරුණු තුනක් ඇසුරෙන් පෙන්වා දෙන්න']},
+  {t:'essay',n:'02',parts:[{t:'පහත සඳහන් රාජ්‍යත්ව සංකල්ප භාවිත කළ රජවරු යටතේ අනුපිළිවෙලින් ලියන්න',sub:['දේවත්ව','පර්වතරාජ','චක්‍රවර්තී']},'අතීතයේ රාජ්‍ය උරුමය හිමි වූ ආකාර දෙකක් සඳහන් කරන්න','පැරණි රජවරුන් විසින් තමාගෙන් රටවැසියාට ඉටුවිය යුතු යැයි සැලකූ යුතුකම් දෙකක් විස්තර කරන්න','පළමුවන විජයබාහු රජතුමාගෙන් සිදු වූ සේවාව කරුණු තුනක් ඇසුරෙන් පැහැදිලි කරන්න']}
+ ]}
+]},
+{id:'ch4',grade:'GRADE – 10 – 04',title:'ශ්‍රී ලංකාවේ පැරණි සමාජය',sections:[
+ {id:'palanaya',title:'පැරණි ශ්‍රී ලංකාවේ පාලනයේ ස්වරූපය',items:[
+  {t:'info',title:'මතක තබාගන්න',list:['ශ්‍රී ලංකාවේ පැරණි සමාජය පාලනය කිරීමේ ප්‍රධානියා වූයේ රජුය','රජු රාජ සභාව සමග එක්ව පාලනය ගෙන ගොස් තිබේ','ඕනෑම රටක පාලනය ගෙන යන ආයතන තුනක් තිබේ. එනම් ව්‍යවස්ථාදායකය, විධායකය හා අධිකරණයයි']},
+  {t:'qa',lab:'A',q:'පැරණි සමාජයේ අධිකරණය හැඳින්වූ නම කුමක් ද',a:['සභාව']},
+  {t:'qa',lab:'B',q:'මහලේකම් වරයෙක් පිළිබඳ සඳහන් සෙල්ලිපිය කුමක් ද',a:['මැදිරිගිරිය සෙල්ලිපිය']},
+  {t:'qa',lab:'C',q:'පහළ මට්ටමේ පරිපාලන කටයුතු සිදු වන්නේ කුමක් හරහා ද',a:['දසගම් ඇත්තන් හරහා']}
+ ]},
+ {id:'suba',title:'ජනතාවගේ සුභ සිද්ධිය සඳහා රජවරු කටයුතු කල ආකාරය',items:[
+  {t:'qa',lab:'A',q:'රෝහල් අතීතයේ හඳුන්වන නම කුමක් ද',a:['වෙජ්ජසාලා']},
+  {t:'qa',lab:'B',q:'රෝහල් වලට අවශ්‍ය කරණ පහසුකම් ලබා දුන් රජු කවුරුන් ද',a:['පස්වන මිහිඳු රජු']},
+  {t:'qa',lab:'C',q:'ගමක් පාසා රෝහල් ඉදිකළ රජු කවුරුන් ද',a:['බුද්ධදාස රජතුමා']},
+  {t:'qa',lab:'D',q:'රජු උණ රෝගයක් නිසා විශේෂ රෝහලක් ඉදිකළ රජුකවුරුන් ද',a:['හතරවන කාශ්‍යප රජු'],note:'උපසග්ග රෝග නාසා'},
+  {t:'qa',lab:'E',q:'මාතෘ නිවාස ඉදිකල රජවරු දෙදෙනෙකු ලියන්න',a:['පළමුවන උපතිස්ස රජතුමා','පණ්ඩුකාභය රජතුමා']}
+ ]},
+ {id:'videsha',title:'විදේශ රටවල් සමග පැවැත් වූ සම්බන්දතා',items:[
+  {t:'qa',lab:'A',q:'රෝම දේශයට තානාධිපති නිලධාරීන් යැවීම සිදු කළ රජු කවුරුන් ද',a:['හාතිකාභය රජතුමා']},
+  {t:'qa',lab:'B',q:'තිලෝකසුන්දරී නම් කාලිංග වංශික කුමාරිකාව විවහකර ගැනීම සිදු කළ රජු කවුරුන් ද',a:['පළමුවන විජයබාහු රජු']},
+  {t:'qa',lab:'C',q:'දළදා මාලිගයේ ආරක්ෂාව සදහා දකුණු ඉන්දියාවේ සිට පැමිණි වැටුපට සේවය කරන වෙලයික්කාර හමුදාව යෝදා ගැනීම සිදු කළ රජු කවුරුන් ද',a:['පළමුවන විජයබාහු රජු']},
+  {t:'qa',lab:'D',q:'රතු කැට දිවයිනේ රජු අරාබි රජු සමග තැගි භුවමාරු කරගත් බව සදහන් කරන්නේ කවුරුන් ද',a:['අල්බල සූරි']}
+ ]},
+ {id:'agri',title:'පැරණි ශ්‍රී ලංකාවේ ආර්ථිකය - කෘෂිකර්මාන්තය',items:[
+  {t:'info',title:'ආර්ථිකය',list:['පැරණි ශ්‍රී ලංකාව තුල ක්‍රියාත්මක වූ ආර්ථිකය කොටස් තුනකින් දැක්විය හැකිය','එනම් කෘෂිකර්මාන්තය, කර්මාන්ත හා වෙළඳාම වශයෙනි']},
+  {t:'qa',n:1,q:'කෘෂිකර්මාන්තය බෙදෙන ප්‍රධාන කොටස් තුන ලියන්න',a:['හේන් ගොවිතැන','වී ගොවිතැන','සත්ත්ව පාලනය']},
+  {t:'qa',n:2,q:'කැළෑ කපා ගිනි තැබීමට පෙර සියළු සතුන් ඉවත් කිරීමට ශබ්ද නගා කැගසනු ලබයි. එය හඳුනවන නම කුමක්',a:['ගිනි යාතිකාව']},
+  {t:'qa',n:3,q:'අළුතින් ගිනි තබා සකස් කරගත් හේනක් හඳුන්වන නම කුමක් ද',a:['නවදැලි හේන']},
+  {t:'qa',n:4,q:'කාලයක් අතහැර දමා නැවත වගා කිරීම ආරම්භ කල හේන හඳුන්වන නම කුමක් ද',a:['කනත්ත']},
+  {t:'qa',n:5,q:'හේන් වල වගා කල එළවළු වර්ග තුනක් හා ධාන්‍ය වර්ග තුනක් ලියන්න',a:['එළවළු - තිබ්බටු, වට්ටක්කා, වම්බටු','ධාන්‍ය - කුරහන්, තල, අබ']},
+  {t:'qa',n:6,q:'හේන් වලින් අය කළ බදුවර්ග දෙකක් ලියන්න',a:['කැති අඩ','කොටු කබන']},
+  {t:'qa',n:7,q:'හේන් බදු අහෝසි කළ රජු ලියන්න',a:['නිශ්ශංකමල්ල රජු']},
+  {t:'qa',n:8,q:'වී වගා කළ කන්න තුනක් ලියන්න',a:['යල කන්න','මැද කන්න','මහ කන්න']},
+  {t:'qa',n:9,q:'අහසින් වැටෙන එක දිය බිඳක්වත් ප්‍රයෝජනයට නොගෙන මුහුදට යා නොදිය යුතුය. යන ප්‍රකාශය කළ රජු ලියන්න',a:['මහා පරාක්‍රමබාහු රජතුමා']},
+  {t:'qa',n:10,q:'අතීතයේ ඇති කළ සතුන් තුනක් ලියන්න',a:['ගවයන්','කුකුළුන්','එළුවන්']},
+  {t:'qa',n:11,q:'ගවයන්ගෙන් ලබාගත් දේවල් තුනක් ලියන්න',a:['මී කිරි','ගිතෙල්','වෙඬරු']},
+  {t:'qa',n:12,q:'ගෘහණියක් එළදෙනකුගෙන් කිරි දෝවනය කරන සිතුවමක් දැක්වෙන ස්ථානය කුමක් ද',a:['නාගපබ්බත විහාරයෙන්']}
+ ]},
+ {id:'karmanta',title:'පැරණි සමාජයේ කර්මාන්ත',items:[
+  {t:'qa',n:1,q:'පැරණි කාලයේ දක්නට ලැබුණු කර්මාන්ත 4 ක් ලියන්න',a:['යකඩ කර්මාන්තය','මැණික් කර්මාන්තය','තඹ කර්මාන්තය','රන් කර්මාන්තය']},
+  {t:'qa',n:2,q:'මජ්ජිම ලෙස කම්මල් කරුවෙක් ගැන සදහන් වන සෙල්ලිපිය කුමක් ද',a:['මුතුගල්ල සෙල්ලිපිය']},
+  {t:'qa',n:3,q:'සුමන නමින් රන් කරුවෙක් ගැන සදහන් වන සෙල්ලිපිය කුමක් ද',a:['මණ්ඩලගල සෙල්ලිපිය']},
+  {t:'qa',n:4,q:'දටික නමින් සදහන් වන්නේ කුමන කර්මාන්තයේ යෙදුන අයද',a:['ඇත් දත් කැටයම් කර්මාන්තය']},
+  {t:'qa',n:5,q:'වෙහෙරක සෙල්ලිපියේ සදහන් වන්නේ කුමන කර්මාන්තය පිළිබදව ද',a:['රෙදි කර්මාන්තය']}
+ ]},
+ {id:'welanda',title:'පැරණි සමාජයේ වෙළඳාම',items:[
+  {t:'qa',n:1,q:'පැරණි සමාජයේ දේශීය වෙළඳාම පිළිබඳ කරුණු තුනක් ලියන්න',a:['වෙළඳ පොලවල් පැවතීම','වෙළඳ නීති රීති පැවතීම','වෙළඳුන් හා වෙළඳ කණ්ඩායම් සිටීම'],tip:'පොල නීති වෙළඳුන්'},
+  {t:'qa',n:2,q:'පැරණි සමාජයේ විදේශීය වෙළඳාම පිළිබඳ කරුණු තුනක් ලියන්න',a:['විදේශීය වෙළඳ සංවිධාන පැවතීම','වෙළඳ වරායන් තිබීම','වෙළඳාම් කළ ද්‍රව්‍ය'],tip:'සංවිධාන වරායෙන් වෙළඳාම'},
+  {t:'qa',n:3,q:'කාලසුමන නමින් හැදින් වූ වෙළද පොලක් තිබුණ ස්ථානය කුමක් ද',a:['අනුරාධපුරය']},
+  {t:'qa',n:4,q:'වෙළද නීති රීති පැවති සෙල්ලිපිය කුමක් ද',a:['හෝපිටිගමුව සෙල්ලිපිය','බදුලු ටැම් ලිපිය','සොරබොරවැව ටැම් ලිපිය']},
+  {t:'qa',n:5,q:'........ සෙල්ලිපියේ සුමන නම් වෙළෙන්දෙක් භික්ෂූන්ට ගල් ගුහාවක් පූජා කල බව දැක් වේ',a:['මණ්ඩගල']},
+  {t:'qa',n:6,q:'........ සෙල්ලිපියේ රෙදි වෙළදාම් කල පිරිසක් ගුහාවක් පූජා කල බව දැක්වේ',a:['වෙහෙරකෙම']},
+  {t:'qa',n:7,q:'සීගිරි සෙල්ලිපියක ........ නමින් සියඹලා වෙළෙන්දෙක් ගැන දැක්වේ',a:['අබල වපර']},
+  {t:'qa',n:8,q:'දකුණු ඉන්දියානු සමභවයක් ඇති වෙළද සංවිධාන තුනක් ලියන්න',a:['නානාදේසි','වලන්චියාර්','අයින්නුරුව']},
+  {t:'qa',n:9,q:'මහ පුගිය යනුවෙන් කාම්බෝජ වරුන්ගේ වෙළද සංවිධානයක් ගැන සදහන් වන සෙල්ලිපිය කුමක් ද',a:['බෝවත්තගල සෙල්ලිපිය']},
+  {t:'qa',n:10,q:'උතුරු වෙරළේ ........ වරායෙන් ශ්‍රී මා බෝධිය හි නැගෙනහිර ........ වරායෙන් දළදාව',a:['දඹකොල පටුන','ලංකා පටුන']}
+ ]},
+ {id:'wruththi',title:'පැරණි කාලයේ පැවති විවිධ වෘත්තීන්',items:[
+  {t:'qa',lab:'ගුරු',q:'ගුරු වෘත්තිය: හස්ති ආචාර්ය, අශ්ව ආචාර්ය, දුණු ආචාර්ය යනු කුමක් පිළිබඳව ද',a:['හස්ති ආචාර්ය - ඇතුන් පිළිබඳ','අශ්ව ආචාර්ය - අශ්වයන් පිළිබඳ','දුණු ආචාර්ය - දුණු පිළිබඳ']},
+  {t:'info',title:'වෛද්‍ය වෘත්තිය',list:['වෛද්‍ය වරු වෙජ යනුවෙන් සෙල්ලිපිවල දක්වා ඇත','ක්‍රි.ව 9 වන සියවසේ පමණ ඇතැම් වෛද්‍යවරු මහ වෙදනා ලෙස හඳුන්වා ඇත. එසේ හඳුන්වා ඇත්තේ ප්‍රධාන වෛද්‍ය වරයා හෝ ශල්‍ය වෛද්‍ය වරයා ය']},
+  {t:'info',title:'නීති වෘත්තිය',list:['මීට වසර 2000 කට පමන පෙර නීතිය පිළිබද හසල දැණුමක් තිබුණ අය සිටියේ ය','යුක්තිය ඉටු කිරීමට ඔවුන් රජුට උපදෙස් දෙන ලදී. නීති වෘත්තියේ යෙදුන අය වෝහාරික නමින් හඳුන්වා ඇත','වෝහාරික තිස්ස රජුට එම නම ලැබුනේ ඔහු නීතිය පිළිබද දැනුමක් ඇති අයෙක් නිසාය']}
+ ]},
+ {id:'shilpin',title:'පැරණි කාලයේ මෙරට සිටි විවිධ ශිල්පීන්',items:[
+  {t:'qa',lab:'නැටුම්',q:'කුරුණෑගල ........ සෙල්ලිපියක තිස්ස නම් නැට්ටුවෙක් ගැන සදහන් වේ',a:['මැදගම විහාර']},
+  {t:'qa',lab:'චිත්‍ර',q:'නැට්ටුක්කන්ද සෙල්ලිපියේ ........ නම් චිත්‍ර ශිල්පියෙක් ගැන සදහන් වේ',a:['ලපනතිස්ස'],note:'චිත්‍ර ශිල්පීන් චිතකර ලෙසත් ලපන ලෙසත් හඳුන්වා ඇත'},
+  {t:'qa',lab:'කවි',q:'කවියන් ........ ලෙස හඳුන්වා ඇත',a:['කාවි']}
+ ]},
+ {id:'sanskruthi',title:'පැරණි සාංස්කෘතිය',items:[
+  {t:'sub',title:'අතීතයේ භික්ෂූන් වහන්සේලා වැඩ සිටි ස්ථාන'},
+  {t:'qa',lab:'•',q:'ස්වභාවික ගල් ගුහා 4 ක් ලියන්න',a:['මිහින්තලය','වෙස්සගිරිය','සීගිරිය','රිටිගල']},
+  {t:'qa',lab:'•',q:'පණ්ණශාලා යනු හඳුන්වන්න',a:['පාන්, ඉලුක් සෙවිලිකර මැටිවලින් සාදන ලද භික්ෂූන් වැඩ සිටි ස්ථාන']},
+  {t:'qa',lab:'•',q:'ආරාම වල සිටි නායක ස්වාමීන් වහන්සේලා ........ ලෙස හඳුන්වා තිබේ',a:['ථේර']},
+  {t:'qa',lab:'•',q:'නායක ස්වාමීන් යටතේ සිටි භික්ෂූන් ........ ලෙස හඳුන්වා ඇත',a:['අන්තේවාසික']},
+  {t:'qa',lab:'•',q:'නායක ස්වාමීන් වහන්සේලා යටතේ සිටි ශිෂ්‍ය භික්ෂූන් ........ ලෙස හඳුන්වා ඇත',a:['සද්ධිවිහාරිය']},
+  {t:'qa',lab:'A',q:'වසවසික යන වචනය දක්නට ලැබෙන සෙල්ලිපිය කුමක් ද',a:['හැබලගල සෙල්ලිපිය']},
+  {t:'qa',lab:'B',q:'වසවසික සාහක නම් වචනය දැක්වෙන සෙල්ලිපිය කුමක් ද',a:['කොතලතිවියාව සෙල්ලිපිය']},
+  {t:'qa',lab:'C',q:'ත්‍රිපිටකය ග්‍රන්ථාරූඪ කරන ලද්දේ කුමන රජුගේ කාලයේ ද',a:['වලගම්බා රජතුමාගේ කාලයේ']},
+  {t:'sub',title:'වෙනත් ආගම්'},
+  {t:'tbl',q:'හින්දු ආගම',head:['ප්‍රශ්නය','පිළිතුර'],rows:[['බ්‍රාහ්මණයන් ආගමික කටයුතු සිදු කල ස්ථානය ........ ලෙස හඳුන්වයි','~සොත්තිශාලා'],['සිවිකාශාලා ලෙස හඳුන්වන්නේ ........ පිහිට වූ ස්ථානයන් ය','~සිවලිංගය'],['දෙමළ ජාතික වෙළෙන්දන් ........ යන්නෙන් සෙල්ලිපි වල දක්වා තිබේ','~දමෙඩ'],['මාතොට ආසන්නයේ ඇති ........','~තිරුකේතීශ්වරම් කෝවිල'],['ගෝකණ්ණ ආසන්නයේ ඇත ........','~කෝණේශ්වරම් කෝවිල']]},
+  {t:'tbl',q:'ඉස්ලාම් ආගම',head:['ප්‍රශ්නය','පිළිතුර'],rows:[['අරාබි ග්‍රන්ථයක් වන මාමලික් කෘතියේ ........ ලෙස ලංකාව හඳුන්වා තිබේ','~සොරන්ඩිබ්'],['........ කාලයේ ඉස්ලාම් ආගම පිළිබඳ දැන ගැනීම සඳහා මෙරටින් පිරිසක් ගෙස් තිබේ','~මහම්මත්තුමාගේ']]},
+  {t:'tbl',q:'නෙස්ටෝරියානුවන්',head:['ප්‍රශ්නය','පිළිතුර'],rows:[['ඔවුන්ට අයත් කුරුස සටහනක් ඇති ගල් පුවරුවක් ........ සොයාගෙන තිබේ','~අනුරාධපුරයෙන්'],['පසු කාලයේ ........ තුල මෙම නිකාය වර්ධනය විය','~පර්සියාව']]}
+ ]},
+ {id:'adhyapana',title:'පැරණි සමාජයේ අධ්‍යාපනය',items:[
+  {t:'sub',title:'බුදු දහම ලැබුණු පසු ලංකාවේ අධ්‍යාපන රටාව'},
+  {t:'qa',lab:'•',q:'විහාර තුල පැතිර ගිය අධ්‍යාපනය: භික්ෂූන් ........ ආදී භාශාවන් පිළිබඳ දැණුමක් තිබුණි',a:['පාලි, සංස්කෘත, ප්‍රකෘත']},
+  {t:'qa',lab:'•',q:'පාලි අටුවා රචනා කළ ........ හිමියන් මහා විහාරයේ අධ්‍යාපනය ලැබු භික්ෂුන් වහන්සේ නමකි',a:['බුද්ධගෝෂ'],note:'මහාවිහාරය, අභයගිරිය අධ්‍යාපන මධ්‍යස්ථාන ද විය'},
+  {t:'qa',lab:'•',q:'ඉගැන් වූ විෂයන්: ........, තර්ක ශාස්ත්‍රය, ගණිතය',a:['යුධ ශිල්පය']}
+ ]},
+ {id:'warga',title:'වාර්ගික සහජීවනය',items:[
+  {t:'qa',lab:'A',q:'කුලී හේවායන්ගේ සහය පැතූ ලාංකීය පාලකයන් දෙදෙනෙකු ලියන්න',a:['ඉලනාග','අභයනාග']},
+  {t:'qa',lab:'B',q:'කේරලයෙන් පැමිණි එම හමුදාව හඳුන්වන නම කුමක් ද',a:['ගම්පඩි හමුදාව']},
+  {t:'qa',lab:'C',q:'කිසිදු බාධාවකින් තොරව ශ්‍රී පාදය වන්දනා කල ඉස්ලාම් ජාතිකයා වන්නේ කවුරුන් ද',a:['සුලෙයිමාන්']},
+  {t:'qa',lab:'D',q:'ක්‍රි.ව. 9 වන සියවසේ මෙරට රාජ සභාවේ තබුණ තනතුර කුමක් ද',a:['දෙමළ අධිකාරි']},
+  {t:'qa',lab:'E',q:'දෙමළ ජාතික පුරුෂයෙක් සමග විවාහ වූ සිංහල කාන්තාවක් පිළිබදව න් සොයා ගත් පැරණි සෙල්ලිපියක් හමුවන්නේ',a:['අම්පාර ප්‍රදේශයෙන්']},
+  {t:'qa',lab:'F',q:'ඉන්දීය සමභවයක් ඇති වෙළඳුන්ට අයත් ලෝකඩ මුද්‍රාවක් හමුබන්තොටින් සොයා ගත්තේය. එම වෙළද කණ්ඩායම වන්නේ කවුරුන් ද',a:['නානාදේසි']},
+  {t:'qa',lab:'G',q:'නාන්දේසීන්ගේ රේගු මුරපොලක් පිළිබදව සදහන් වේ. ඒ කුමන රැජිණියගේ කාලයේ ද',a:['ලීලාවතී']}
+ ]},
+ {id:'mcq4',title:'බහුවරණ ප්‍රශ්න',mcq:true,items:[
+  {t:'mcq',n:1,q:'සංඝමිත්තා තෙරණිය ඇතුළු පිරිස ශ්‍රී මහා බෝධිය රැගෙන වැඩම වූ ශ්‍රී ලංකාවේ පැරණි වරාය වන්නේ,',o:['මාතොටය','ගෝකණ්ණය','දඹකොල පටුනය','ලංකාපටුනය'],c:2,tip:'ලංකාපටුනය - දළදාව'},
+  {t:'mcq',n:2,q:'පරුමකවරුන්ගේ සහය ලබාගෙන ශ්‍රී ලංකාව එත්සේසත් කළ රජතුමා පහත පිළිතුරු අතුරින් තෝරන්න',o:['දුටුගැමුණු','සද්ධාතිස්ස','දේවානම්පියතිස්ස','පණ්ඩුකාභය'],c:0},
+  {t:'mcq',n:3,q:'ජනතා විශ්වාසය දිනා ගනිමින් අවුරුදු 44 රජකළ විදේශීය සමභවයක් ඇති රජ කෙනෙකු වන්නේ',o:['එළාරය','නිශ්ශංකමල්ලය','මහා පරාක්‍රමබාහුය','පළමුවන කාශ්‍යපය'],c:0,tip:'නිශ්ශංකමල්ල - වසර 09 ක් පොළොන්නරුව'},
+  {t:'mcq',n:4,q:'ශ්‍රී ලංකාවේ සංස්කෘතික නවෝදයයක් ඇති කිරීමෙහි ලා දේවානම්පිය තිස්ස රාජ්‍ය සමයේ සිදුවූ සිදුවීමක් නොවන්නේ',o:['බුදු දහම ගෙන ඒම','රුවන්වැලිසෑය, මිරිසවැටිය වැනි ස්ථූප ඉදි කිරීම','භික්ෂු-භික්ෂුණී ශාසනය පිහිටුවීම','මහා බෝධිය රැගෙන ඒම'],c:1,tip:'ඒවා දුටුගැමුණු රජුගේ කටයුතුය.'},
+  {t:'mcq',n:5,q:'ශ්‍රී ලංකාව බහුවාර්ගික, බහු ආගමික මෙන්ම විවිධ සංස්කෘතීන්ට අයත් රටක් වීමට බලපෑ ප්‍රධාන හේතුව වන්නේ,',o:['දූපතක් ලෙස පිහිටීම','ස්භාවික සම්පත් බහුල රටක් වීම','ඉන්දියන් සාගරයේ මධ්‍යගතව පිහිටා තිබීම','අතීතයේ සිටම ඉතා දියුණු රටක් වීම'],c:2,tip:'අන්‍ය සංස්කෘතීන් සමග සම්බන්ධ වීමට පහසුය.'}
+ ]},
+ {id:'essay4',title:'රචනා ප්‍රශ්න',items:[
+  {t:'essay',n:'01',parts:['පැරණි සමාජයේ වී වගාකළ කන්න තුන නම්කරන්න','අතීතයේ හේන් වල වගාකරන ලද බෝග වර්ග හතරක් සදහන් කරන්න','පැරණි කාලයේ මෙරට විවිධ කර්මාන්ත පැවති බව කරුණු දෙකක් ඇසුරෙන් විස්තර කරන්න','අතීතයේ මෙරට විධිමත් අභ්‍යන්තර වෙළඳාමක් පැවති ආකාරය කරුණු තුනක් ඇසුරෙන් පැහැදිලි කරන්න']},
+  {t:'essay',n:'02',parts:['අතීත ශ්‍රී ලංකාවේ රජවරු සම්බන්ධතා පවත්වාගත් විදේශ රටවල් තුනක් නම්කරන්න','අතීත රජවරු විදේශ සම්බන්දතා පවත්වා ගත් ආකාර දෙකක් දක්වන්න','අතීත ශ්‍රී ලංකා සමාජයේ විවිධ ආගම් පැවති බව කරුණු දෙකක් ඇසුරෙන් විස්තර කරන්න','අතීත ශ්‍රී ලංකා සමාජයේ විවිධ වෘත්තිකයින් සිටි බව නිදසුන් තුනක් ඇසුරෙන් පැහැදිලි කරන්න']}
+ ]}
+]},
+{id:'ch5',grade:'GRADE – 10 – 05',title:'පැරණි විද්‍යාව හා තාක්ෂණය',sections:[
+ {id:'intro5',title:'හැදින්වීම හා මුල් අවස්ථාව',items:[
+  {t:'info',title:'හැදින්වීම',list:['විද්‍යාව යනු - ස්වභාවධර්මයේ පවතින මූලධර්ම තේරුම් ගැනීම සහ ඒවා අර්ථ දැක්වීමයි','තාක්ෂණය යනු - මෙම විද්‍යාත්මක සංකල්ප භාවිතා කිරීමට යොදන උපාය මාර්ගයි']},
+  {t:'phase',title:'ප්‍රාග් ඓතිහාසික යුගයේ විද්‍යාව හා තාක්ෂණය'},
+  {t:'qa',lab:'•',q:'වසර 28 000 කට පමන ඉහත දී ........ නමින් හඳුන්වන විනිවිද පෙනෙන තිරිවානා ගල් ප්‍රාග් මානවයා භාවිතා කර තිබේ',a:['බිම් වීදිරු']},
+  {t:'qa',lab:'•',q:'වෙරයොදා එලස ගල් පතුරු ගැලවීමේ තාක්ෂණය ........ නමින් හඳුන්වයි',a:['පීඩන ශල්කණය']},
+  {t:'phase',title:'පූර්ව ඓතිහාසික යුගයේ විද්‍යාව හා තාක්ෂණය'},
+  {t:'info',title:'1. මැටි ඔරු ආකාරයේ සුසාන',list:['බිත්ති පොළොවට ලම්භකාරව බැඳීම','දහනය සඳහා ඔක්සිජන් අවශ්‍ය වීම']},
+  {t:'info',title:'2. නිවාස ඉදි කිරීමේ තාක්ෂණය',list:['එවැනි නිවසක් උඩරංචාමඩම ප්‍රදේශයෙන් සොයාගෙන තිබේ','පොළව මත ගල් අතුරා ඒ මත නිවස ඉදිකර තිබේ','ඒ නිවස වරිච්චි මැටි වලින් ඉදිකර තිබුණි. නිවසේ ඉදිරිපස හා පසුපස කොටස් වෙන්කර තිබුණි','එහි දොරේ උළුවස්ස සවිකර තිබුණ සිදුරු කැණීම් මගින් සොයාගත්තේ ය']},
+  {t:'qa',lab:'3',q:'මැටි බඳුන් නිපද වීමේ තාක්ෂණයේ අදියර ලියන්න',a:['සකපෝරුව යොදා ගැනීම','නියමිත මැටිවර්ගය තෝරා ගැනීම','මැටි පදම් කිරීම','නියමිත උෂ්ණත්වයකට පුළුස්සා ගැනීම','මැටි බඳුන් වර්ණ ගැන්වීම']}
+ ]},
+ {id:'jala',title:'ජල කළමනාකරණය',items:[
+  {t:'phase',title:'විද්‍යාත්මක අදහස්වල පරිණත අවධිය',sub:'ජල කළමනාකරණය · මහ වැව් තැනීම'},
+  {t:'qa',lab:'•',q:'අනුරාධපුර යුගයේ දී ඉදිකරන ලද මහ වැව් 4 ක් ලියන්න',a:['මින්නේරිය වැව','කලා වැව','හුරුළු වැව','කව්ඩුල්ල වැව'],tip:'මී කලා හුරුල්ලා කවුද'},
+  {t:'qa',lab:'•',q:'මහ වැව් ඉදිකිරීමට බලපෑ හේතු තුනක් ලියන්න',a:['කෘෂිකාර්මික කටයුතු සාර්ථක කර ගැනීම','ගං වතුර පාලනය කර ගැනීමට','ජනතාවගේ වෙනත් අවශ්‍යතා සදහා'],tip:'කෘෂි ගං ජන'},
+  {t:'sub',title:'වැව හා බැදුණ තාක්ෂණය (වැවක අංග)'},
+  {t:'qa',lab:'වැව් බැම්ම',q:'වැව් බැමීමේ ප්‍රධාන කාර්යය වන්නේ ........ තබා ගැනීමයි',a:['වැවේ ජලය රදවා']},
+  {t:'qa',lab:'සොරොව්ව',q:'........ මගින් වැව තුල ඇති රොන් මඩ ඉවත්කරන ලදී',a:['මඩ සොරොව්ව']},
+  {t:'qa',lab:'සොරොව්ව',q:'වැව් ජලය ඇල මාර්ගයට මුදා හරින ලද්දේ ........ මගිනි',a:['ගොඩ සොරොව්ව']},
+  {t:'qa',lab:'බිසෝ',q:'බිසෝකොටුව නිර්මාණය කර ඇත්තේ විශාල වැව් වලින් ජලය සොරොව්ව හරහා ඇළ මාර්ගයට මුදා හරින විට ඇති වන ........ කිරීම සඳහා ය',a:['පීඩනය']},
+  {t:'qa',lab:'රළපනාව',q:'දිය රැලි මගින් ........ වැලැක්වීම යි',a:['වැව් බැම්ම බාදනය වීම']},
+  {t:'qa',lab:'දිය කැට පහන',q:'සොරොව්වට යොදා ඇති ගල් කුලුනකි. එය ඇත මැත කිරීමෙන් අවශ්‍ය තරම් ජලය මුදා හැරිය හැකිය. වෙස්සගිරිය සෙල්ලිපියේ ........ පිලිබදව දක්වා ඇත',a:['දියකැට පහන']},
+  {t:'qa',lab:'•',q:'වැව් බැම්ම ශක්තිමත්ව නිර්මාණය කිරීම පිළිබඳ කරුණු දෙකක් ලියන්න',a:['කදු රහිත ප්‍රදේශවල භූමියේ පිහිටීම අනුව වැව් බැම්ම ඉදි කිරීම','පස් තට්ටු කිහිපයකින් වැව් බැම්ම ඉදි කිරීම']},
+  {t:'sub',title:'ඇල මාර්ග තාක්ෂණය'},
+  {t:'qa',lab:'1',q:'මහවැලි ගග හරස් කර නිර්මාණය කළ ඇළ මාර්ග දෙකක් ලියන්න',a:['මිනිපේ ඇළ','ඇළහැර ඇළ']},
+  {t:'qa',lab:'2',q:'ඇළහැර ඇළ මගින් ජලය ගෙන ගිය වැව 04 ක් ලියන්න',a:['මින්නේරිය','ගිරිතලේ','කන්තලේ','කවුඩුල්ල']},
+  {t:'qa',lab:'•',q:'අතීතයේ නිර්මාණය කළ පොකුණු 04 ලියන්න',a:['කුට්ටම් පොකුණ','ඇත් පොකුණ','කුමාර පොකුණ','නෙළුම් පොකුණ']},
+  {t:'qa',lab:'•',q:'ඌරා කැට ලිං හඳුන්වන්න',a:['ජලයේ කිවුල් බව නැති කිරීම සඳහා සකස් කළ ළිං']}
+ ]},
+ {id:'vastu',title:'වාස්තු විද්‍යාව',items:[
+  {t:'qa',lab:'A',q:'අතීතයේ පැවති වාස්තු විද්‍යා දියුණුව පිළිබදව කරුණු තුනක් ලියන්න',a:['විවිධ ගෘහ නිර්මාණ ඉදි කිරීම','ගොඩනැගිලි ආරක්ෂාවට යෙදු උපක්‍රම','ශක්තිමත් අත්තිවාරම් යෙදීම'],tip:'විවිධ ආරක්ෂා අත්තිවාරම්'},
+  {t:'qa',lab:'B',q:'ආගමික ගොඩනැගිලි තුනක් ලියන්න',a:['දාගැබ්','ආරාම','දානශාලා']},
+  {t:'qa',lab:'C',q:'ආගමික නොවන ගොඩනැගිලි තුනක් ලියන්න',a:['රජමාලිගා','බෙහෙත්ශාලා','බලකොටු']},
+  {t:'qa',lab:'D',q:'අකුණු සන්නායක සවිකර තිබූ ස්ථූපයක් ලියන්න',a:['රුවන්වැලිසෑය']},
+  {t:'qa',lab:'E',q:'රුවන්වැලිසෑ අත්තිවාරම සැකසූ ආකාරය පිළිබඳ කරුණු 4 ක් ලියන්න',a:['රියන් 07ක් ගැඹුරට පොළොව හාරීම','හුණු ගල්දමා හම් සපත්තු පැලඳ ඇතුන් ලවා පෑගීම','වෙඬරු මැටි නම් මැටි වර්ගයක් ඇතිරීම','ගල් තට්ටුවක් දමා බොරලු දැමීම']},
+  {t:'qa',lab:'F',q:'නූතන කොන්ක්‍රීට් තාක්ෂණය දක්නට ලැබෙන ස්ථූපය ලියන්න',a:['රුවන්වැලිසෑය']}
+ ]},
+ {id:'nagara',title:'නගර නිර්මාණය හා උද්‍යාන නිර්මාණය',items:[
+  {t:'info',title:'උද්‍යාන අලංකරණය',list:['උද්‍යාන නිර්මාණයක් පැවතියේ සීගිරියේ ය']},
+  {t:'qa',lab:'•',q:'අලංකාරය පෙන්නුම් කෙරෙන ප්‍රධාන දෙයක් ලෙස සීගිරි ........ හැකිය',a:['ජල මල්']},
+  {t:'sub',title:'ආරක්ෂාව'},
+  {t:'qa',lab:'•',q:'ගඩොල් ප්‍රකාර වල දිග කිලෝ ........ පමණ වේ',a:['මීටර් 10ක්']},
+  {t:'qa',lab:'•',q:'දිය අගල් වල දිග කිලෝ ........',a:['මීටර් 08ක්']},
+  {t:'qa',lab:'•',q:'ආරක්ෂිත ප්‍රවේශ දෙකක් දක්නට ලැබුණි. එනම් නැගෙනහිර ප්‍රවේශය හා ........ ලෙසයි',a:['බටහිර']}
+ ]},
+ {id:'vedya',title:'වෛද්‍ය ක්‍රමය හා සනීපාරක්ෂාව',items:[
+  {t:'sub',title:'දියුණු වෛද්‍ය ක්‍රමය'},
+  {t:'qa',lab:'•',q:'ශල්‍ය උපකරණ හමුවූ ස්ථානය ලියන්න',a:['පොළොන්නරුවේ ආලාහන පිරිවෙන් රෝහලෙන්']},
+  {t:'qa',lab:'•',q:'බෙහෙත් ඔරු හමුවූ ස්ථානය ලියන්න',a:['මිහින්තලය රෝහල් භූමියෙන්']},
+  {t:'qa',lab:'•',q:'පණ්ඩුකාභය රජතුමා ඉදි කල මාතෘ නිවාස ........ යනුවෙන් හඳුන්වා තිබේ',a:['සිවිකා ශාලා']},
+  {t:'qa',lab:'•',q:'දුටුගැමුණු රජු විසින් රෝහල් ........ ඉදිකර තිබේ',a:['18 ක්']},
+  {t:'qa',lab:'•',q:'බුද්ධදාස රජතුමා ........ ඉදිකල අතර එතුමා සතුන්ට පවා රෝහල් ඉදිකර තිබේ',a:['ගමක් පාසා රෝහල්']},
+  {t:'sub',title:'සනීපාරක්ෂාව'},
+  {t:'qa',lab:'•',q:'........ වල මෙවැනි වැසිකිලි පද්ධති වල නටබුන් හමුව තිබේ',a:['රජමාලිගා හා විහාර'],note:'ආලාහන පිරිවෙන තුළ වැසිකිලි හතක් තිබුණ බව සඳහන් වේ'},
+  {t:'info',title:'වැසිකිලි පද්ධති',list:['ගැඹුරු වලවල් භාවිතය','විශේෂයෙන්ම රජ මාලිගා වල තිබුණු වැසිකිලි පද්ධති වල අපද්‍රව්‍ය මෙලස ගැඹුරු වල වල් වලට බැහැර කල බව පෙනේ']},
+  {t:'qa',lab:'•',q:'........ නටබුන් වලින් අපවිත්‍ර ජලය ගලා යාමට ඉදිකල කාණු පද්ධති හමුවී තිබේ',a:['පොළොන්නරු']}
+ ]},
+ {id:'yakada',title:'යකඩ නිස්සාරණය, සිරිත් විරිත් හා මිණුම්',items:[
+  {t:'sub',title:'පුරාණ යකඩ නිස්සාරණ තාක්ෂණය'},
+  {t:'qa',lab:'A',q:'පුරාණ යකඩ නිස්සාරණ සිදු කළ ස්ථාන දෙකක් ලියන්න',a:['සමනල වැව් ප්‍රදේශය','දෙහි ගහ','ඇළ කන්ද ප්‍රදේශය'],tip:'සමනල දෙහි ගහ'},
+  {t:'qa',lab:'B',q:'ස්වාභාවික සුළං බලය යොදාගනිමින් යකඩ නිස්සාරණය කළ ස්ථානය කුමක් ද',a:['සමනල වැව් ප්‍රදේශය']},
+  {t:'qa',lab:'C',q:'යකඩ බහුල පාෂාණ දෙකක් ලියන්න',a:['ලිමෝනයිට්','හෙමටයිට්']},
+  {t:'qa',lab:'D',q:'මහිනහමක් මගිනි යකඩ නිස්සාරණය කළ ස්ථානය කුමක් ද',a:['දෙහිගහ ඇළ කන්ද ප්‍රදේශය']},
+  {t:'sub',title:'දේශීය සිරිත් විරිත්'},
+  {t:'qa',n:1,q:'වගාවට ඇති වන කෘමී උවදුරු නැතිකර දැමීම සදහා මී තෙල් හෝ තල තෙල් ආදී කිසියම් තෙල් වර්ගයකින් පහනක් දල්වා පූජාවක් පැවැත්වීම හදුන්වන නම කුමක් ද',a:['කෙප්පහන් ක්‍රමය']},
+  {t:'qa',n:2,q:'ගවයන්ගේ ආරක්ෂාව සදහා සබරගමු පළාතේ හා ඌව පළාතේ පවත්වන ශාන්තිකර්මය කුමක් ද',a:['කිරිමඩු'],note:'මංගර දෙවියන්'},
+  {t:'sub',title:'පැරිණි කාලයේ මෙරට පැවති මිණුම් ක්‍රම'},
+  {t:'qa',lab:'A',q:'පැරණි මිණුම් ක්‍රම තුනක් ලියන්න',a:['අවකාශය මැනීම','දිග මැනීම','බර මැනීම']},
+  {t:'qa',lab:'B',q:'අවකාශය මැණීම සදහා භාවිතා කළ මැණීමේ ක්‍රම තුනක් ලියන්න',a:['ලාභ','පැල','කුරුණි']},
+  {t:'qa',lab:'C',q:'හාතිකාභය රජු දාගැබකට එක් කරීසයක් බැගින් පූජා කල බව සදහන් සෙල්ලිපිය කුමක් ද',a:['දුණු මඩුලාකන්ද සෙල්ලිපිය']},
+  {t:'qa',lab:'D',q:'කුඩකණ්ණාභය රජු විහාරයකට කරීස අටක් පූජා කල බව දැක්වෙන සෙල්ලිපිය කුමක් ද',a:['හොරවිල සෙල්ලිපිය']},
+  {t:'qa',lab:'E',q:'අතීතයේ දී දිග මැණීම සදහා භාවිතා කල කුඩාම ඒකකය හා තවත් මිණුම් දෙකක් ලියන්න',a:['අරමාණුව','ආංගුලය','වියත']},
+  {t:'qa',lab:'F',q:'දිග දුර මැණීමට යොදාගත් මිණුම් වර්ග තුනක් ලියන්න',a:['ගව්ව','යොදුන','උසභ']},
+  {t:'qa',lab:'G',q:'ගව්වෙන් ගල් කණු සිටවූ රජු කවුරුන් ද',a:['නිශ්ශංකමල්ල රජු']},
+  {t:'qa',lab:'H',q:'බර මැණීමට යොදාගත් මිණුම් වර්ග 4 ක් ලියන්න',a:['වීහ','ගුඤ්ජ','මාසක','අක']},
+  {t:'qa',lab:'I',q:'අතීතයේ මාස දොළහක කාලයක් සදහා බාවිතා කළ නම කුමක් ද',a:['හවජර']}
+ ]},
+ {id:'mcq5',title:'බහුවරණ ප්‍රශ්න',mcq:true,items:[
+  {t:'mcq',n:1,q:'සැතපුම් හතක් පමණ දිගින් යුත් අර්ධ කවාකාර, උස අඩි හතලිස් හතරක් පමණ වූ ශක්තිමත් වැව් බැම්මක් නිර්මාණය කර ඇත්තේ,',o:['සීගිරි මහ වැවේ ය','කවුඩුල්ල වැවේ ය','යෝධ වැවේ ය','කලා වැවේ ය'],c:2},
+  {t:'mcq',n:2,q:'රත්නපුර දිස්ත්‍රික්කයට අයත් ගල්පාය ප්‍රදේශයෙන් සොයාගත් පැරණි දේවාලයේ නටබුන් තුළින් අනාවරණය වූයේ කිරිමඩු ශාන්ති කර්මය පැවැත වූ බවයි. කිරිමඩු ශාන්ති කර්මය තුළින් අපේක්ෂා කෙරේ',o:['ගින්දරින් ආරක්ෂා වීමයි','ගවයන්ගේ ආරක්ෂාවයි','කිරි දෙන මව්වරුන්ගේ ආරක්ෂාවයි','කෘමි උවදුරුවලින් ආරක්ෂා වීමයි'],c:1,tip:'කෙම්පහන් ක්‍රමය යනු කෘමි උවදුරු නැති කිරීමටයි.'},
+  {t:'mcq',n:3,q:'A තීරුව B තීරුව සමග ගැළපූ විට නිවැරදි පිළිතුර තෝරන්න',extra:['A තීරුව','B තීරුව','1. කෙටි දුර මැනීමට','A - කිරිය','2. දිගුදුර මැනීමට','B - ආංගුලය','3. අවකාශය මැනීමට','C - භවජර','4. කාලය මැනීමට','D - ගව්ව'],o:['BDCA','DCAB','BDAC','ABDC'],c:2},
+  {t:'mcq',n:4,q:'මෙරට වාරි තාක්ෂණ තුළ "දියකැට පහන" ලෙස හැඳින්වූයේ,',o:['වැව් බැම්මට සම්බන්ධ ගල ඇතිරූ කොටස','සොරොව්වට සම්බන්ධ කර තිබූ ගල් කුළුණුයි','ජලය බෙදා හැරීමට භාවිත කළ වාරි ඇළ','වැවට ජලය ලබාගත් ගංගාව'],c:1},
+  {t:'mcq',n:5,q:'මහවැලි ගඟේ අතුරුගංගාවක් වූ අඹන් ගඟ හරස් කර ඉදිකළ ඇළහැර ඇළ මගින් ජලය ලබා ගත් වැව් වූයේ,',o:['මින්නේරිය, ගිරිතලේ, තිසා වැව, කවුඩුල්ල','ගිරිතලේ, කවුඩුල්ල, කන්තලේ, තිසා වැව','මින්නේරිය, ගිරිතලේ, කවුඩුල්ල, කන්තලේ','ගිරිතලේ, මින්නේරිය, තිසා වැව, කවුඩුල්ල'],c:2},
+  {t:'mcq',n:6,q:'කුට්ටම් පොකුණ, කුමාර පොකුණ, නෙළුම් පොකුණ, ඇත් පොකුණ ඉදිකරනු ලැබුවේ,',o:['භික්ෂූන් වහන්සේලාගේ ප්‍රයෝජනය සදහා','කෘෂිකාර්මික සංවර්ධනය සදහා','බිසෝවරුන්ගේ ප්‍රයෝජනය සදහා','නියං සමයකදී ප්‍රයෝජනය සදහා'],c:0}
+ ]},
+ {id:'essay5',title:'රචනා ප්‍රශ්න',items:[
+  {t:'essay',n:'01',parts:['ඇළහැර ඇළ මගින් ජලය සපයන වැව් තුනක් නම් කරන්න',{t:'පහත A සිට D දක්වා දී ඇති එක් එක් ප්‍රකාශයට අදාළ පිළිතුරු අනුපිළිවෙලින් ලියා දක්වන්න',sub:['මහියංගනයට දකුණු දෙසින් මහවැලි ගඟ හරස් කර තැනූ ඇළ','කලා වැවේ සිට තිසා වැව දක්වා ජලය ගෙනයාම සදහා නිර්මාණය කළ ඇළ','අහසින් වැටෙන එක දිය බිඳක්වත් ප්‍රයෝජනයට නොගෙන මුහුදට ගලායාමට ඉඩ නොදිය යුතුය යන අදහස දැරූ රජතුමා','වර්ෂා ජලයෙන් පෝෂණය වන කුඩා වැව් පද්ධතියක් හදුන්වනු ලබන නම']},{t:'(a) වැවක ප්‍රධාන තාක්ෂණික අංග දෙකක් නම් කරන්න. (b) ඔබ ඉහත නම් කළ එක් තාක්ෂණික අංගයක නිර්මාණය හා ප්‍රයෝජන පිළිබදව කෙටියෙන් පැහැදිලි කරන්න'},'පොළොන්නරු රාජධානිය බිඳවැටීමෙන් පසුව මහා පරිමාණ වාරිමාර්ග ක්‍රම බිහි නොවුයේ ඇයි දැයි කරුණු තුනක් ඇසුරෙන් පැහැදිලි කරන්න']},
+  {t:'essay',n:'02',parts:['අනුරාධපුර යුගයේ දී මහා වාරිමාර්ග පද්ධති නිර්මාණය කිරීම සදහා යොදාගත් ගංගාධර තුනක් නම් කරන්න',{t:'පහත සිට දක්වා ඇති ප්‍රකාශවලට ගැලපෙන පිළිතුරු වරහන තුළින් තෝරා අනුපිළිවෙලින් ලියා දක්වන්න',sub:['අභයගිරි විහාරයට අයත්, කලාව හා තාක්ෂණය අතින් විශිෂ්ට ගනයේ නිර්මාණයක් වන පොකුණ','මින්නේරිය හා කවුඩුල්ල යන වැව්වලට ජලය ගෙනයන ඇළ මාර්ගය','වැවක රොන්මඩ ඉවත් කිරීමට හැකි වන පරිදි වැව් බැම්මේ පහළ මට්ටමක ඉදිකර ඇති විවරය','භික්ෂූන් වහන්සේලාගේ පොහොය කර්මය සදහා ඉදිකොට ඇති මහා විහාරයට අයත් මහල් කිහිපයකින් යුත් ගොඩනැගිල්ල'],foot:'(ලෝවා මහා ප්‍රාසාධය, සත්මහල් ප්‍රාසාධය, රළපනාව, මඩ සොරොව්ව, ඇළහැර ඇළ, අංගමැඩිල් ඇළ, ඇත් පහණ, කුට්ටම් පොකුණ)'},'කුඩා ගම් වැව් පද්ධති (එල්ලංගාව) වියළි කලාපයේ ඉදිකිරීමෙන් සපුරාගැනීමට බලාපොරොත්තු වූ අරමුණු දෙකක් විස්තර කරන්න','දෙවන නාගරීකරණ යුගයේ දී විශාල වාරිමාර්ග පද්ධතියක් බිහි නොවීමට බලපෑ සාධක තුනක් පැහැදිලි කරන්න']}
+ ]}
+]},
+{id:'ch6',grade:'GRADE – 10 – 06',title:'ඓතිහාසික දැනුම සහ එහි ප්‍රායෝගික ආදේශනය',sections:[
+ {id:'samaja',title:'ඓතිහාසික යුගයේ සමාජ ධූරාවලිය',items:[
+  {t:'info',title:'සමාජ ධූරාවලිය (ඉහළ සිට පහළට)',list:['රජු','රාජකීය නිලධාරීන්','මහා සංඝරත්නය','ධනවත් වෙළඳ ප්‍රධානීන්','නාවික කපිතාන්වරු','වෛද්‍යවරු, ගුරුවරු','සාමාන්‍ය ජනතාව','දාසයන්']},
+  {t:'qa',lab:'•',q:'රාජකීය නිලධාරීන් ........ නමින් හඳුන්වයි. එහි තේරුම රාජකුල ස්වාමිදරු යන්නයි. මහනුවර යුගයේ රදළ නමින් ඔවුන් හඳුන්වයි',a:['රද්කොල් සමිදරු']},
+  {t:'qa',lab:'•',q:'සාමාන්‍ය ජනතාව ........ නමින් හඳුන්වා ඇත',a:['කුඩීන්']},
+  {t:'qa',lab:'•',q:'පාරම්පරික දාසයන් වූ ........ නම් පිරිස',a:['අත්වයාන දාස']},
+  {t:'qa',lab:'•',q:'කුලියට ලබාගත් ........ නම් පිරිස',a:['දානක්කීත දාස']}
+ ]},
+ {id:'niti',title:'ඓතිහාසික යුගයේ නීතිය හා සම්ප්‍රදාය',items:[
+  {t:'sub',title:'නීති සම්පාදනය, ක්‍රියාත්මක කිරීම හා නියාමනය'},
+  {t:'qa',lab:'A',q:'ජනතාව අතර නීති නියාමනය කරන්නේ ආරක්ෂක නිලධාරීන් හඳුන්වන නම කුමක් ද',a:['මේකාප්පර්']},
+  {t:'qa',lab:'B',q:'පළමුවන විජයබාහු රජු සතුරු කරදර පැවති කාලයේ ආරක්ෂා කරන ලද දණ්ඩනායකවරයා කවුරුන් ද',a:['බුදල්නා']},
+  {t:'qa',lab:'C',q:'මානවම්ම පෙළපතේ රජවරුන්ගේ සෙල්ලිපිවල සභාව නමින් හඳුන්වා ඇත්තේ කුමක් ද',a:['අධිකරණය']},
+  {t:'sub',title:'ඓතිහාසික යුගයේ පැවති නීතියේ ස්වරූපය'},
+  {t:'qa',lab:'A',q:'වැව් ජලය භාවිතා කරන අයගෙන් අයකළ බදු',a:['දකපති']},
+  {t:'qa',lab:'B',q:'රජුට අයත් ඉඩම් වගාකිරීම වෙනුවෙන් අයකල බදු',a:['බොජකපති']},
+  {t:'qa',lab:'C',q:'ඇළ මාර්ගවල මත්ස්‍යයින් ඇල්ලීම වෙනුවෙන් අයකළ බදු',a:['මතරමජිබක']},
+  {t:'qa',n:1,q:'විහාරයක් අසල පැවති වරායකින් අයකළ බදු එම විහාරයටම පූජා කළ බව සඳහන් වන සෙල්ලිපිය කුමක් ද',a:['ගොඩවාය සෙල්ලිපිය']},
+  {t:'qa',n:2,q:'නිසි කාලයට සී සෑම නොකර සිටියහොත් පස සෝදා යාම සිදුවන නිසා එවැනි අයට කලං 5 ක දඩයක් නියම කළ බව සඳහන් සෙල්ලිපිය කුමක් ද',a:['කොණ්ඩවට්ටවාන් සෙල්ලිපිය']},
+  {t:'qa',n:3,q:'වැව්වලින් ගොවිතැන් කරන අයට කුඹුරුවල සීනැටි වී වගාකල යුතු අතර මුං ඇට වැපිරීම නොකළ යුතු බව දක්නට ලැබෙන සෙල්ලිපිය කුමක් ද',a:['වෙස්සගිරිය සෙල්ලිපිය']},
+  {t:'qa',n:4,q:'වෙළද නීති රීති ඇතුලත් සෙල්ලිපිය කුමක් ද',a:['හෝපිටිගමුව ටැම් ලිපිය']},
+  {t:'qa',n:5,q:'කිසිදු සතෙක් නොමැරිය යුතු බවට මුලින්ම නීතියක් පනවන ලද්දේ කුමන රජු ද',a:['අමණ්ඩ ගාමිණී අභය රජු'],note:'මාඝාත නීතිය'},
+  {t:'qa',n:6,q:'මී හරකුන් හා එළ හරකුන් මරණ දඬුවම පැනවීමේ නීතියක් හතරවන මිහිඳු රජු ක්‍රියාත්මක කලේ ය. ඒ බව සඳහන් සෙල්ලිපිය කුමක් ද',a:['මිහින්තලා පුවරු ලිපිය']},
+  {t:'qa',n:7,q:'ජලාශවල පක්ෂයන් නොමැරිය යුතු බවට නීති ක්‍රියාත්මක කලේ කුමන රජු ද',a:['නිශ්ශංකමල්ල රජු']},
+  {t:'qa',n:8,q:'මීනීමැරීමට දඬුවම එල්ලා මරීමයි. සොරකමට දඬුවම හරකුන්ගේ ශරීරයේ තබන මුද්‍රව රත්කර නලලේ තැබීමයි. ලෙස සඳහන් සෙල්ලිපිය කුමක් ද',a:['වේවැල්කැටිය සෙල්ලිපිය']},
+  {t:'qa',n:9,q:'අපරාධකරුවෙන් අල්ලාදීමේ වගකීම ගම්වැසියන් සතු විය. එසේ අල්ලා දෙන තෙක් ගම් වැසියන් රජයට ගෙවිය යුතු බද්දක් කුමක් ද',a:['ගහ දණ්ඩ බද්ද']},
+  {t:'sub',title:'ඓතිහාසික යුගයේ පැවති උසාවි හා දඬුවම් ක්‍රම'},
+  {t:'qa',n:1,q:'මහඅධිකරණයක දඩමුදල් සිතුල්පව්ව විහාරයට පූජා කිරීම පිළිබඳ සඳහන් සෙල්ලිපිය හා එය කරවූ රජු ලියන්න',a:['සිතුල්පව්ව සෙල්ලිපිය','පළමුවන ගජබාහු රජු']}
+ ]},
+ {id:'mudal',title:'ඓතිහාසික මුදල් සහ විනිමය',items:[
+  {t:'qa',lab:'A',q:'අතීතයේ භාවිතා වූ දේශීය කාසි තුනක් ලියන්න',a:['හස් එබූ කාසි','ඇතා හා සුහස්ති කාසි','ලක්ෂ්මී කාසි']},
+  {t:'qa',lab:'B',q:'අතීතයේ භාවිතා වූ විදේශීය කාසි තුනක් ලියන්න',a:['රෝම කාසි','චීන කාසි','අරාබි කාසි','ඉන්දියන් කාසි']},
+  {t:'qa',lab:'C',q:'හතරවන කාශ්‍යප රජුගේ වෙස්සගිරිය සෙල්ලිපියේ විහාරයකට රන් කලං 200 ක් පූජා කළ බව සඳහන් වේ. එම විහාරය කුමක් ද',a:['වීරාංකුර']}
+ ]},
+ {id:'kantha',title:'ඓතිහාසික යුගයේ කාන්තා නියෝජනය',items:[
+  {t:'qa',lab:'A',q:'අතීත කාන්තාවන්ට ගෞරවනීය ආකාරයට සැලකූ බවට කරුණු තුනක් ලියන්න',a:['රාජ්‍ය පාලනයට අවස්ථාව ලබා දීම','සාමාන්‍ය සමාජයේ කාන්තාවන් නායකත්වයට පත් වීම','දැඩි සමාජ බැඳීම්වලින් ගෞරව කටයුතු කිරීමට අවස්ථාව ලබා දීම'],tip:'රාජ්‍ය සාමාන්‍ය දැඩි'},
+  {t:'qa',lab:'B',q:'ලාහුගල නිල්ගිරි සෑය නම් පැරණි ස්තූපය අසලින් හමුවූ සෙල්ලිපියේ සඳහන් රැජින වන්නේ කවුරුන් ද',a:['චුලසීවලී රැජින']},
+  {t:'qa',lab:'C',q:'පාණ්ඩ්‍ය වංශිකයින් විසින් පොළොන්නරුවේ තුන්වරක් රාජ්‍යත්වයට පත්කළ රැජින වන්නේ කවුරුන් ද',a:['ලීලාවතී රැජින']},
+  {t:'qa',lab:'D',q:'පරුමකලු යනුවෙන් ප්‍රදේශීය පාලනයට සම්බන්ධ වූ කාන්තාවක් පිළිබඳ සඳහන් සෙල්ලිපිය කුමක් ද',a:['බ්‍රාහ්මණයාගම සෙල්ලිපිය']},
+  {t:'qa',lab:'E',q:'තමාගේ ස්වාමියා දුර රටක වෙළද කටයුතු සඳහා ගොස් වසර තුනකින් නැවත පැමිණෙන තෙක් හුදකලාව ජීවත් වූ කාන්තාවක් පිළිබඳ සඳහන් සාහිත්‍ය මූලාශ්‍රය කුමක් ද',a:['රසවාහිනිය']},
+  {t:'qa',lab:'F',q:'කාන්තාව විවාහයට සුදුසුකම් ලැබි වයස කුමක් ද',a:['16']},
+  {t:'qa',lab:'G',q:'දෙමව්පියන් විසින් තමන්ගේ දියණිය සූප වෙදයේ නිපුණ කරවීම ඔවුන් සතු වගකීමක් බව සඳහන් කෘතිය කුමක් ද',a:['සහස්ස වත්ථුපකරණය']},
+  {t:'qa',lab:'H',q:'සාලිය කුමරුගේ බිරිද වූ අශෝකමාලා මාලිගාවේ රසවත් ආහාර පිළිවෙල කළ බව සඳහන් කෘතය කුමක් ද',a:['සද්ධර්මාලංකාරය']},
+  {t:'qa',lab:'I',q:'සූප වෙදයේ දක්ශ කාන්තාව මධුපාචිකා නමින් හැදින්වූ බව සඳහන් කෘතිය කුමක් ද',a:['ධම්පිය අටුවා ගැටපදය']},
+  {t:'qa',lab:'J',q:'1129 තරම් ඇත කාලයේ දී කාන්තාවන් ඇස් පිහාටු වර්ණ ගැන්වීම සඳහා භාවිතා කළ ලෝහ කුරක් සොයාගත් ස්ථානය කුමක් ද',a:['උඩරංචාමඩම']}
+ ]},
+ {id:'ahara',title:'ඓතිහාසික යුගයේ දේශීය ආහාර',items:[
+  {t:'qa',lab:'A',q:'අතීත ආහාර වර්ග 04 ක් ලියන්න',a:['ධාන්‍ය වර්ග','අල වර්ග','එළවළු වර්ග','කෑද වර්ග']},
+  {t:'qa',lab:'B',q:'අතීතයේ වැඩි ලෙස ආහාරයට ගත් ධාන්‍ය වර්ග දෙකක් ලියන්න',a:['වී','කුරහන්']},
+  {t:'qa',lab:'C',q:'කීර්ති ශ්‍රී මේඝවර්ණභය රජු කරවන ලද තෝණිගල සෙල්ලිපියේ සඳහන් ධාන්‍ය වර්ග 04 ක් ලියන්න',a:['වී','උදු','මුං','තල']},
+  {t:'qa',lab:'D',q:'12 වන සියවසේ දී ප්‍රභූන් අතර ජනප්‍රියම ආහාරයක් වූයේ මොණර මස් හා ඇල් හාලින් සෑදූ බත් බව සඳහන් කෘතිය කුමක් ද',a:['සද්ධර්මරත්නාවලිය']},
+  {t:'qa',lab:'E',q:'ධාන්‍ය වර්ග කුඩු කර සාදා ගන්නා ආහාරයක් ........ නමින් හඳුන්වයි',a:['අත්සුනු']},
+  {t:'qa',lab:'F',q:'අතීතයේ ආහාරයට ගත් අල වර්ග තුනක් ලියන්න',a:['බතල','කටු අල','වැල් අල']},
+  {t:'qa',lab:'G',q:'එළවළු පිසීම සඳහා ක්‍රම තුනක් ලියන්න',a:['ආනම','ඇඹුල','නියඹලාව']},
+  {t:'qa',lab:'H',q:'දියාරු නොවූ අතින් ගෙන අනුභව කළ හැකි පදමට සකස්කර ගත් ව්‍යාංජනය හඳුන්වන නම ලියන්න',a:['නියඹලාව']},
+  {t:'qa',lab:'I',q:'කැද යන වචනය වෙනුවට පැරණි පොත්වල දක්නට ලැබුණු වචන තුනක් ලියන්න',a:['අඹු','හඹු','කාඩි']},
+  {t:'qa',lab:'J',q:'රෝගීන්ට සැදූ කැද වර්ගය ලියන්න',a:['යාවගු']},
+  {t:'qa',lab:'K',q:'කුළුබඩු වර්ග දැන්වා ඇත නම ලියන්න',a:['කටුක භාණ්ඩ']},
+  {t:'qa',lab:'L',q:'කරපිංචා හඳුන්වන්වන නම ලියන්න',a:['කරබේබිය']}
+ ]},
+ {id:'parisara',title:'පරිසරය ආරක්ෂා කරගැනීම',items:[
+  {t:'qa',lab:'A',q:'අතීතයේ පරිසරය ආරක්ෂාකර ගැනම පිළිබඳ කරුණු තුනක් ලියන්න',a:['ස්වාභාවික පරිසරයේ සතුන් ආරක්ෂා කර ගැනීම','උස් කඳුවල කැළෑ නොකැපිය යුතුය යන නීතිය','කැළෑවල ගස් කොළං නොකැපිය යුතුය']},
+  {t:'qa',lab:'B',q:'උස් ගොඩබිම් ඉඩම්වල කැලෑ නොකැපිය යුතු බවට නියෝග නිකුත්කළ රජු හා සෙල්ලිපිය කුමක් ද',a:['හතරවන මිහිඳු රජු','අනුරාධපුර පුවරු ලිපිය']},
+  {t:'qa',lab:'C',q:'කැලෑවල ගස්කොළන් නොකැපිය යුතුය බවට නියෝග නිකුත්කළ රජු හා සෙල්ලිපිය කුමක් ද',a:['තුන්වන උදය රජු','බුද්දන්නෙහෙල සෙල්ලිපිය']},
+  {t:'qa',lab:'D',q:'ගහකොළ කළමනාකරණය කිරීමේ දී රජය විසින් පනවා තිබූ නීති රීති අනුව කටයුතු කරන ලෙස නියෝග නිකුත්කළ රජු හා සෙල්ලිපිය කුමක් ද',a:['පස්වන කාශ්‍යප රජු','කොණ්ඩවට්ටවාන් ටැම් ලිපිය']}
+ ]},
+ {id:'mcq6',title:'බහුවරණ ප්‍රශ්න',mcq:true,items:[
+  {t:'mcq',n:1,q:'වැව් පරිපාලනය හා ඉඩම් පරිහරණය කිරීම සම්බන්ධ බදු වර්ග කිහිපයක් පහත දැක්වේ. එහි A සහ B තීරු ගැළපූ විට නිවැරදි පිළිතුර තෝරන්න',extra:['A','B','1. වැව්වල ජලය භාවිත කරන්නන්ගෙන් අයකළ බද්ද','A. බොජකපති','2. රජුට අයත් ඉඩම්වල වගා කිරීම වෙනුවෙන් අය කළ බද්ද','B. කැති අඩ','3. ඇළ මාර්ග වලින් මසුන් ඇල්ලීම වෙනුවෙන් අයකළ බද්ද','C. දකපති','4. හේන් ගොවිතැන වෙනුවෙන් අය කළ බද්ද','D. මතරමජිබක'],o:['ABDC','CADB','DACB','ACDB'],c:1},
+  {t:'mcq',n:2,q:'ක්‍රි.ව 12 වන සියවස වන විට ශ්‍රී ලංකාවේ ප්‍රභුවරුන් අතර ජනප්‍රියව පැවති ආහාරයක් වූයේ සුවඳ ගිතෙල් වලින් පිසූ මොණර මස් සහ ඇල් හාලෙන් සෑදූ බත්ය. මේ බව සඳහන් කෘතිය වන්නේ,',o:['සද්ධර්මරත්නාවලියයි','සද්ධර්මාලංකාරයයි','රාජාවලියයි','පූජාවලියයි'],c:0},
+  {t:'mcq',n:3,q:'පැරණි සමාජය තුල ඍජුවම නිෂ්පාදනයට සම්බන්ධ වන්නන් පමණක් ඇතුළත් පිළිතුර කුමක් ද?',o:['වෙළද ශ්‍රේණි නායකයින්, ගුරුවරුන්, වෛද්‍යවරුන්','ගොවියෝ, ලෝකරුවෝ, එඹේරුන්','සාමාන්‍ය වෙළෙන්දන්, නාවික කප්පිත්තන්, ධීවරයින්','දාසයන්, රජයේ ඉහළ නිලධාරීන්, මැණික් කපන්නන්'],c:1},
+  {t:'mcq',n:4,q:'පුරාණ කාලයේ අයකල බදු අතර "දකපති" වශයෙන් හඳුන්වා ඇත්තේ,',o:['වැව් ජලය භාවිතය වෙනුවෙන් අයකළ බද්ද','මත්ස්‍යන් ඇල්ලීම වෙනුවෙන් අය කළ බද්ද','හේන් වලින් අය කළ බද්ද','රජුගේ ඉඩම් වගා කිරීම වෙනුවෙන් අය කළ බද්ද'],c:0},
+  {t:'mcq',n:5,q:'සෙල්ලිපි වල "මේකාප්පර්" නමින් හඳුන්වා ඇත්තේ,',o:['නාවික නිලධාරීන්ය','ආරක්ෂක නිලධාරීන්ය','වැව් පරිපාලනය කළ නිලධාරීන්ය','නගර පාලකයින් ය'],c:1},
+  {t:'mcq',n:6,q:'කිසිදු සතෙකු නොමැරිය යුතු බවට මුල් වරට නීතියක් පනවන ලද රජු කවරෙක් ද?',o:['හතරවන මිහිඳු රජු','හතරවන උදය රජු','වටඨ ගාමිණී අභය රජු','අමණ්ඩ ගාමිණී අභය රජු'],c:3},
+  {t:'mcq',n:7,q:'පැරණි ආහාර රටාව තුළින් වර්තමානයේ ජීවත් වන්නට ගත හැකි හොඳ ආදර්ශයක් වන්නේ,',o:['ව්‍යංජන රසවත් කිරීමට කුළු බඩු වර්ග යොදා ගැනීමයි','සත්ත්ව ආහාර ගොඩබිමෙන් මෙන්ම ජලයෙන්ද ලබා ගැනීමයි','ස්වාභාවික පරිසරයෙන් ලබා ගන්නා දේ පෝෂණ ගුණය රැකෙන පරිදි සකසා ආහාරයට ගැනීමයි','ආහාර පිළියෙල කිරීමේදී රජය පිළිබඳව වැඩි අවධානයක් යොමු කිරීමයි'],c:2}
+ ]},
+ {id:'essay6',title:'රචනා ප්‍රශ්න',items:[
+  {t:'essay',n:'01',parts:['මෙරට පැරණි සමාජ ධූරාවලියේ ඉහළම ස්ථරයේ සිට පාර්ශව තුනක් සඳහන් කරන්න','අතීතයේ අභයන්තර වෙළදාම සම්බන්ධයෙන් පනවා තිබූ නීති දෙකක් සඳහන් කරන්න','අතීතයේ පාලකයින් පරිසරය අරක්ෂා කරගැනීම සඳහා ගත් ක්‍රියාමාර්ග දෙකක් විස්තර කරන්න','මෙරට පැරණි සමාජය තුළ කාන්තාවන්ට ගෞරවනීය තත්වයක් හිමි වූ බව නිදහසුන් තුනක් ඇසුරෙන් පැහැදිලි කරන්න']}
+ ]}
+]},
+{id:'ch7',grade:'GRADE – 10 – 07',title:'වියළි කලාපයේ පැරණි නගර පිරිහීම හා නිරිතදිග නව රාජධානි බිහි වීම',sections:[
+ {id:'hadin',title:'හැදින්වීම',items:[
+  {t:'info',title:'මතක තබාගන්න',list:['උතුරුමැද වියළි කලාපයට අයත් අනුරාධපුරය නගරයත්','දකුණු වියළි කලාපයට අයත් මාගම නගරයත් දීර්ඝ කාලයක් තිස්සේ අපේ රටේ නගර වශයෙන් ක්‍රියාත්මක විය']},
+  {t:'info',title:'නගරයක් යනු',list:['පවුරු, දිය අගල්, වීදී සහිත විධිමත් ජීවන රටාවක් සහිත නිශ්චිත ජනග්‍රහණයක් සහිත භූමි ප්‍රදේශයකි']}
+ ]},
+ {id:'palamu',title:'පළමු නාගරීකරණය',items:[
+  {t:'tbl',q:'ශ්‍රී ලංකාවේ මුල්ම නාගරීකරණය දක්නට ලැබුණ ප්‍රධාන නගර',head:['නගරය','පිහිටි ස්ථානය'],rows:[['අනුරාධපුරය','~මල්වතු ඔය අසල'],['මාගම','~කිරිඳි ඔය අසල'],['පොළොන්නරුව','~මහවැලි ගඟ අසල']]},
+  {t:'qa',lab:'•',q:'නගර බිහිවීමට බලපෑ හේතු දෙකක් ලියන්න',a:['දේශීය හා විදේශීය වෙළඳාම','රටේ අභ්‍යන්තර නිෂ්පාදන කාර්යක්ෂම වීම']},
+  {t:'sub',title:'පළමු නාගරීකරණයේ පොළොන්නරු රාජධානිය'},
+  {t:'qa',lab:'•',q:'පොළොන්නරුවේ වැදගත් රජවරු තුනක් ලියන්න',a:['පළමුවන විජයබාහු රජු','නිශ්ශංකමල්ල රජු','පළමුවන පරාක්‍රමබාහු රජු']},
+  {t:'info',title:'පොළොන්නරුව අගනුවර වීමට හේතු',list:['ක්‍රි.ව. 6 වන සියවසේ දී ඉන්දියන් සාගරයේ පැවති වෙළඳාම අරාබි වෙළඳුන් අතට පත් විය','පසුව වෙළඳාම ඉන්දියන් සාගරයේ නැගෙනහිර කොටසට යොමු විය','එහි ප්‍රතිලාභ ලංකාවට ලබා ගැනීම සඳහා නැගෙනහිර ප්‍රදේශයේ වරායක් අවශ්‍ය විය','ඉහත හේතු සාධක නිසා පොළොන්නරුව රාජධානිය කරගත් රජු කවුරුන් ද?']}
+ ]},
+ {id:'polonna',title:'පොළොන්නරුව බිද වැටීමට බලපෑ සාධක',items:[
+  {t:'qa',lab:'A',q:'පොළොන්නරුව බිද වැටීමට බලපෑ සාධක තුනක් ලියන්න',a:['දුර්වල පාලකයන් බලයට පත්වීම','කාලිංග හා පාණ්ඩ්‍ය බල ආක්‍රමණ','කාලිංග මාඝ ආක්‍රමණය'],tip:'දුර්වල කාර් කාර්'},
+  {t:'qa',lab:'B',q:'වසර 9 ක රාජ්‍ය පාලනය කළ පොළොන්නරුවේ රජු කවුරුන් ද',a:['නිශ්ශංකමල්ල රජු']},
+  {t:'qa',lab:'C',q:'නිශ්ශංකමල්ල රජුගෙන් පසුව බලයට පත් වූ එතුමාගේ බෑනා, සහෝදරයා, බිසව ලියන්න',a:['බෑනා - ඔඩ්ඩ ගංග','බිසව - කල්‍යාණවතී','සහෝදරයා - සාහස්මල්ල']},
+  {t:'qa',lab:'D',q:'පාණ්ඩ්‍ය වංශිකයින් රජකමට තුන්වරක් පත්කළ පරාක්‍රමබාහු රජුගේ බිසව ලියන්න',a:['ලීලාවතී']},
+  {t:'qa',lab:'E',q:'1215 වර්ෂයේ පොළොන්නරුව ආක්‍රමණය කර යටත් කළ ආක්‍රමණිකයා ලියන්න',a:['කාලිංග මාඝ']},
+  {t:'qa',lab:'F',q:'කලිංග මාඝ ආක්‍රමණය වන විට සිටි රජු කවුරුන් ද',a:['පරාක්‍රම පාණ්ඩ්‍ය']},
+  {t:'qa',lab:'G',q:'මාඝ ආක්‍රමණය නිසා පීඩාවට පත් ජනතාව ගමන් කළ ප්‍රදේශ 3 ක් ලියන්න',a:['මලය රට','මායා රට','රුහුණ']},
+  {t:'qa',lab:'H',q:'පැරණි නගර පරිහානියට හේතු තුනක් ලියන්න',a:['සතුරු ආක්‍රමණ','ආරක්ෂාව නැති වීම','ජනතාව වෙන ප්‍රදේශවලට ගමන් කිරීම']},
+  {t:'qa',lab:'I',q:'පොළොන්නරු රාජධානිය බිද වැටීමෙන් පසුව මහපරිමාණ වාරිමාර්ග බිහි නොවීමට හේතු තුනක් ලියන්න',a:['ප්‍රබල රජවරු බිහි නොවීම','ආරක්ෂාව නැති වීම','පාලකයන් ආරක්ෂාව පිළිබඳ ආධානය ලබා දීම']},
+  {t:'tbl',lab:'J',q:'පහත ස්ථාන ආරක්ෂිත මධ්‍යස්ථානකරගත් පාලකයින් ලියන්න',head:['ස්ථානය','පාලකයා'],rows:[['යාපහුව','~සුභ සෙම්පති'],['ගෝවින්දමලය','~බුවනෙකබාහු ආධිපාද'],['ගංදෙණිය (මීණිපේ)','~සංඝසෙනෙවි'],['දඹදෙණිය','~තුන්වන විජයබාහු']]}
+ ]},
+ {id:'dewana',title:'දෙවන නාගරීකරණය',items:[
+  {t:'qa',lab:'A',q:'දෙවන නාගරීකරණයේ මයා රටේ රාජධානි තුනක් ලියන්න',a:['දඹදෙණිය','යාපහුව','කුරුණෑගල'],tip:'දයා කුඩේ ගනින්කො මහ'},
+  {t:'qa',lab:'B',q:'දෙවන නාගරීකරණයේ මලය රටේ රාජධානි දෙකක් ලියන්න',a:['ගම්පොල','මහනුවර']},
+  {t:'qa',lab:'C',q:'දෙවන නාගරීකරණයේ ස්වභාවික කදුගැට වල ඉදිකර තිබෙන රාජධානි තුනක් ලියන්න',a:['දඹදෙණිය','යාපහුව','කුරුණෑගල']},
+  {t:'qa',lab:'D',q:'දෙවන නාගරීකරණයේ කැපී පෙනෙන ලක්ෂණ තුනක් ලියන්න',a:['දේශපාලන බලය විමධ්‍යගත වීම','වෙළඳ ආර්ථික රටාවක් බිහිවීම','සාහිත්‍ය දියුණුව'],tip:'දේශ වෙළඳ සාහි'}
+ ]},
+ {id:'dambadeni',title:'දඹදෙණිය රාජධානිය',items:[
+  {t:'qa',lab:'A',q:'දඹදෙණි රාජධානියේ රජවරු 03 ක් ලියන්න',a:['තුන්වන බුවනෙකබාහු රජු','දෙවන පරාක්‍රමබාහු රජු','හතරවන විජයබාහු රජු']},
+  {t:'qa',lab:'B',q:'දඹදෙණි රාජධානිය ආරම්භ කළ රජු ලියන්න',a:['තුන්වන විජයබාහු රජු']},
+  {t:'phase',title:'තුන්වන විජයබාහු රජු',sub:'ක්‍රි.ව. 1232 - 1236'},
+  {t:'qa',lab:'A',q:'තුන්වන විජයබාහු රජුගේ වැදගත්කම් තුනක් ලියන්න',a:['දඹදෙණි රාජධානිය පිහිටුවීම','දළදාව දඹදෙණියට වැඩම කර බෙලිගල තැන්පත් කිරීම','ආගමික සේවාවන්']},
+  {t:'qa',lab:'B',q:'පොළොන්නරුව සතුරන්ට යටත් වීම සමග භික්ෂූන් වහන්සේලා දළදාව කොත්මලයට ගෙනගොස් සඟව තබා ආරක්ෂා කළේ ය. මේ බව දැනගත් තුන්වන විජයබාහු රජු දළදාව දඹදෙණියට වැඩමවා බෙලිගල දළදා මැදුරක් ඉදිකර දළදාව තැම්පත් කළේ ය. එම දළදා මැදුර ඉදිකළ ස්ථානය ලියන්න',a:['බෙලිගල']},
+  {t:'qa',lab:'C',q:'තුන්වන විජයබාහු රජුගේ වෙනත් ආගමික සේවාවන් තුනක් ලියන්න',a:['දඹදෙණි විජේසුන්දරාමය ඉදි කිරීම','කැළණි විහාරය පුනරුත්ථාපනය කිරීම','උපසම්පදා උත්සවයක් පැවැත්වීම'],tip:'විජය කැළණියේ උප'},
+  {t:'phase',title:'දෙවන පරාක්‍රමබාහු රජු',sub:'ක්‍රි.ව. 1236 - 1270'},
+  {t:'qa',lab:'A',q:'දෙවන පරාක්‍රමබාහු රජුගේ සේවාවන් තුනක් ලියන්න',a:['දේශපාලක සේවාවන්','ආගමික සේවාවන්','සාහිත්‍ය වැදගත්කම්']},
+  {t:'qa',lab:'B',q:'චන්ද්‍රභාණු පැමිණි ප්‍රදේශය හා ඔහුගේ අරමුණු කුමක් ද',a:['මලය අර්ධද්වීපය','බෞද්ධ පූජා වස්තු කොල්ල කෑම']},
+  {t:'qa',lab:'C',q:'මුලින්ම චන්ද්‍රභාණු පරාජය කළ රජුගේ බෑනා නම් කරන්න',a:['වීර බාහු කුමරු']},
+  {t:'qa',lab:'D',q:'මාඝ පරාජය කර ඇත්තේ කුමන වර්ෂයේ ද',a:['1255']},
+  {t:'qa',lab:'E',q:'චන්ද්‍රභාණු දෙවන වර ආක්‍රමණය කළ අවස්ථාවේ ඉල්ලා සිටි පූජනීය වස්තූන් මොනවා ද',a:['දළදා හා පාත්‍ර ධාතුව']},
+  {t:'qa',lab:'F',q:'දෙවන පරාක්‍රමබාහු රජු දෙවන වරටත් චන්ද්‍රභාණු පරාජයට පත්කිරීමට ආධාර ලබාගත් දේශය කුමක් ද',a:['පාණ්ඩ්‍ය දේශයෙන්']},
+  {t:'qa',lab:'G',q:'දෙවන පරාක්‍රමබාහු රජුගේ ආගමික වැදගත්කම් තුනක් ලියන්න',a:['දළදා මාලිගයක් ඉදි කිරීම','බෙලිගල දළදාව දඹදෙණියට වැඩම කිරීම','දඹදෙණි කතිකාවත රචනා කිරීම']},
+  {t:'qa',lab:'H',q:'දෙවන පරාක්‍රමබාහු රජු හැදින්වූ උපාදිනාමය කුමක් ද',a:['කලිකාල සාහිත්‍ය සර්වඥ පණ්ඩිත']},
+  {t:'qa',lab:'I',q:'දෙවන පරාක්‍රමබාහු රජු රචනා කළ සාහිත්‍ය කෘතියක් ලියන්න',a:['කව්සිළුමිණ']}
+ ]},
+ {id:'yapahuwa',title:'යාපහුව රාජධානිය',items:[
+  {t:'qa',lab:'A',q:'යාපහුව රාජධානිය ආරම්භක රජු ලියන්න',a:['පළමුවන බුවනෙකබාහු රජු']},
+  {t:'qa',lab:'B',q:'පළමුවන භුවනෙකබාහු රජු මුහුන දුන් දකුණු ඉන්දීය ආක්‍රමණ දෙකක් ලියන්න',a:['කාලිංග රායන','චෝඩගංග']},
+  {t:'qa',lab:'C',q:'පළමුවන භුවනෙකබාහු රජු විදේශ වෙළද සම්බන්දතා ඇතිකරගත් රට ලියන්න',a:['ඊජිප්තුව']},
+  {t:'qa',lab:'D',q:'පළමුවන බුවනෙකබාහු රජු මියයාමත් සමග රජකම සදහා දෙදෙනෙකු අතර අරගලයක් ඇති විය. එම දෙදෙනා ලියන්න',a:['දෙවන බුවනෙකබාහු රජු','තුන්වන පරාක්‍රමබාහු රජු']},
+  {t:'qa',lab:'E',q:'දළදාව පැහැරගෙන ගියේ කවුරුන් ද',a:['ආර්ය චක්‍රවර්තී']},
+  {t:'qa',lab:'F',q:'කුලසේකර හමු වී දළදාව රැගෙන විත් පොළොන්නරුවට ගොස් රජ වූයේ කවුරුන් ද',a:['තුන්වන පරාක්‍රමබාහු රජු']}
+ ]},
+ {id:'kuru',title:'කුරුණෑගල රාජධානිය',items:[
+  {t:'qa',lab:'A',q:'කුරුණෑගල රාජධානියේ රජවරු 04 ක් ලියන්න',a:['දෙවන බුවනෙකබාහු රජු (ආරම්භක)','හතරවන පරාක්‍රමබාහු රජු','තුන්වන බුවනෙකබාහු රජු','පස්වන විජයබාහු රජු']},
+  {t:'qa',lab:'B',q:'කුරුණෑගල යුගයේ සාහිත්‍ය පොත්පත් 04 ක් ලියන්න',a:['පන්සිය පනස් ජාතක පොත සිංහලයට පරිවර්ථනය කිරීම','දළදා සිරිත','දළදා පූජාවලිය']}
+ ]},
+ {id:'gampola',title:'ගම්පොල රාජධානිය',items:[
+  {t:'qa',lab:'A',q:'ගම්පොල රාජධානියේ ආරම්භක රජු ලියන්න',a:['හතරවන බුවනෙකබාහු රජු']},
+  {t:'tbl',lab:'B',q:'ගම්පොල රාජධානියට සමකාලීනව පැවති පහත දැක්වෙන රාජධානිවල රජවරු ලියන්න',head:['රාජධානිය','රජවරු'],rows:[['දැදිගම','~පස්වන පරාක්‍රමබාහු රජු'],['යාපනය','~ආර්ය චක්‍රවර්තීවරු'],['රයිගම','~අලකේශ්වරවරු']]},
+  {t:'qa',lab:'C',q:'ගම්පොල රාජධානියේ විශේෂ ලක්ෂණ තුනක් ලියන්න',a:['ප්‍රභු පවුල් දෙකක් සිටීම','මාතෘ මූලික රාජ්‍ය උරුමය','ඉබන් බතූතා පැමිණීම'],tip:'ප්‍රභූ මාතෘ ඉබන්'},
+  {t:'qa',lab:'D',q:'ගම්පොල රජවරු සදම සබඳතා ඇතිකර ගත් ප්‍රභූ පවුල් දෙක ලියන්න',a:['සේනාලංකාධිකාර පවුල','අලකේශ්වර පවුල']},
+  {t:'qa',lab:'E',q:'1344 වර්ෂයේ දී යාපනයට පැමිණි එවකට යාපනයේ ආර්ය්‍ය චක්‍රවර්තී රජුගේ උපකාර මත ශ්‍රී පාදය වන්දනා කර කළ අරාබි ජාතිකයා කවුරුන් ද',a:['ඉබන් බතූතා']},
+  {t:'qa',lab:'F',q:'ගම්පොල රාජධානියට මුහුණ දීමට සිදු වූ අභියෝග දෙකක් ලියන්න',a:['ආර්ය චක්‍රවර්තී ආක්‍රමණය','චෙංහෝ ආක්‍රමණය']},
+  {t:'qa',lab:'G',q:'හතරවන බුවනෙකබාහු රජු විසින් ඉදිකළ විහාර දෙකක් ලියන්න',a:['ගඩලාදෙණිය','ලංකාතිලකය (ගම්පොල)']}
+ ]},
+ {id:'kotte',title:'කෝට්ටේ රාජධානිය',items:[
+  {t:'qa',lab:'A',q:'කෝට්ටේ රජවරු 05 ක් ලියන්න',a:['හතරවන පරාක්‍රමබාහු රජු','ජයබාහු','භයවන බුවනෙකබාහු රජු','හත්වන පරාක්‍රමබාහු රජු','අටවන වීරපරාක්‍රමබාහු රජු']},
+  {t:'tbl',lab:'B',q:'පහත සඳහන් කුමාරවරු රජ වූ පසුව හැදින්වූ නම ලියන්න',head:['කුමාරයා','රජ වූ පසු නම'],rows:[['සපුමල් කුමාරයා','~භයවන බුවනෙකබාහු'],['අම්බුලුගල කුමාරයා','~අටවන වීරපරාක්‍රමබාහු රජු']]},
+  {t:'phase',title:'භයවන පරාක්‍රමබාහු රජු'},
+  {t:'qa',lab:'A',q:'භයවන පරාක්‍රමබාහු රජුගේ දේශපාලන වැදගත්කම් තුනක් ලියන්න',a:['වන්නි ප්‍රදේශ යටත් කිරීම','යාපනය යටත් කිරීම','ජෝතිය සිටුවරයා පරාජය කිරීම'],tip:'වන්නි යා ජොලා'},
+  {t:'qa',lab:'B',q:'භයවන පරාක්‍රමබාහු රජු යාපනය යටත් කර ගැනීමට යැවූ කුමරු කවුරුන් ද',a:['සපුමල් කුමරු']},
+  {t:'qa',lab:'C',q:'භයවන පරාක්‍රමබාහු රජු ජෝතිය සිටුවර පරාජය කිරීමට යැවූ කුමරු කවුරුන් ද',a:['අම්බුලුගල කුමරු']},
+  {t:'qa',lab:'D',q:'කෝට්ටේ යුගයේ ආරම්භ වූ පිරිවෙන් තුනක් ලියන්න',a:['තොටගමුවේ විජයබා පිරිවෙන','කැරගල පද්මාවතී පිරිවෙන','වීදාගම ඤානානන්ද පිරිවෙන']},
+  {t:'qa',lab:'E',q:'කෝට්ටේ යුගයේ පොත්පත් රචනා කළ උගත් භික්ෂූන් 3 ක් ලියන්න',a:['තොටගමුවේ ශ්‍රී රාහුල හිමි','වෑත්තැවේ හිමි','වීදාගම මෛත්‍රී හිමි']},
+  {t:'qa',lab:'F',q:'කෝට්ටේ යුගයේ රචනා වූ සන්දේශ තුනක් ලියන්න',a:['සැළලිහිණි','පරෙවි','ගිරා']},
+  {t:'qa',lab:'G',q:'භයවන පරාක්‍රමබාහු රජුගේ ආගමික වැදගත්කම් තුනක් ලියන්න',a:['කෝට්ටේ දළදා මාලිගයක් ඉදි කිරීම','උපසම්පදා උත්සවයක් පැවැත්වීම','දළදා පෙරහැර පැවැත්වීම']},
+  {t:'phase',title:'භයවන පරාක්‍රමබාහු රජුගෙන් පසු කෝට්ටේ රාජධානිය'},
+  {t:'qa',lab:'A',q:'භයවන පරාක්‍රමබාහු රජුගේ දියණිය වූ උලකුඩය දේවියගේ පුතු රජ විය. ඔහුගේ නම ලියන්න',a:['ජයබාහු රජු']},
+  {t:'qa',lab:'B',q:'පස්දුන් රට සිංහල සංගෙ නම් කැරැල්ල ඇතිවූයේ කුමන රජුගේ කාලයේ ද',a:['භයවන බුවනෙකබාහු රජු']},
+  {t:'qa',lab:'C',q:'එය මැඩපවත්වා අත්අඩංගුවට ගත් කැකුලන්දල සිරිවර්ධන ඇතුළු කැරලි නායකයින්ට සමාව දුන් බව සඳහන් සෙල්ලිපිය කුමක් ද',a:['දැදිගම සෙල්ලිපිය']},
+  {t:'qa',lab:'D',q:'1505 පෘතුගීසීන් මෙරටට පැමිණියේ කුමන රජුගේ කාලයේ ද',a:['අටවන වීර පරාක්‍රමබාහු රජු']},
+  {t:'qa',lab:'E',q:'13 වන සියවසේ රජරට බිඳවැටීමත් සමග බිහි වූ පාලන ඒකක දෙකක් ලියන්න',a:['වන්නි','යාපනය']}
+ ]},
+ {id:'yapanaya',title:'යාපනය රාජධානිය',items:[
+  {t:'qa',n:1,q:'යාපනය රාජධානිය පිළිබඳ සඳහන් පොත් පත් තුනක් ලියන්න',a:['යාල්පාන වෛපවමාලෛ','කෛලායමාලෛ','ශේගරාශසේකරමාලෛ']},
+  {t:'qa',n:2,q:'යාපනය රාජධානියේ අරම්භක රජු ලියන්න',a:['විජයකුලංකෙ']},
+  {t:'qa',n:3,q:'යාපනයේ රජවරු තුනක් ලියන්න',a:['චිත්තිරම','වරෝදය','මර්තාන්ඩය']}
+ ]},
+ {id:'arthika',title:'දෙවන නාගරීකරණයේ ආර්ථිකය',items:[
+  {t:'qa',lab:'•',q:'දෙවන නාගරීකරනයේ ආර්ථිකයේ ලක්ෂණ 3 ක් ලියන්න',a:['කෘෂිකර්මාන්තය සදහා අහස්දිය යොදා ගැනීම','ආනයන - අපනයන වෙළඳාම','වාණිජ ආර්ථික රටාවක් බිහිවීම']}
+ ]},
+ {id:'agama',title:'දෙවන නාගරීකරණයේ ආගම',items:[
+  {t:'qa',lab:'•',q:'දෙවන නාගරීකරණයේ ආගම් තුනක් ලියන්න',a:['බුදු දහම','හින්දු ආගම','ඉස්ලාම් ආගම']}
+ ]},
+ {id:'gruha',title:'දෙවන නාගරීකරණයේ ගෘහ නිර්මාණ හා කලාව',items:[
+  {t:'qa',lab:'A',q:'දෙවන නාගරීකරණයේ ගෘහ නිර්මාණ ලක්ෂණ තුනක් ලියන්න',a:['දකුණු ඉන්දීය ගෘහ නිර්මාණ ආභාශය ලැබීම','පිලිම ගෙයට සම්බන්ධකර දේවාල ඉදි කිරීම','පාණ්ඩ්‍ය හා කාම්බෝජ ආභාශය ලැබීම']},
+  {t:'qa',lab:'B',q:'කාම්බෝජ ආභාශය ලැබී ඇති ස්ථානයක් ලියන්න',a:['යාපහුව සියගැට පෙළ']},
+  {t:'qa',lab:'C',q:'අනර්ඝ ලී කැටයම් කලාවක් දක්නට ලැබුණේ කුමන ස්ථානයේ ද',a:['ඇම්බැක්කය']},
+  {t:'qa',lab:'D',q:'ඇම්බැක්ක දේවාලය ඉදිකළ රජු ලියන්න',a:['තුන්වන වික්‍රමබාහු රජු']}
+ ]},
+ {id:'sahithya',title:'දෙවන නාගරීකරණයේ සාහිත්‍ය කටයුතු',items:[
+  {t:'tbl',q:'දඹදෙණි සාහිත්‍ය',head:['ග්‍රන්ථය','කතුවරයා / විස්තරය'],rows:[['කව්සිළුමිණ (සිංහලයේ මහා කාව්‍ය)','~දෙවන පරාක්‍රමබාහු රජු'],['සද්ධර්මරත්නාවලිය','~ධර්මසේන හිමි'],['පූජාවලිය, යෝගාර්ණවය (වෙද පොතක්)','~බුද්ධපුත්‍ර හිමි'],['සිදත් සඟරාව','~සිංහල ව්‍යාකරණ'],['එළු සදැස්ලකුණ','~කාව්‍ය කරනය පිළිබඳ නීති'],['දඹදෙණි කතිකාවත','~භික්ෂූන්ට නීති'],['කදවුරු සිරිත','~දෙවන පරාක්‍රමබාහු රජුගේ දින චර්යාව']]},
+  {t:'qa',lab:'•',q:'පාලි භාෂාවෙන් ලියවුන ග්‍රන්ථ තුනක් ලියන්න',a:['රසවාහිනිය','ථූපවංශය','සමන්ත කූට වර්ණනා']},
+  {t:'qa',lab:'•',q:'කුරුණෑගල සාහිත්‍යය ග්‍රන්ථ තුනක් ලියන්න',a:['පන්සිය පනස් ජාතක පොත','දළදා පූජාවලිය','දළදා සිරිත']},
+  {t:'tbl',q:'ගම්පොල සාහිත්‍ය',head:['ප්‍රවර්ගය','ග්‍රන්ථ'],rows:[['සන්දේශ කාව්‍ය ලිවීම ආරම්භ වීම','~මයූර හා තිසර'],['පාලි සාහිත්‍ය ග්‍රන්ථ','~පාරමී ශතක · ජිනබෝධාවලී · බාල අවතාර'],['ගද්‍ය සාහිත්‍ය ග්‍රන්ථ','~සද්ධර්මාලංකාරය']]},
+  {t:'qa',lab:'•',q:'කෝට්ටේ යුගය සිංහල සාහිත්‍ය කටයුතු වල ස්වර්ණමය යුගයයි කරුණු තුනක් ලියන්න',a:['පිරිවෙන් බිහි වීම','වැදගත් පොත්පත් රචනා වීම','රාජ්‍ය අනුග්‍රහය ලැබීම'],tip:'පිරි වැදගත් රාජ්‍ය'}
+ ]},
+ {id:'mcq7',title:'බහුවරණ ප්‍රශ්න',mcq:true,items:[
+  {t:'mcq',n:1,q:'ශ්‍රී ලංකාවේ පළවන නාගරීකරණය පිළිබිඹු වන්නේ,',o:['අනුරාධපුර හා යාපහුව නගර වලිනි','අනුරාධපුරය හා පැරණි මාගම නගර වලිනි','අනුරාධපුරය හා කුරුණෑගල නගර වලිනි','අනුරාධපුරය හා දඹදෙණිය නගර වලිනි'],c:1},
+  {t:'mcq',n:2,q:'පොළොන්නරුව රාජධානිය බිද වැටීමට ආසන්නතම හේතුව වූයේ,',o:['දුර්වල පාලකයන් බලයට පත් වීම','ආර්ථික පිරිහානිය','කාලිංග මාඝගේ ආක්‍රමණයයි','කාලිංග හා පාණ්ඩ්‍ය රාජවංශ අතර තරගයයි'],c:2,tip:'1255'},
+  {t:'mcq',n:3,q:'*චන්ද්‍රභානු නම් ජාවක රජුගේ ආක්‍රමණය *දේව පතිරාජනම් ඇමතිවරයා යොදවා ආර්ථික, ආගමික හා අධ්‍යාපනික අංශ වල දියුණුවක් ඇති කිරීම *සංසරක්ෂිත මාහිමියන් ප්‍රමුඛ මහා සංඝයාගෙන් අධ්‍යාපනය ලැබීම. ඉහත සිදුවීම් හා සම්බන්ධ රජතුමා පහත පිළිතුරු අතරින් තෝරන්න',o:['පළවන පරාක්‍රමබාහු රජුය','හතරවන පරාක්‍රමබාහු රජුය','දෙවන පරාක්‍රමබාහු රජුය','භයවන පරාක්‍රමබාහු රජුය'],c:2,tip:'භයවන පරාක්‍රමබාහු රජු - 1405 / 1409 / 1411'},
+  {t:'mcq',n:4,q:'ක්‍රි.ව 1409 දී මෙරටට පැමිණි චෙංහෝ සෙනවියා චීන, පර්සියා හා දෙමළ භාෂාවන්ගෙන් ත්‍රි භාෂා සෙල්ලිපිය කරවන ලද්දේ කුමන රාජධානි සමයක්ද?',o:['දඹදෙණි රාජධානිය සමයේ ය','කුරුණෑගල රාජධානි සමයේය','යාපහුව රාජධානි සමයේ ය','ගම්පොල රාජධානි සමයේ ය'],c:3},
+  {t:'mcq',n:5,q:'කෝට්ටේ අගනුවර වටලා ජයබාහු රජු ජීවිතක්ෂයට පත් කොට ක්‍රි.ව 1469 දී භයවන බුවනෙකබාහු නමින් කෝට්ටේ පාලකයා බවට පත්වූයේ කවුද?',o:['අම්බුළුගල කුමාරයා','ධර්මපාල කුමාරයා','සපුමල් කුමාරයා','ටිකිරි කුමාරයා'],c:2,tip:'ධර්මපාල කුමාරයා → කෝට්ටේ · ටිකිරි කුමාරයා → පළමුවන රාජසිංහ රජු'},
+  {t:'mcq',n:6,q:'දන්ත ධාතුව හා පාත්‍රා ධාතුව දඹදෙණි රාජ්‍යයට වැඩමවා බෙලිගල දළදා මාලිගාවක් කරවා එහි නීත්‍යානුකූලව රාජ්‍යත්වය හිමිකරගත් පාලකයා කවුද?',o:['පළමුවන විජයබාහු රජතුමා','තුන්වන විජයබාහු රජතුමා','දෙවන පරාක්‍රමබාහු රජතුමාය','හතරවන පරාක්‍රමබාහු රජතුමාය'],c:1},
+  {t:'mcq',n:7,q:'පහත A තීරුවේ සඳහන් සාහිත්‍ය කෘති B තීරුවේ සඳහන් යුගයක් සමග නිවැරදිව ගැළපූ විට ලැබෙන පිළිතුර තෝරන්න',extra:['A','B','1. කව්සිළුමිණ - සද්ධර්මරත්නාවලිය','A - කුරුණෑගල යුගය','2. දළදා පූජාවලිය - සිංහල බෝධි වංශය','B - කෝට්ටේ යුගය','3. මයූර සන්දේශය - තිසර සන්දේශය','C - දඹදෙණි යුගය','4. බුදුගුණ අලංකාරය','D - ගම්පොළ යුගය'],o:['BACD','CABD','CADB','DBAC'],c:2}
+ ]},
+ {id:'essay7',title:'රචනා ප්‍රශ්න',items:[
+  {t:'essay',n:'01',parts:[{t:'(i)',sub:['රජරට ශිෂ්ටාචාරය බිඳ වැටීමෙන් පසුව ශ්‍රී ලංකාවේ උතුරු ප්‍රදේශයේ බිහි වූ රාජධානියේ නම','එම රාජධානියේ පාලක පරපුර හැදින් වූ නම','වියළි කලාපයේ තැනින් තැන බිහි වූ කුඩා පාලන ඒකක හැදින් වූ නම (පිළිවෙලින් ලියන්න)']},{t:'(ii)',sub:['දෙවන නාගරීකරණ යුගයේ දී උස් පර්වත ආශ්‍රිතව ඉදිකරවන ලද පාලන මධ්‍යස්ථාන දෙකක් ද','කඳුවැටි හා ගංගා ඉදිකරවන ලද පාලන මධ්‍යස්ථාන දෙකක් ද නම් කරන්න']},'දෙවන නාගරීකරණ යුගයේ දී ශ්‍රී ලංකාවේ ක්‍රියාත්මක වූ වෙළදාමේ ස්වභාවය කරුණු දෙකක් යටතේ විස්තර කරන්න',{t:'කෝට්ටේ භයවන පරාක්‍රමබාහු රජතුමා',sub:['රටේ දේශපාලන ස්ථාවරත්වයක් ඇති කිරීමට කටයුතු කළ ආකාරය ගැන ද','එතුමාගේ රාජ්‍ය සමයේ දී රටෙහි ඇති වූ අධ්‍යාපන හා සාහිත්‍ය දියුණුව පිළිබඳවද කෙටි විස්තරයක් සපයන්න']}]},
+  {t:'essay',n:'02',parts:['දෙවන නාගරීකරණ අවධියේ පැවති රාජධානි තුනක් නම් කරන්න','පළමුවන නාගරීකරණ අවධියට අයත් පැරණි නගර පරිහානියට බල පෑ හේතු දෙකක් සඳහන් කරන්න','දෙවන නාගරීකරණ අවධියේ ශ්‍රී ලංකාවේ ආර්ථික රටාවේ දක්නට ලැබුණු ලක්ෂණ දෙකක් විස්තර කරන්න','ශ්‍රේෂ්ඨ පාලකයකු ලෙස භයවන පරාක්‍රමබාහු රජතුමාගෙන් ඉටු වූ සේවාවන් තුනක් විස්තර කරන්න']}
+ ]}
+]}
+];
+
+/* ---------- RENDER ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const countQ=ch=>ch.sections.reduce((n,s)=>n+s.items.filter(i=>['qa','tbl','mcq','essay'].includes(i.t)&&(i.q||i.parts)).length,0);
+
+function tipHtml(tip,label){return tip?`<div class="tip"><span class="tag">${label||'කෙටි ක්‍රමය'}</span><span class="exp">${esc(tip)}</span></div>`:''}
+function badge(i){return `<span class="no">${esc(i.n!==undefined?i.n:(i.lab||'•'))}</span>`}
+
+function renderItem(i){
+  switch(i.t){
+    case 'qa':{
+      const long=i.a.some(x=>x.length>30);
+      const list=`<ul class="${long?'lines':'chips'}">${i.a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+      return `<article class="card qa"><div class="q">${badge(i)}<h4>${esc(i.q)}</h4></div>
+        <button class="rev" type="button">පිළිතුර බලන්න</button>
+        <div class="ans">${list}${tipHtml(i.tip)}${i.note?`<div class="note">${esc(i.note)}</div>`:''}</div></article>`;
+    }
+    case 'tbl':{
+      const cell=c=>{
+        const ans=c.startsWith('~'); let txt=ans?c.slice(1):c; let note='';
+        if(txt.includes('|')){[txt,note]=txt.split('|')}
+        if(ans&&txt.includes(' · ')){return `<span class="multi">${txt.split(' · ').map(p=>`<button class="cellbtn" type="button">${esc(p)}</button>`).join('')}</span>`}
+        const inner=esc(txt)+(note?`<span class="cellnote">${esc(note)}</span>`:'');
+        return ans?`<button class="cellbtn" type="button">${inner}</button>`:inner;
+      };
+      const head=i.head?`<thead><tr>${i.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead>`:'';
+      const body=i.rows.map(r=>`<tr>${r.map((c,j)=>`<td data-label="${esc(i.head?i.head[j]:'')}">${cell(c)}</td>`).join('')}</tr>`).join('');
+      const top=i.q?`<div class="tools-row"><div class="q" style="display:flex;gap:12px;align-items:flex-start;flex:1 1 240px;min-width:0">${(i.n!==undefined||i.lab)?badge(i):''}<p class="qt">${esc(i.q)}</p></div><button class="mini" type="button" data-showall>පිළිතුරු පෙන්වන්න</button></div>`:`<div class="tools-row"><span></span><button class="mini" type="button" data-showall>පිළිතුරු පෙන්වන්න</button></div>`;
+      return `<article class="card tblcard">${top}<div class="tblwrap"><table>${head}<tbody>${body}</tbody></table></div>${tipHtml(i.tip)}</article>`;
+    }
+    case 'mcq':{
+      const extra=i.extra?`<div class="extra">${i.extra.map(x=>`<div>${esc(x)}</div>`).join('')}</div>`:'';
+      return `<article class="card mcq done" data-c="${i.c}"><div class="q">${badge(i)}<h4>${esc(i.q)}</h4></div>${extra}
+        <div class="opts">${i.o.map((o,k)=>`<div class="opt${k===i.c?' right':''}"><i>${k+1}</i><span>${esc(o)}</span></div>`).join('')}</div>
+        <div class="fb">${tipHtml(i.tip,'මතක තබාගන්න')}</div></article>`;
+    }
+    case 'essay':
+      return `<article class="card essay"><div class="q">${badge(i)}<h4>රචනා ප්‍රශ්නය</h4></div><ol>${i.parts.map((p,k)=>{const o=typeof p==='string'?{t:p}:p;return `<li><b>${['I','II','III','IV','V'][k]}</b><span>${esc(o.t)}${o.sub?`<ol class="sl">${o.sub.map((x,j)=>`<li><b>${'ABCD'[j]}</b><span>${esc(x)}</span></li>`).join('')}</ol>`:''}${o.foot?`<em class="ft">${esc(o.foot)}</em>`:''}</span></li>`}).join('')}</ol></article>`;
+    case 'info':
+      return `<div class="info"><h4>${esc(i.title)}</h4><ul>${i.list.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${i.foot?`<p style="margin-top:8px;font-weight:600">${esc(i.foot)}</p>`:''}</div>`;
+    case 'phase':
+      return `<div class="phase"><h4>${esc(i.title)}</h4>${i.sub?`<p>${esc(i.sub)}</p>`:''}</div>`;
+    case 'sub':
+      return `<h4 class="sub">${esc(i.title)}</h4>`;
+    case 'bars':{
+      const rows=i.rows.map(r=>`<div class="bar-row"><span class="n">${esc(r[0])}</span><div class="track"><div class="fill" style="width:${Math.max(r[1]/i.max*100,4).toFixed(1)}%"></div></div><span class="v">${r[1].toLocaleString('en-US').replace(/,/g,' ')}</span></div>`).join('');
+      return `<article class="card"><div class="q" style="display:flex;gap:12px"><span class="no" style="flex:none;min-width:2.2em;height:2.2em;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);color:var(--brand);font-weight:700">•</span><h4 style="margin:0;font-weight:500">${esc(i.q)}</h4></div><div class="bars">${rows}</div><p class="cap">${esc(i.cap||'')}</p></article>`;
+    }
+    case 'timeline':
+      return `<article class="card"><h4 style="margin:0;font-weight:500">${esc(i.q)}</h4><ul class="tl">${i.rows.map(r=>`<li><span class="y">${esc(r[0])}</span><span>${esc(r[1])}</span></li>`).join('')}</ul></article>`;
+  }
+  return '';
+}
+
+function renderChapter(ch){
+  const nav=ch.sections.map(s=>`<a href="#" data-go="${ch.id}-${s.id}">${esc(s.title)}</a>`).join('');
+  const secs=ch.sections.map(s=>{
+    const n=s.mcq?s.items.length:0;
+    return `<section class="sec" id="${ch.id}-${s.id}"><h3>${esc(s.title)}</h3><div class="stack">${s.items.map(renderItem).join('')}</div></section>`;
+  }).join('');
+  const soon=ch.soon?`<div class="soon-card">මෙම පරිච්ඡේදයේ ඉතිරි කොටස් ඉක්මනින් එකතු වේ.</div>`:'';
+  return `<div class="chead"><span class="grade">${esc(ch.grade)}</span><span class="ctag">Resources: Shehan Bandara · Created by Mesandu Methmal</span><h2>${esc(ch.title)}</h2></div><div class="chips-nav">${nav}</div>${secs}${soon}`;
+}
+
+/* index + tabs */
+$('#idx').innerHTML=BOOK.map((c,k)=>`<a href="#${c.id}" data-ch="${c.id}"><span class="g">${String(k+1).padStart(2,'0')}</span><span class="t">${esc(c.title)}</span><span class="c">${countQ(c)} ප්‍රශ්න${c.soon?' · තවත් එනවා':''}</span></a>`).join('');
+$('#tabs').innerHTML=BOOK.map((c,k)=>`<button class="tab" role="tab" type="button" data-ch="${c.id}">${c.grade.replace('GRADE – ','ශ්‍රේණිය ')}</button>`).join('');
+
+function show(id){
+  const ch=BOOK.find(c=>c.id===id)||BOOK[0];
+  $('#panel').innerHTML=renderChapter(ch);
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.ch===ch.id));
+}
+function route(){const h=location.hash.slice(1);show(BOOK.some(c=>c.id===h)?h:'ch1')}
+window.addEventListener('hashchange',()=>{route();const t=$('#tabs');if(BOOK.some(c=>c.id===location.hash.slice(1)))t.scrollIntoView({block:'start'})});
+route();
+
+/* interactions */
+document.addEventListener('click',e=>{
+  const t=e.target;
+  const tab=t.closest('.tab'); if(tab){location.hash=tab.dataset.ch;return}
+  const go=t.closest('[data-go]'); if(go){e.preventDefault();document.getElementById(go.dataset.go).scrollIntoView();return}
+  const rev=t.closest('.rev'); if(rev){rev.closest('.qa').classList.add('open');return}
+  const cb=t.closest('.cellbtn'); if(cb){cb.classList.toggle('on');return}
+  const sa=t.closest('[data-showall]'); if(sa){const c=sa.closest('.card');const on=!c.classList.contains('open');c.classList.toggle('open',on);sa.textContent=on?'පිළිතුරු සඟවන්න':'පිළිතුරු පෙන්වන්න';return}
+  const opt=t.closest('.opt');
+  if(opt){
+    const card=opt.closest('.mcq'); if(card.classList.contains('done'))return;
+    card.classList.add('done');
+    const c=+card.dataset.c,k=+opt.dataset.k;
+    card.querySelectorAll('.opt').forEach(o=>{if(+o.dataset.k===c)o.classList.add('right')});
+    const vd=card.querySelector('.verdict');
+    if(k!==c){opt.classList.add('wrong');vd.textContent='වැරදියි. නිවැරදි පිළිතුර කොළ පාටින් පෙන්වා ඇත.';vd.className='verdict no'}
+    else{card.dataset.ok='1';vd.textContent='නිවැරදියි!';vd.className='verdict ok'}
+    const sec=card.closest('.sec');
+    const ok=sec.querySelectorAll('.mcq[data-ok="1"]').length;
+    const sc=sec.querySelector('.score'); sc.textContent=`ලකුණු ${ok} / ${sc.dataset.score}`;
+    sc.nextElementSibling.firstElementChild.style.width=(ok/+sc.dataset.score*100)+'%';
+  }
+});
+const allBtn=$('#allBtn');
+allBtn.addEventListener('click',()=>{
+  const on=!document.body.classList.contains('all');
+  document.body.classList.toggle('all',on);
+  allBtn.setAttribute('aria-pressed',on);
+  allBtn.textContent=on?'පිළිතුරු සඟවන්න':'සියලු පිළිතුරු පෙන්වන්න';
+});
+$('#themeBtn').addEventListener('click',()=>{
+  const r=document.documentElement;
+  const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme=dark?'light':'dark';
+});
+
+</script>
+</body>
+</html>
